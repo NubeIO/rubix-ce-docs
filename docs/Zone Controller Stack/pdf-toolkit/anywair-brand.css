@@ -209,17 +209,14 @@ img.icon {
   margin: 0 auto;
 }
 
-/* Phone frame — mobile-app screenshots get a rounded black bezel so they read
-   as a phone screen. Tag the image {.phone}. Works standalone or inside .img-row. */
+/* Mobile-app screenshots — the phone frame is baked into the PNGs themselves,
+   so NO CSS bezel/border is applied (would double-frame them). Just sized.
+   Tag the image {.phone}. Works standalone or inside .img-row. */
 img.phone, .phone img {
-  padding: 5pt 4pt 8pt 4pt;        /* a touch more at the bottom for the home bar */
-  border: 2.5pt solid #1A1A1A;     /* black bezel */
-  border-radius: 10pt;             /* rounded phone corners */
-  background: #1A1A1A;             /* bezel fill behind the padding */
   box-sizing: border-box;
 }
-img.phone { max-width: 83mm; }     /* standalone phone width (singles) — matches the in-row size */
-.img-row img.phone { max-width: 100%; }   /* inside a row, fill the half-column */
+/* Every screenshot — single or in a row — is the SAME fixed 55mm width for consistency. */
+img.phone, .img-row img.phone { width: 55mm; max-width: 55mm; }
 
 /* Figure wrapper keeps image + caption together as one block */
 figure {
@@ -300,6 +297,15 @@ th:empty {
    ~95mm keeps the image column + pin column tidy on the left of the page. */
 .diagram-table table {
   width: 95mm;
+}
+/* Inside a diagram table the header row holds the connector image (or is blank),
+   never a real column heading — so kill the teal header fill and white it out,
+   even when the cell contains an image (th:empty alone wouldn't catch that). */
+.diagram-table th {
+  background: var(--white) !important;
+  color: inherit;
+  border: 0.5pt solid #CCCCCC;
+  padding: 4pt;
 }
 
 /* Images placed inside a table cell are wiring/connector diagrams — keep them
