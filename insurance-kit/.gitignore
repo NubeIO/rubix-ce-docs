@@ -1,0 +1,3 @@
+guides/pdf-toolkit/.venv/
+__pycache__/
+.DS_Store

@@ -1,0 +1,65 @@
+# ============================================================
+# project.toml — Allianz Home pre-PoC trial guides.
+# The ONLY product-specific file in the toolkit. See INSTRUCTIONS.md.
+# Paths are relative to pdf-toolkit/; guide `file` paths are relative
+# to guides/ (the folder that contains pdf-toolkit/).
+# ============================================================
+
+[project]
+name = "Allianz Home pre-PoC trial"
+
+[brand]
+css    = "allianz-skin.css"
+engine = "engine.css"
+# INTERIM logo: rebuilt from a Figma raster (allianz-home-app design/brand/README.md).
+# Replace with the official Allianz SVG before anything leaves the trial.
+logo   = "assets/logos/allianz-wordmark.svg"
+model  = ""
+
+[back_page]
+heading    = "Pre-PoC Trial &amp; Support"
+trademarks = [
+  "Pre-PoC trial edition, December 2026. This guide describes trial equipment that is still being changed during the trial. Screens and steps may differ slightly from your kit.",
+  "Allianz and the Allianz logo are trademarks of Allianz SE. Android is a trademark of Google LLC. All other trademarks are the property of their respective owners.",
+]
+company    = "Trial support: Jonathan / Tom (Nube iO)"
+links      = [
+  { text = "Email: [TBC]", href = "#" },
+]
+contact    = "Phone: [TBC] · Monday to Friday, 9 am to 5 pm AEST"
+
+[assets]
+image_dir       = "img"
+doc_qr          = "no-doc-qr.png"
+app_qr_pattern  = "apk-qr[^)]*\\.png"
+badges          = ["no-badge"]
+screenshots_dir = "img/app"
+screenshot_alt  = "Allianz Home app screen"
+vector_dir      = "img/lcd"
+image_pairs     = []
+
+[assets.tier_overrides]
+
+[[guides]]
+file        = "Installation Guide.md"
+title       = "Allianz Home<br>Installation Guide"
+subtitle    = "Pre-PoC Trial · v0.1"
+cover_sub   = "INSTALLATION GUIDE · PRE-POC TRIAL"
+cover_image = "assets/images/cover-panel.png"
+toc         = false
+
+[[guides]]
+file        = "User Guide.md"
+title       = "Allianz Home<br>User Guide"
+subtitle    = "Pre-PoC Trial · v0.1"
+cover_sub   = "USER GUIDE · PRE-POC TRIAL"
+cover_image = "assets/images/cover-panel.png"
+toc         = false
+
+[[guides]]
+file        = "Plumbing Fitment Guide.md"
+title       = "Shut-off Valve<br>Plumbing Fitment Guide"
+subtitle    = "Pre-PoC Trial · v0.1 · Draft"
+cover_sub   = "PLUMBING FITMENT GUIDE · DRAFT"
+cover_image = "assets/images/cover-panel.png"
+toc         = false
