@@ -85,8 +85,10 @@ flowchart TD
 
 ## OpenVPN Service
 
-
 OpenVPN is an open-source software application that implements virtual private network (VPN) techniques for creating secure point-to-point or site-to-site connections in routed or bridged configurations and remote access facilities. Below are the steps on how to set up VPN on your device:
+
+### WAN Configuration (Public IP)
+Below are the steps on how to set up VPN on your device using a public IP address:
 
 1. Navigate to the devices section.
 2. Right-click on the device where you want to add the VPN and select `Configure Open VPN`.
@@ -95,7 +97,44 @@ OpenVPN is an open-source software application that implements virtual private n
 5. Right-click on the same device again and choose `Attach Virtual IP`.
 6. Wait for the prompt confirming that the virtual IP has been configured successfully.
 
-
 ![max800px](img/vpn-config.gif)
+
+<br/>
+
+### LAN Configuration (Local Network Tool)
+
+Below are the steps on how to set up VPN on your device using a local network tool in Rubix CE:
+
+**Generating the Authentication Token**
+
+1. Navigate to the supervisor section and right-click on the supervisor where you want to add the host device.
+2. Click `Login` and enter the required credentials to access the supervisor.
+3. Once logged in, click on add button ![add-button.png](../img/apps/add-button-blue.png) and select `OpenVPN only`. Enter a name for the authentication token and click `Generate`. This will generate an authentication token that you will need to use in the next steps. This token can be saved for future use or accessed later by logging into the supervisor and viewing the OpenVPN token.
+   
+![max800px](img/vpn-token1.png)
+
+<br/>
+
+**Configuring the VPN IP**
+
+1. Navigate to the "Tools" section by clicking on the wrench button ![wrench.png](img/wrench.png) in the bottom left of the sidebar.
+2. Click `Configure OpenVPN in LAN` to open the configuration interface.
+3. Enter the required configuration details.
+   - **Device IP**: Enter the IP address of the device you want to connect to the OpenVPN server (default is 192.168.15.10).
+   - **Device Rubix OS Port**: Specify the port number for Rubix OS (default is 1660).
+   - **Server**: Enter the server name. Only fill in the server name within the parentheses as shown in the example: ros-**(test)**.nube-iiot.com.
+   - **Token**: Enter the OpenVPN token generated in the server for authentication.
+4. Click the `Submit` button and wait for the VPN IP to be displayed in the field below labelled as `Configuration IP`.
+5. Copy/save the configured IP address to use for the VPN connection.
+6. Finally follow the steps outlined in section [Add Host](#add-host) to add the host device to the supervisor using the configured VPN IP address.
+
+![max800px](img/LAN-VPN.png)
+
+
+
+
+<!-- ![max800px](img/vpn-config.gif) -->
+
+
 
 
