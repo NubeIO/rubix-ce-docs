@@ -44,6 +44,9 @@ and allianz-home-backend (`dd1d141`).
 | TBC-20 | Both | Installer hand-over flow (app Installer mode, "I have a handover code", access Off / 14 / 90 days) | App / PO |
 | TBC-21 | User | Who replaces batteries, and how | Product |
 | TBC-22 | Both (back page) | Trademark owner line for Floconnex | PO |
+| TBC-25 | Installer | Clean Time zone screenshot (panel setup step 3) | FW (os shot) |
+| TBC-26 | Installer | Clean Leak protection screenshot | FW (os shot) |
+| TBC-27 | User | Number and wording of the emergency line the app's "Call Floconnex 24/7 emergency" button dials | PO |
 | TBC-24 | Installer | How the installer gets each panel's installer password (the QR carries it only while the panel has its default password; the Installer app cannot change it) | FW / PO |
 
 ## Not documented on purpose
@@ -73,13 +76,23 @@ and allianz-home-backend (`dd1d141`).
 Toolkit: copy of the Zoneconnex `pdf-toolkit` (doc-engine 1.0.0, unchanged) plus `floconnex-skin.css`,
 `project.toml` and the `docx/` scripts. DOCX has no Contents page (a Word TOC is a field Word asks to update).
 
+## Writing style (2026-12-12)
+
+Picture-led, after the tester kit's Remote Support manual: every task is a **Step**; each picture carries **red numbered
+callouts**, and the legend under it reads *Figure N: title.* 1 = ..., 2 = ...; the numbered steps under the picture point at
+the callouts, "(1)". Short sentences, Floconnex basic features only: no SDK, console, RSSI/SNR or remote-support detail.
+
+Callouts: `docs/Floconnex/pdf-toolkit/annotate/annotate.py` draws them from `annotate/figures.toml` (positions in source
+pixels). Originals stay in `img/orig/`, annotated copies go to `img/fig/`. After a new screenshot: replace the original, check
+the positions (`annotate.py img --grid SRC OUT` writes a 50 px grid), re-run `annotate.py img`, then rebuild PDF and DOCX.
+
 ## Screenshots
 
 Taken from the firmware and app evidence after the Floconnex rename (2026-12-10/11), named `fx-*.png`:
 splash, setup welcome, link to the app, linked, installer access, home, standby, valve closed, settings;
 app welcome, create account, leak detected.
 
-Still **placeholders from v0.2** (old Allianz rail logo, sample data, or Figma): `lcd/light-03-water.png`,
+Still **placeholders from v0.2** (now under `img/orig/`) (old Allianz rail logo, sample data, or Figma): `lcd/light-03-water.png`,
 `lcd/light-16-system-config.png`, `lcd/light-19-water-devices.png`, `lcd/leak-toast-real.png`,
 `lcd/toast-icon-warn-light.png`, `lcd/sim-*` (Wi-Fi), `app/A5-allow-alerts.png`, `app/03-step2-link.png` (dark theme),
 `app/B1-home.png`, `app/C2-close-valve-sheet.png`. Recapture all of them from the "latest" firmware and app.

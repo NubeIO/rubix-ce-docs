@@ -1,0 +1,126 @@
+# Callout positions for every guide figure. Source pixels, disc centre.
+# Originals: docs/Floconnex/img/orig/   Output: docs/Floconnex/img/fig/
+# Rebuild: pdf-toolkit/.venv/bin/python pdf-toolkit/annotate/annotate.py img
+
+# ---------- wall panel ----------
+[[figure]]
+src = "lcd/fx-splash.png"
+out = "panel-splash.png"
+marks = []
+
+[[figure]]
+src = "lcd/fx-setup-welcome.png"
+out = "panel-welcome.png"
+marks = [[365, 425, 1]]
+
+[[figure]]
+src = "lcd/sim-list-light.png"
+out = "panel-wifi-list.png"
+marks = [[40, 175, 1], [745, 538, 2]]
+
+[[figure]]
+src = "lcd/sim-bench-keys-light.png"
+out = "panel-wifi-password.png"
+marks = [[525, 277, 1], [862, 433, 2]]
+
+[[figure]]
+src = "lcd/sim-joined-light.png"
+out = "panel-wifi-joined.png"
+marks = [[525, 343, 1], [525, 270, 2]]
+
+[[figure]]
+src = "lcd/fx-link-to-app.png"
+out = "panel-link-code.png"
+marks = [[290, 275, 1], [690, 140, 2], [215, 352, 3]]
+
+[[figure]]
+src = "lcd/fx-linked.png"
+out = "panel-linked.png"
+marks = [[365, 278, 1], [350, 516, 2]]
+
+[[figure]]
+src = "lcd/fx-installer-access.png"
+out = "panel-installer-access.png"
+marks = [[115, 158, 1], [970, 236, 2], [970, 350, 3], [680, 468, 4]]
+
+[[figure]]
+src = "lcd/fx-home.png"
+out = "panel-home.png"
+marks = [[35, 100, 1], [365, 100, 2], [35, 315, 3], [365, 315, 4], [693, 100, 5], [35, 524, 6], [950, 25, 7]]
+
+[[figure]]
+src = "lcd/fx-standby.png"
+out = "panel-standby.png"
+marks = [[440, 506, 1]]
+
+[[figure]]
+src = "lcd/light-03-water.png"
+out = "panel-water.png"
+marks = [[150, 150, 1], [118, 430, 2], [122, 492, 3], [806, 330, 4]]
+
+[[figure]]
+src = "lcd/light-16-system-config.png"
+out = "panel-system-config.png"
+marks = [[585, 95, 1], [556, 228, 2], [975, 260, 3]]
+
+[[figure]]
+src = "lcd/fx-leak-popup.png"
+out = "panel-leak.png"
+marks = [[338, 355, 1], [275, 484, 2], [535, 484, 3]]
+
+[[figure]]
+src = "lcd/fx-valve-confirm.png"
+out = "panel-valve-confirm.png"
+marks = [[680, 360, 1], [535, 493, 2], [272, 493, 3]]
+
+[[figure]]
+src = "lcd/fx-valve-closed.png"
+out = "panel-valve-closed.png"
+marks = [[680, 360, 1], [250, 424, 2], [535, 493, 3]]
+
+[[figure]]
+src = "lcd/fx-settings.png"
+out = "panel-settings.png"
+marks = [[30, 108, 1], [395, 100, 2], [388, 198, 3], [703, 198, 4], [388, 458, 5], [703, 458, 6]]
+
+# ---------- Floconnex app (household) ----------
+[[figure]]
+src = "app/fx-welcome.png"
+out = "app-welcome.png"
+marks = [[75, 1516, 1], [150, 1620, 2]]
+
+[[figure]]
+src = "app/fx-create-account.png"
+out = "app-create-account.png"
+marks = [[735, 389, 1], [735, 613, 2], [735, 837, 3], [735, 1061, 4], [735, 1285, 5], [735, 1413, 6]]
+
+[[figure]]
+src = "app/A5-allow-alerts.png"
+out = "app-allow-alerts.png"
+marks = [[20, 488, 1], [20, 746, 2], [130, 805, 3]]
+
+[[figure]]
+src = "app/03-step2-link.png"
+out = "app-link-panel.png"
+marks = [[45, 700, 1], [100, 2090, 2], [410, 2228, 3]]
+
+[[figure]]
+src = "app/B1-home.png"
+out = "app-home.png"
+marks = [[20, 190, 1], [290, 366, 2], [20, 455, 3], [20, 790, 4]]
+
+[[figure]]
+src = "app/fx-leak-detected.png"
+out = "app-leak.png"
+marks = [[735, 1324, 1], [735, 1508, 2], [200, 1625, 3]]
+
+[[figure]]
+src = "app/C2-close-valve-sheet.png"
+out = "app-close-valve.png"
+marks = [[20, 727, 1], [150, 786, 2]]
+
+# ---------- Floconnex Installer app ----------
+[[figure]]
+src = "app/fx-installer-lora-tab.png"
+out = "installer-lora-tab.png"
+marks = [[232, 490, 1], [752, 490, 2], [448, 669, 3], [96, 965, 4], [128, 1190, 5], [464, 1640, 6]]

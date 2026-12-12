@@ -34,9 +34,9 @@ image_dir       = "img"
 doc_qr          = "no-doc-qr.png"
 app_qr_pattern  = "app-qr[^)]*\\.png"
 badges          = ["no-badge"]
-screenshots_dir = "img/app"
+screenshots_dir = "img/fig"
 screenshot_alt  = "Floconnex Home app screen"
-vector_dir      = "img/lcd"
+vector_dir      = "img/orig/lcd"
 image_pairs     = []
 
 [assets.tier_overrides]
