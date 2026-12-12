@@ -156,3 +156,20 @@ img[alt="max900px"] {
 .markdown ol ol ol { list-style: lower-alpha; }
 .markdown ol ol > li, .markdown ol ol ol > li { counter-increment: none; }
 .markdown ol ol > li::before, .markdown ol ol ol > li::before { content: none; }
+
+/* Callouts used by the print-ready guides (<div class="callout-info|warning|danger">).
+   The PDF toolkit styles them for print; these rules give the website the same cues. */
+.markdown .callout-info,
+.markdown .callout-warning,
+.markdown .callout-danger {
+  border-left: 4px solid;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+}
+.markdown .callout-info    { border-color: var(--ifm-color-info);    background: var(--ifm-color-info-contrast-background); }
+.markdown .callout-warning { border-color: var(--ifm-color-warning); background: var(--ifm-color-warning-contrast-background); }
+.markdown .callout-danger  { border-color: var(--ifm-color-danger);  background: var(--ifm-color-danger-contrast-background); }
+.markdown .callout-info > :last-child,
+.markdown .callout-warning > :last-child,
+.markdown .callout-danger > :last-child { margin-bottom: 0; }
