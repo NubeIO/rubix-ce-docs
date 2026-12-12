@@ -605,22 +605,9 @@ The full table in 0.1 V steps is in the *Floconnex User Guide*, Appendix A.
 
 Last reviewed 2026-12-12.
 
-```
-Home
- +-- bar at the bottom (Setup not finished / Not linked yet)
- +-- Settings (gear, top right)
-      +-- Account: Link this panel (when not linked)
-      +-- System configuration
-      |    +-- Water > All water devices > Add device
-      |    |         > Leak protection
-      |    +-- Electrical > All electrical devices > Add device
-      +-- Notifications, Home, Rates, Display
-      +-- Home > About this panel > Check for updates
-      +-- (swipe up)
-           +-- Time & location, Wi-Fi
-           +-- Installer access
-           +-- Factory reset
-```
+![Where each setting is on the wall panel.](img/fig/settings-map-installer.png)
+
+*Figure 44: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
 
 # Appendix C: Terms
 
