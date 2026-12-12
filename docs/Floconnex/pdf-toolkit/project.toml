@@ -1,0 +1,58 @@
+# ============================================================
+# project.toml — Floconnex Installer Guide and User Guide.
+# The only product-specific file in the toolkit (see the Zoneconnex
+# toolkit's INSTRUCTIONS.md for the pipeline). Paths are relative to
+# pdf-toolkit/; guide `file` paths are relative to docs/Floconnex/.
+#
+# PDF:  pdf-toolkit/build.sh --a4   |   pdf-toolkit/build.sh --a5
+# DOCX: pdf-toolkit/build-docx.sh
+# ============================================================
+
+[project]
+name = "Floconnex"
+
+[brand]
+css    = "floconnex-skin.css"
+engine = "engine.css"
+logo   = "assets/logos/Floconnex-horizontal-primary.svg"
+model  = ""
+
+[back_page]
+heading    = "Copyright &amp; Trademarks"
+trademarks = [
+  "Copyright © 2026 Nube iO. All rights reserved. Screens and steps may differ slightly from your kit as the software is updated.",
+  "Floconnex and the Floconnex logo are trademarks of Nube iO [TBC-22: confirm owner]. LoRa is a trademark of Semtech Corporation. Android and Google Play are trademarks of Google LLC. App Store is a service mark of Apple Inc. All other trademarks are the property of their respective owners.",
+]
+company    = "Nube iO"
+links      = [
+  { text = "nube-io.com", href = "https://nube-io.com" },
+]
+contact    = "Support: [TBC-10]"
+
+[assets]
+image_dir       = "img"
+doc_qr          = "no-doc-qr.png"
+app_qr_pattern  = "app-qr[^)]*\\.png"
+badges          = ["no-badge"]
+screenshots_dir = "img/app"
+screenshot_alt  = "Floconnex Home app screen"
+vector_dir      = "img/lcd"
+image_pairs     = []
+
+[assets.tier_overrides]
+
+[[guides]]
+file        = "Floconnex Installer Guide.md"
+title       = "Floconnex<br>Installer Guide"
+subtitle    = "Baseline for review · v0.1"
+cover_sub   = "INSTALLER GUIDE"
+cover_image = "assets/images/cover-panel.png"
+toc         = true
+
+[[guides]]
+file        = "Floconnex User Guide.md"
+title       = "Floconnex<br>User Guide"
+subtitle    = "Baseline for review · v0.1"
+cover_sub   = "USER GUIDE"
+cover_image = "assets/images/cover-panel.png"
+toc         = true

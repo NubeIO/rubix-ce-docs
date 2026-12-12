@@ -1,0 +1,43 @@
+/* ============================================================
+   Floconnex — BRAND SKIN
+   Source: Floconnex logo pack (allianz-home-app design/brand/floconnex,
+   PACK-README.txt): Nube teal #459AA4, Night Navy #07192C, Ink #0B2236.
+   Option B "Colour" (PO approved 2026-12-10).
+
+   Brand values only (colours, fonts). Layout lives in engine.css.
+   Load order: engine.css -> this file -> page-<size>.css.
+
+   Accent choice: the pack teal #459AA4 is 3.2:1 on white, too light
+   for white table-header text and small headings, so the accent is a
+   deeper shade of the same teal (#2C7A84, 4.9:1). The pack teal stays
+   for the cover rules, where it is decorative.
+   ============================================================ */
+
+:root {
+  /* ---- PALETTE ------------------------------------------- */
+  --accent:      #2C7A84;   /* deep Nube teal: headings, table headers */
+  --accent-dark: #07192C;   /* Night Navy */
+  --text:        #0B2236;   /* Ink: body text */
+  --text-soft:   #33475B;   /* secondary text */
+  --grey-rule:   #A6A6A6;   /* footer rule */
+  --grey-soft:   #7A8794;   /* captions */
+  --danger:      #C00000;   /* safety red */
+  --white:       #FFFFFF;
+
+  /* ---- TYPEFACE ------------------------------------------ */
+  --font:      Arial, Helvetica, sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  /* ---- DERIVED SURFACES (tinted by hand from the teal) ---- */
+  --table-border:   #C9D6D8;
+  --table-zebra:    #F1F7F8;
+  --callout-info:   #E6F2F3;
+  --callout-warn:   #FEF3C7;
+  --callout-warn-b: #E0A800;
+  --callout-danger: #FDE8EA;
+  --code-bg:        #F2F5F6;
+  --link:           #2C7A84;
+
+  /* ---- COVER --------------------------------------------- */
+  --cover-alt: #459AA4;     /* pack teal on the cover rules */
+}

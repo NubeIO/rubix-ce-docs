@@ -64,7 +64,7 @@ Connecting the shut-off valve to the water supply is **plumbing work**. Only a l
 3. Plug the USB cable into the panel and the adaptor, plug the adaptor into the power point and switch it on.
 4. The panel starts and shows the Floconnex logo for a few seconds.
 
-![max800px](img/lcd/splash-light.png)
+![max800px](img/lcd/fx-splash.png)
 
 <div class="callout-warning">
 
@@ -85,6 +85,8 @@ If the panel shows **Almost ready** instead, it has not been prepared for the cl
 ## 4.1 Welcome (step 1 of 4)
 
 On **Welcome to Floconnex Home**, tap **Start**.
+
+![max800px](img/lcd/fx-setup-welcome.png)
 
 ## 4.2 Wi-Fi (step 2 of 4)
 
@@ -122,7 +124,7 @@ The home uses this time zone once the app is linked.
 
 The panel shows **Your code**: a **6-digit code** and a QR code. This is how the household links the panel to their Floconnex Home app.
 
-![max800px](img/lcd/link-to-app-real.png)
+![max800px](img/lcd/fx-link-to-app.png)
 
 - **Household installing the kit yourself:** leave the panel on this screen and follow *Get started with the app* in the *Floconnex User Guide*. Then come back to section 6.
 - **Professional installer:** tap **Set up later**. The household links the panel at hand-over (section 10).
@@ -146,7 +148,7 @@ The panel's radio frequency is set once, with the Floconnex Installer app. Until
 3. Open **LoRa**, then **Change channel**, and pick the channel for the region [TBC-17: channel plan for Australia].
 4. On the panel, tap **Close**.
 
-> [Screenshot: panel "Scan with the Installer app": TBC-18]
+![max800px](img/lcd/fx-installer-access.png)
 
 ## 5.2 Add the devices
 

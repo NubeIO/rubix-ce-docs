@@ -24,3 +24,7 @@ docs/Zone Controller Stack/pdf-toolkit/__pycache__/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Floconnex PDF toolkit: local venv link
+docs/Floconnex/pdf-toolkit/.venv
+docs/Floconnex/pdf-toolkit/__pycache__/
