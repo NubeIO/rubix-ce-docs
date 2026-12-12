@@ -1,0 +1,367 @@
+---
+sidebar_position: 2
+---
+
+# Floconnex User Guide
+
+Floconnex watches your home's water and energy and tells you at once when water escapes. This guide shows you how to set up the Floconnex app and use your kit every day. The numbers on each picture match the numbers in the steps.
+
+You need one app: **Floconnex**. Inside the app and on the wall panel it is called **Floconnex Home**. Your installer uses a different app, *Floconnex Installer*; you do not need it.
+
+If your kit is not installed yet, start with the *Floconnex Installer Guide*.
+
+## At a glance
+
+<div class="glance">
+
+1. **Install** the Floconnex app.
+2. **Create** your account.
+3. **Allow** leak alerts.
+4. **Link** your wall panel with its 6-digit code.
+5. **Use** your kit: alerts, the valve, your water and energy.
+
+</div>
+
+# 1. Your kit
+
+| Part | What it does |
+|---|---|
+| **Wall panel** | Hears every sensor, spots a leak, shows the alert and controls the valve. |
+| **Leak sensors** | Tell the panel when they get wet. |
+| **Water meter sensor** and **energy meter sensor** | Measure the water and energy you use. |
+| **Main water valve** | Closes the water supply when you, or the panel, tell it to. |
+| **Floconnex app** | Alerts you anywhere and lets you close or open the valve. |
+
+<div class="callout-warning">
+
+**Important:** Leaks are detected on the wall panel. Keep it plugged in and switched on.
+
+</div>
+
+# 2. Install the Floconnex app
+
+1. **Install Floconnex** from your phone's app store [TBC-04: store links and QR codes].
+
+# 3. Create your account
+
+About 3 minutes. You need an email address.
+
+1. **Open the app and tap Get started.** Already have an account? Tap **I already have an account** and sign in.
+
+<img src={require("./img/fig/app-welcome.png").default} width="300" alt="Welcome." />
+
+*Figure @welcome: Welcome.* 1 = **Get started**. 2 = **I already have an account**.
+
+2. **Fill in the form and tap Create account.**
+
+<img src={require("./img/fig/app-create-account.png").default} width="300" alt="Create account." />
+
+*Figure @create-account: Create account.* 1 = **Your name**. 2 = **Email**. 3 = **Password**. 4 = **Create account**.
+
+Your username has 3 to 32 letters, numbers, dots, dashes or underscores. Your password has at least 8 characters.
+
+3. **Type the 6-digit code we email you.** This confirms your email address.
+
+# 4. Allow leak alerts
+
+1. **Keep Leak and valve alerts on and tap Allow notifications.**
+
+<img src={require("./img/fig/app-allow-alerts.png").default} width="300" alt="Get leak alerts even on silent." />
+
+*Figure @alerts: Get leak alerts even on silent.* 1 = **Leak and valve alerts**. 2 = **Allow notifications**. 3 = **Not now**.
+
+<div class="callout-warning">
+
+**Important:** If you tap **Not now**, you get no leak alerts on your phone. Turn them on later in your phone's settings for Floconnex.
+
+</div>
+
+# 5. Link your wall panel
+
+About 3 minutes. Stand next to the wall panel.
+
+## 5.1 Find the code on the panel
+
+The panel shows a 6-digit code at the end of its setup. Not on the screen any more? On Home, tap the bar *Not linked yet · Link to the app*, or follow these steps:
+
+1. **On the panel's Home, tap Settings** (Figure @home, 4).
+2. **Tap Link this panel.**
+
+![Settings on a panel that is not linked.](img/fig/panel-settings-unlinked.png)
+
+*Figure @unlinked: Settings, not linked yet.* 1 = *No account linked*. 2 = **Link this panel**.
+
+The card also says *This panel is not linked yet*. The same code is in **Settings › Home › Link to the app**.
+
+![The code on the panel.](img/fig/panel-link-code.png)
+
+*Figure @code: Link to the app.* 1 = the 6-digit code. 2 = the same code as a QR code. 3 = time left; a new code comes every 10 minutes.
+
+## 5.2 Link it in the app
+
+1. **In the app, tap Set up a new home.** Your installer gave you a hand-over code? Tap **I have a handover code** instead [TBC-20].
+2. **Type a Home name and tap Continue.** The home's location comes from the wall panel.
+3. **Type the 6-digit code, or tap Scan QR code and scan the panel.** Then **tap Link panel.**
+
+<img src={require("./img/fig/app-link-panel.png").default} width="300" alt="Link your wall panel." />
+
+*Figure @link-panel: Link your wall panel.* 1 = the code boxes. 2 = **Link panel**. 3 = **Link later**.
+
+4. **Check the panel.** It shows **Linked** with your home's name, then opens Home by itself.
+
+![The panel is linked.](img/fig/panel-linked.png)
+
+*Figure @linked: Linked.* 1 = your home's name. 2 = **Open dashboard**.
+
+**If something goes wrong**
+
+| What you see | What to do |
+|---|---|
+| *No panel has this code. Check the 6 digits.* | Read the code on the panel again. |
+| *This code ran out. Read the new code on the panel.* | Type the new code. |
+| *The panel is not connected to the cloud right now.* | Check the panel's power and Wi-Fi, then try again. |
+| *This panel already belongs to a home.* | Its owner must unlink it first. |
+| *Only the home owner can link a panel.* | Ask the owner to link it. |
+
+<div class="callout-info">
+
+**Note:** Software 0.10.11 only: **Settings** keeps showing *This panel is not linked yet* until the panel restarts. Version 0.10.12 fixes this and arrives by software update.
+
+</div>
+
+# 6. Use the wall panel
+
+## 6.1 Home
+
+![The panel's Home screen.](img/fig/panel-home.png)
+
+*Figure @home: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Analysis**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
+
+- **Tap a tile** to open its page. Tap the back arrow to return.
+- **The bar at the bottom** reads *Your home is protected* when all is well.
+- **Pull down from the top edge** for Quick settings: Wi-Fi, theme, text size, brightness.
+- **After a while without a touch** the panel shows a clock. Touch it to wake it.
+
+## 6.2 Water
+
+![The Water page.](img/fig/panel-water.png)
+
+*Figure @water: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
+
+## 6.3 Settings
+
+1. **On Home, tap Settings** (Figure @home, 4). **Swipe up** on the right-hand column to see more.
+
+![Settings.](img/fig/panel-settings-top.png)
+
+*Figure @settings: Settings.* 1 = **Account**. 2 = **System configuration**: your devices and their batteries. 3 = **About this panel**: version and updates. 4 = swipe up here.
+
+Further down are **Time & location**, **Wi-Fi** and **Installer access** (for your installer). The full map is in *Appendix B*.
+
+<div class="callout-danger">
+
+**Warning:** Do not use **Factory reset** unless support asks you to. It erases the Wi-Fi and every sensor and valve. Until they are added again, the panel raises no leak alert.
+
+</div>
+
+# 7. When there is a leak
+
+Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless your installer turned on automatic closing.
+
+1. **Close the valve.** In the app, hold **Hold to close water valve** for 1 second. On the panel, tap **View water**, then **Close valve**.
+
+![A leak on the panel.](img/fig/panel-leak.png)
+
+*Figure @leak-panel: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+
+<img src={require("./img/fig/app-leak.png").default} width="300" alt="A leak in the app." />
+
+*Figure @leak-app: A leak in the app.* 1 = **Hold to close water valve**. 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
+
+2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
+3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
+4. **A false alarm** (a mop, a spilled glass): **tap It's a false alarm**, then **Yes, false alarm** in *Is this a false alarm?* (**Keep alert** goes back). The alert stays open until the sensor reports dry. Dry the sensor and put it back.
+5. **When the sensor is dry**, the panel shows **Leak stopped**. **Tap Acknowledge.**
+6. **Open the valve again** (section 8). It never reopens by itself.
+
+<div class="callout-danger">
+
+**Warning:** If water is near power points, appliances or the switchboard, keep away and call an electrician or emergency services.
+
+</div>
+
+# 8. Close or open the valve
+
+## 8.1 On the wall panel
+
+1. **Open Water and tap Close valve** (Figure @water, 3).
+2. **Tap Close valve** to confirm.
+
+![Confirm closing the valve.](img/fig/panel-valve-confirm.png)
+
+*Figure @valve-confirm: Water valve.* 1 = the valve now. 2 = **Close valve**. 3 = **Cancel**.
+
+3. **Wait for Closed, then tap Done.** The valve confirms when it has closed.
+
+![The valve is closed.](img/fig/panel-valve-closed.png)
+
+*Figure @valve-closed: Closed.* 1 = **Closed**. 2 = *Valve closed, confirmed by the valve*. 3 = **Done**.
+
+To open it, tap **Open valve** on the same page.
+
+## 8.2 In the app
+
+1. **On Home, tap Close on the main water valve card.**
+
+<img src={require("./img/fig/app-home.png").default} width="300" alt="The app's Home tab." />
+
+*Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles. 4 = the tabs.
+
+2. **Tap Close valve** to confirm. To open it again, tap **Open**: there is no second question.
+
+<img src={require("./img/fig/app-close-valve.png").default} width="300" alt="Confirm in the app." />
+
+*Figure @app-close: Close the valve?* 1 = **Close valve**. 2 = **Cancel**.
+
+| Who | Can close | Can open |
+|---|---|---|
+| Anyone at the wall panel | Yes | Yes |
+| Home owner, in the app | Yes | Yes |
+| Members, in the app | Yes | No |
+
+<div class="callout-info">
+
+**Note:** The valve saves its battery and checks in about every 15 minutes, so closing can take that long. After 20 minutes without an answer you see **Valve not changed**: check the valve has power and try again.
+
+</div>
+
+# 9. Share your home
+
+Up to 10 people can share a home. Owners can open and close the valve; Members can close it. Only owners can invite or remove people.
+
+1. **The other person installs Floconnex and creates an account.**
+2. **Open Settings › Household › Invite someone.**
+3. **Type their username or email and tap Send invitation.**
+
+> [Picture: Invite someone: U11]
+
+# 10. Update the panel software
+
+About 10 minutes. Keep the panel plugged in.
+
+**In the app:** when a new version is ready, **Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
+
+**On the panel:**
+
+1. **Open Settings › About this panel** (Figure @settings, 3).
+2. **Tap Check for updates, then Download and install.** The panel shows **Updating software. Do not unplug.** and a countdown. Then the screen turns off.
+3. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself and shows **Confirmed** after about a minute.
+
+> [Pictures: Update available in the app and on the panel: U12, P01]
+
+**If something goes wrong**
+
+| What you see | What to do |
+|---|---|
+| **The update to … failed** and a reason | Check the Wi-Fi, then tap **Try again**. Your panel keeps the version it had. |
+| The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |
+
+**Roll back** in **About this panel** returns to the earlier version. Use it only if support asks you to.
+
+# 11. If the panel loses Wi-Fi
+
+The panel keeps protecting your home without Wi-Fi: leak detection, the alert on the panel and the valve all keep working. Only your phone cannot reach the panel meanwhile.
+
+| What you see | What it means |
+|---|---|
+| **No Wi-Fi connection** · "The panel lost its Wi-Fi. It reconnects by itself; the app cannot reach it meanwhile." | The router is off or out of range. Check it. |
+| **Cannot reach the Floconnex cloud** | The Wi-Fi works but the internet does not. Check the router. |
+| **Back online** | Everything works again. |
+
+To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password changes, tap **Change network** there.
+
+# 12. Batteries
+
+The sensors and the valve run on batteries. The panel tells you when one is low.
+
+![A battery is low.](img/fig/panel-battery-low.png)
+
+*Figure @battery-low: Battery low.* 1 = the device and its battery.
+
+![A battery is almost empty.](img/fig/panel-battery-critical.png)
+
+*Figure @battery-critical: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+
+| Battery | What you see | What to do |
+|---|---|---|
+| 20 % or less | The bar on Home names the device, for example *Water meter battery low (15 %)*. | Plan a new battery [TBC-21]. |
+| 10 % or less, leak sensor or valve | **Battery almost empty** · *Replace it now*. | Replace it now. |
+
+The message goes away when the battery reports more than 20 % again. Every battery is listed in **Settings › System configuration**, under **All water devices**. The full table is in *Appendix A*.
+
+# 13. Look after your kit
+
+- Wipe the panel with a soft, dry cloth.
+- Do not cover the leak sensors, and do not leave them standing in water.
+- Do not open the panel, the sensors or the valve.
+
+**Contact support** [TBC-10: name, email, phone and hours]. Give your home's name, what happened and when, and a photo of the panel screen.
+
+# Appendix A: Battery levels
+
+Last reviewed 2026-12-12.
+
+Each sensor and the valve reports its battery voltage. The panel shows it as a percent. **Low** is 20 % or less; **critical** is 10 % or less.
+
+| Voltage | Meter sensors | Main water valve | Leak sensor |
+|---|---|---|---|
+| 4.2 V | 100 % | 100 % | 100 % |
+| 4.1 V | 100 % | 90 % | 100 % |
+| 4.0 V | 100 % | 80 % | 100 % |
+| 3.9 V | 100 % | 73 % | 100 % |
+| 3.8 V | 100 % | 67 % | 100 % |
+| 3.7 V | 100 % | 60 % | 100 % |
+| 3.6 V | 92 % | 40 % | 100 % |
+| 3.5 V | 85 % | 27 % | 100 % |
+| 3.4 V | 77 % | **17 % (low)** | 100 % |
+| 3.3 V | 69 % | **10 % (critical)** | 100 % |
+| 3.2 V | 62 % | 7 % | 100 % |
+| 3.1 V | 54 % | 3 % | 95 % |
+| 3.0 V | 46 % | 0 % | 82.5 % |
+| 2.9 V | 38 % | 0 % | 70 % |
+| 2.8 V | 31 % | 0 % | 40 % |
+| 2.7 V | 23 % | 0 % | **20 % (low)** |
+| 2.6 V | **15 % (low)** | 0 % | **10 % (critical)** |
+| 2.5 V | **8 % (critical)** | 0 % | 5 % |
+| 2.4 V | 0 % | 0 % | 3 % |
+| 2.3 V | 0 % | 0 % | 2 % |
+| 2.2 V | 0 % | 0 % | 0 % |
+
+# Appendix B: Settings map
+
+Last reviewed 2026-12-12.
+
+```
+Home
+ +-- tiles: Weather, Water, Electrical, Analysis
+ +-- Settings (gear, top right)
+      +-- Account (your name, this panel, help)
+      +-- System configuration (devices and batteries)
+      +-- Notifications, Home, Rates, Display
+      +-- Home > About this panel > Check for updates
+      +-- (swipe up)
+           +-- Time & location, Wi-Fi
+           +-- Installer access (for your installer)
+           +-- Factory reset (only if support asks)
+```
+
+# Appendix C: Terms
+
+| Term | Meaning |
+|---|---|
+| Wall panel | The touch screen on the wall. It runs your home's protection. |
+| Floconnex app | Your phone app. Shown as *Floconnex Home* inside the app and on the panel. |
+| Home, household | Your home, and the people who share it in the app. |
+| Owner, Member | The owner set up the home. Members can see it and close the valve. |
+| Leak sensor | A disc on the floor that detects water. |
+| Main water valve | The valve that closes your water supply. |
