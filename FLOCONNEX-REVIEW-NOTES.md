@@ -60,6 +60,7 @@ and allianz-home-backend (`dd1d141`).
 - App `strings.xml:234` points to panel path "Settings › Account › Linked phones › Link a phone", which does not exist on the panel.
 - FW manual `steps/15` (MT-ALZPNL-323) still says "Allianz Home app"; Help & support / Privacy QR codes reportedly still point to allianz.com (MT-ALZPNL-212/213).
 - FW manual `steps/02` (MT-ALZPNL-044), backend `FAQ.md:441` and `MULTI-USER.md:20` say the home location is set in the app; code says panel only.
+- Installer app finds panels by mDNS: phone and panel must be on the same network, otherwise re-scan the panel QR. **Planned (operator, 2026-12-12):** the panel will open its own access point for the installer, removing the network dependency; the guide carries a "Coming soon" note to update then.
 - Installer app has no region selector: the LoRa plan is fixed CH1..CH5 = 919.0..920.6 MHz (AU915 band). Confirm for non-AU sites.
 - Link screen shows "Code expires in 04:50" next to "New code every 10 min" (known issue K4).
 - Panel *Installer access* screen still says "Open **Allianz** Installer on your phone" (visible in `img/lcd/fx-installer-access.png`).
