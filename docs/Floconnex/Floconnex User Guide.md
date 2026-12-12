@@ -83,7 +83,7 @@ You need the **6-digit code** on the wall panel. The panel shows it at the end o
 
 *Figure 4: The code on the panel.* 1 = the 6-digit code. 2 = the same code as a QR code. 3 = time left; a new code comes every 10 minutes.
 
-**Panel no longer showing the code?** Flow: **Home › Settings › Link this panel**.
+**Panel no longer showing the code?** On Home, tap the bar *Not linked yet · Link to the app*, or follow **Home › Settings › Link this panel**:
 
 1. On the panel's **Home**, tap **Settings** (Figure 8, 7).
 
@@ -154,7 +154,7 @@ Home
 
 ![max800px](img/fig/panel-settings-top.png)
 
-*Figure 9: Settings.* 1 = **Account**. 2 = **System configuration**. 3 = **Notifications**. 4 = **Home**. 5 = **Rates**. 6 = **Display**. 7 = swipe up here to see more.
+*Figure 9: Settings.* 1 = **Account**. 2 = **System configuration**. 3 = **Notifications**. 4 = **Home**. 5 = **Rates**. 6 = **Display**. 7 = swipe up here to see more. 8 = **About this panel** (version and software updates).
 
 2. To see more, put your finger on the right-hand column (7) and **swipe up**.
 
@@ -294,7 +294,15 @@ Members see everything and can close the valve, but cannot open it, invite peopl
 
 ## 9.3 Software updates
 
-When a new version is ready for your panel, the app shows **Update available** in **Settings › Devices**. The owner taps **Install now** (or **Later**). Keep the panel powered while it updates.
+When a new version is ready for your panel, the app shows **Update available** in **Settings › Devices**. The owner taps **Install now** (or **Later**).
+
+On the panel itself: **Home › Settings › About this panel** (Figure 9, 8) **› Check for updates › Download and install**.
+
+<div class="callout-warning">
+
+During an update the panel shows *Updating software. Do not unplug.*, then **the screen turns off for about 3 to 10 minutes**. This is normal. Keep the panel plugged in: it restarts by itself on the new version.
+
+</div>
 
 # 10. Panel settings
 
@@ -303,7 +311,7 @@ Open **Home › Settings** (section 6.2). What each part does:
 - **Account** (Figure 9, 1): your name, your home and this panel; help and privacy.
 - **System configuration** (Figure 9, 2): the devices in your kit with their battery, and which tiles show on Home.
 - **Notifications** (Figure 9, 3): leak alerts, severe weather, weekly report.
-- **Home** (Figure 9, 4): address, household, linked devices, about this panel.
+- **Home** (Figure 9, 4): address, household, linked devices, and **About this panel** (Figure 9, 8): the panel's version and software updates.
 - **Rates** (Figure 9, 5): electricity and water prices, used for the cost figures.
 - **Display** (Figure 9, 6): light or dark theme, °C or °F, text size.
 - **Time & location** (Figure 10, 1): time zone, and your home's location, used by the app and the weather.
