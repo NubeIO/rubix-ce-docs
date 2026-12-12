@@ -4,7 +4,14 @@ sidebar_position: 2
 
 # Floconnex User Guide
 
-Floconnex watches your home's water and energy, and tells you quickly when water escapes. This guide is for the household: setting up the **Floconnex Home** app, using the wall panel every day, and what to do when there is a leak.
+Floconnex watches your home's water and energy, and tells you quickly when water escapes. This guide is for the household: setting up the **Floconnex** app, using the wall panel every day, and what to do when there is a leak.
+
+| App | For | Guide |
+|---|---|---|
+| **Floconnex** | You, the household: alerts, valve control and everyday use | This guide |
+| **Floconnex Installer** | Your installer only: sets up the panel and its devices | *Floconnex Installer Guide* |
+
+You only need the **Floconnex** app. Inside the app, its name reads *Floconnex Home*.
 
 If your kit is not installed yet, start with the *Floconnex Installer Guide*.
 
@@ -23,7 +30,7 @@ If your kit is not installed yet, start with the *Floconnex Installer Guide*.
 | **Water meter sensor** | On your water meter | Measures how much water your home uses. |
 | **Electricity meter sensor** | On your electricity meter | Measures how much energy your home uses. |
 | **Shut-off valve** | On your water supply | Closes the water supply when told to by the panel or the app. |
-| **Floconnex Home app** | Your phone | Alerts you anywhere, shows your home and lets you open or close the valve. |
+| **Floconnex app** | Your phone | Alerts you anywhere, shows your home and lets you open or close the valve. |
 
 <div class="callout-warning">
 
@@ -35,7 +42,7 @@ Leak detection happens **on the wall panel**. Keep the panel plugged in and swit
 
 ## 2.1 Install the app
 
-Install **Floconnex** on your phone [TBC-04: Google Play / App Store links or APK, and QR codes]. The app's name on your phone is *Floconnex*.
+Install the **Floconnex** app on your phone [TBC-04: Google Play / App Store links and QR codes]. Do not install *Floconnex Installer*: that app is for installers.
 
 ## 2.2 Create your account
 
@@ -207,7 +214,7 @@ The app reaches the valve through the wall panel. If the panel is offline, nothi
 
 </div>
 
-# 6. The Floconnex Home app
+# 6. The Floconnex app
 
 <img src={require("./img/app/B1-home.png").default} width="300" />
 

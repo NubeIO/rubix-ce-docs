@@ -9,9 +9,16 @@ This guide takes a Floconnex kit from a closed box to a working, protected home.
 | You are | What to read |
 |---|---|
 | **A household installing a kit that came ready-paired** | Every section **except** the ones marked **Installer only**. Your kit's sensors and valve already know your wall panel. |
-| **A professional installer** | Every section, including the **Installer only** ones (radio setup, adding devices, leak protection, software update and hand-over). |
+| **A professional installer** | Every section, including the **Installer only** ones: the **Floconnex Installer** app (radio channel, adding devices, backup), leak protection, software update and hand-over. |
 
-When the panel is set up, the household continues with the *Floconnex User Guide*: installing the **Floconnex Home** app, linking the panel and everyday use.
+There are two Floconnex apps and two guides:
+
+| App | For | Guide |
+|---|---|---|
+| **Floconnex Installer** | The installer: commissions the panel and its devices on site | This guide |
+| **Floconnex** | The household: alerts, valve control and everyday use | *Floconnex User Guide* |
+
+When the panel is set up, the household continues with the *Floconnex User Guide*: installing the Floconnex app, linking the panel and everyday use.
 
 <div class="callout-info">
 
@@ -23,7 +30,7 @@ When the panel is set up, the household continues with the *Floconnex User Guide
 
 | Item | Qty | What it does |
 |---|---|---|
-| Floconnex wall panel (touch screen) | 1 | Shows the home's water, energy and alerts. It talks to every sensor and the valve by radio (LoRa®), and connects the home to the Floconnex Home app over Wi-Fi. |
+| Floconnex wall panel (touch screen) | 1 | Shows the home's water, energy and alerts. It talks to every sensor and the valve by radio (LoRa®), and connects the home to the household's Floconnex app over Wi-Fi. |
 | USB power adaptor and cable | 1 | Powers the wall panel from a normal power point. |
 | Water meter sensor | 1 | Fits to the water meter and counts the water the home uses. |
 | Electricity meter sensor (optical) | 1 | Sits on the electricity meter and reads its flashing light to measure energy use. |
@@ -45,7 +52,7 @@ You will need:
 - The household's **Wi-Fi name and password** [TBC-02: supported Wi-Fi bands].
 - A **power point** near where the wall panel will sit.
 - Access to the **water meter** and the **electricity meter**.
-- **Installer only:** a phone with the **Floconnex Installer** app, signed in with your installer account [TBC-04: where installers get the app].
+- **Installer only:** a phone with the **Floconnex Installer** app (section 5.1), on the **same Wi-Fi** as the panel, and the panel's installer password [TBC-24].
 
 <div class="callout-danger">
 
@@ -135,49 +142,127 @@ A new code appears every **10 minutes**. Always type the code that is on the scr
 
 </div>
 
-# 5. Installer only: radio and devices
+# 5. Installer only: the Floconnex Installer app
 
 Skip this section if your kit came ready-paired.
 
-## 5.1 Set the LoRa radio frequency
+The **Floconnex Installer** app is the installer's tool. It connects straight to a wall panel over the home's Wi-Fi to set the panel's radio channel, add and manage the sensors and the valve, and back up or reset the panel. It is a different app from **Floconnex**, the household's app: the household never needs the Installer app.
 
-The panel's radio frequency is set once, with the Floconnex Installer app. Until it is set, the panel shows **Ask your installer to set the LoRa frequency** when a device is added.
+## 5.1 Install the app
 
-1. On the panel, open **Settings › Installer access**. The panel shows **Scan with the Installer app**: a QR code and the **Panel ID**.
-2. In the Floconnex Installer app, scan the QR code.
-3. Open **LoRa**, then **Change channel**, and pick the channel for the region [TBC-17: channel plan for Australia].
-4. On the panel, tap **Close**.
+1. Install **Floconnex Installer** on your phone [TBC-04: Google Play and App Store / TestFlight links]. It needs Android 9 or later.
+2. Open it. There is no account to create: you log in to each panel separately (section 5.2).
+3. Allow the camera when asked. The app uses it to scan QR codes on the panel and on device labels.
+
+<div class="callout-info">
+
+The phone must be on the **same Wi-Fi as the panel**. The app finds panels on the local network and talks to them directly, not through the cloud.
+
+</div>
+
+## 5.2 Find the panel and log in
+
+1. Open the app. The home screen, **Find your gateway**, lists every panel the phone can hear under **Panels found**. A new panel shows as *Panel* plus the last characters of its ID, and *Not named yet*.
+2. Tap **Connect** on your panel.
+3. Log in:
+    - **Username:** `installer` (already filled in);
+    - **Password:** the panel's installer password [TBC-24: where the installer gets the panel password]; or tap **Scan the panel QR** and scan the code the panel shows in **Settings › Installer access**. While the panel still has its default password, the QR code carries it and you do not need to type anything.
+4. Tap **Log in**. The app checks the panel's address and logs in. When it shows **Verified**, tap **Open gateway**.
 
 ![max800px](img/lcd/fx-installer-access.png)
 
-## 5.2 Add the devices
+If the panel is not listed, tap **Address** and type the panel's IP address, or tap **Scan label QR**.
+
+<div class="callout-info">
+
+The app never saves the password. The session ends after **15 minutes** without use, or when the panel restarts: tap **Log in again**.
+
+</div>
+
+The panel screen in the app has three tabs, **Overview**, **LoRa** and **Events**, and buttons at the top for notices, refresh, **Manage** (wrench) and log out (door).
+
+<img src={require("./img/app/fx-installer-lora-tab.png").default} width="300" />
+
+## 5.3 Set the LoRa channel
+
+Each panel uses one LoRa radio channel. Up to **5 panels** can share a building, each on its own channel:
+
+| Channel | Frequency |
+|---|---|
+| CH1 (default) | 919.0 MHz |
+| CH2 | 919.4 MHz |
+| CH3 | 919.8 MHz |
+| CH4 | 920.2 MHz |
+| CH5 | 920.6 MHz |
+
+1. Open the **LoRa** tab. The **LoRa channel** card shows the panel's channel, or *Frequency not set*.
+2. Tap **Set frequency** (or **Change channel**). Channels already used by other panels nearby are greyed out; the lowest free channel is selected for you.
+3. Tap **Set CH1** (or the channel you chose).
+
+<div class="callout-warning">
+
+Set the channel **before** adding devices. Changing it later needs **Force change**, and then every device must be woken again (hold its button for 3 seconds) to rejoin on the new channel.
+
+</div>
+
+## 5.4 Add the devices
 
 Repeat for each sensor and the valve. A panel takes up to **12 devices**, of which up to **4 valves**.
 
-1. On the panel, open **Settings › System configuration**, then **Water** (leak sensor, water meter, valve) or **Electrical** (electricity meter).
-2. Tap **Add device** and choose what you are adding:
+1. On the **LoRa** tab, tap **Add**.
+2. **Which device?** Pick the device from the list the panel has **heard**, or tap **Scan device label** and scan the QR code on the device. You can also type the **Device address**: the 8 characters (0-9, A-F) on the label. Leave the **Device key** as it is unless the label shows its own key. Tap **Next: kind and name**.
+3. **What is it?** Choose the kind:
 
-| On the panel | Device |
+| In the app | Device |
 |---|---|
-| Leak sensor | Leak sensor |
-| Water meter | Water meter sensor (reed pulse meter) |
+| Water leak sensor | Leak sensor |
+| Water meter | Water meter sensor (reed) |
+| Optical power meter | Electricity meter sensor |
 | Water valve | Shut-off valve |
-| Energy meter | Electricity meter sensor (optical pulse reader) |
 
-3. Type the device's **LoRa address**: the 8 characters (0-9, A-F) on its label.
-4. Choose the key: **Gateway default key**, unless the device came with its own key (**Own key**).
-5. Give the device a **Name** and a **Room**. The household sees these names in alerts, so use plain words (*Kitchen sink*, *Laundry*).
-6. On **Check and add**, tap **Add device**. The panel shows **Waiting for** the device, with a 3-minute countdown.
-7. Wake the device: hold its button for **3 seconds**: **Boot** on the leak sensor, **USR** on the meters and the valve.
-8. When the panel shows that the device **is added**, tap **Add another** or **Done**.
+4. Type a **Name** of up to 12 characters, in plain words the household understands (*Kitchen sink*, *Laundry*). Tap **Next: review**.
+5. **Review and add:** check the details and tap **Add to gateway**.
+6. Wake the device: hold its button for **3 seconds**: **Boot** on the leak sensor, **USR** on the meters and the valve. The app waits for the device's first message.
+7. When the app shows **Added and reporting**, tap **Done**.
 
-![max800px](img/lcd/light-19-water-devices.png)
+You can tap **Continue in the background** and add the next device while the app waits.
 
-> [Screenshots: Add device steps: TBC-18]
+> [Screenshots: Add device steps in the Floconnex Installer app: TBC-18]
 
-## 5.3 Leak protection
+| If the app says | Do this |
+|---|---|
+| The device *is already on* this panel | It only gets its key set: tap **Set key on gateway**. |
+| The device is already on another panel | Remove it from that panel first. |
+| *Panel is full (12 of 12 devices)* | Remove a device to add another. |
+| *4 of 4 valves* | The panel already has 4 valves. |
 
-By default, a leak **raises an alert only**: the valve does **not** close by itself. Agree with the household whether the valve should close automatically, then set it:
+<div class="callout-info">
+
+Devices can also be added on the panel itself: **Settings › System configuration › Water** (or **Electrical**) **› Add device**. The steps are the same: address, key, name and room, then hold the device's button for 3 seconds.
+
+</div>
+
+## 5.5 Rooms, names and device status
+
+On the **LoRa** tab, tap a device to see its type, room, battery, signal (RSSI, SNR) and when it was **last seen**.
+
+- **Rename** a device, or **Remove** it from the panel.
+- **Add room** creates a room (up to 8), then assign each device to its room. The household sees room names in leak alerts.
+- A device marked *Waiting for first report* has not been heard yet; *offline* or *silent* means it has stopped reporting.
+
+## 5.6 Manage the panel
+
+Tap the **wrench** at the top of the panel screen:
+
+- **LoRa backup (replacement gateway):** **Save to file** keeps the address, kind and name of every device. Use **Open file** on a replacement panel; each device then gets added again by scanning its label (a backup holds no radio keys).
+- **Panel name:** **Rename** the panel so it is easy to find in the app.
+- **Factory reset…:** wipes the panel's devices and settings. You confirm by typing the panel's ID. Use it only when you must start again.
+
+The **Events** tab lists what this phone did with the panel; tap **Share** to send it to support.
+
+## 5.7 On the panel: leak protection
+
+By default, a leak **raises an alert only**: the valve does **not** close by itself. Agree with the household whether the valve should close automatically, then set it on the panel:
 
 1. Open **Settings › System configuration › Water › Leak protection**.
 2. Turn on **Close valves automatically** if the household wants it.
@@ -186,11 +271,11 @@ By default, a leak **raises an alert only**: the valve does **not** close by its
 
 <div class="callout-info">
 
-Valves **never reopen by themselves**. After a leak, someone always opens the valve again on the panel or in the app. The same switch is in the panel's Quick settings as **Leak auto-close**.
+Valves **never reopen by themselves**. After a leak, someone always opens the valve again on the panel or in the Floconnex app. The same switch is in the panel's Quick settings as **Leak auto-close**.
 
 </div>
 
-## 5.4 Software update
+## 5.8 On the panel: software update
 
 1. Open **Settings › About › Software update**.
 2. If the panel shows that an update is available, tap **Download and install**. The panel shows progress, restarts, then shows **Updated to** the new version.
@@ -267,7 +352,7 @@ Do this once with the household, so they know what a leak alert looks like.
 
 1. Put a leak sensor in a shallow dish with a few millimetres of water, or wipe a wet cloth across its contacts.
 2. Within about a minute the panel wakes up and shows a red **Leak detected** card with the room name. Phones linked to the home get a **leak alert**.
-3. If **Close valves automatically** is on (section 5.3), the valve card shows **Closing…**, then **Closed** when the valve confirms. This can take up to about 15 minutes.
+3. If **Close valves automatically** is on (section 5.7), the valve card shows **Closing…**, then **Closed** when the valve confirms. This can take up to about 15 minutes.
 
 ![max800px](img/lcd/leak-toast-real.png)
 
@@ -288,9 +373,12 @@ The panel has **no speaker**. Alerts are shown on the screen and sent to phones;
 | The panel will not join Wi-Fi | Re-enter the password; move the panel closer to the router. |
 | The panel shows **Almost ready** | The panel was not prepared for the cloud. Contact support with the **Panel ID** shown. |
 | The link code shows `--` | Wait up to 90 seconds. The code appears by itself once the panel reaches the cloud. |
-| **Add device** says *Ask your installer to set the LoRa frequency* | Set the frequency first (section 5.1). |
-| **Waiting for** the device runs out | Check the address on the label, hold the device's button for 3 seconds again, and stay within range. |
+| The panel says *Ask your installer to set the LoRa frequency* | Set the channel in the Floconnex Installer app first (section 5.3). |
+| The app or panel stops waiting for a device | Check the address on the label, hold the device's button for 3 seconds again, and stay within range. |
 | A device shows `--` or no data | Wait 15 minutes. Check it is in place and switched on. |
+| The Installer app does not list the panel | Check the phone is on the same Wi-Fi as the panel, then tap **Address** and type the panel's IP address. |
+| The Installer app says *LCD refused the remote password* | Type the password again. After 5 wrong tries the panel locks logins for a short time. |
+| The Installer app says the panel *is not provisioned yet* | The panel has no security certificate yet. Contact support with the **Panel ID**. |
 | The valve stays on **Closing…** | Normal for up to about 15 minutes. After 20 minutes the panel shows **Valve not changed**: check the valve is switched on, then try again. |
 
 # 10. Hand over to the household
@@ -302,7 +390,8 @@ Before you leave:
     - On the panel, open **Settings › Home** to show the link code.
     - The household follows *Get started with the app* in the *Floconnex User Guide*.
 3. Walk the household through the leak test (section 8.2) and opening the valve.
-4. Tell the household whether the valve closes automatically on a leak (section 5.3).
+4. Tell the household whether the valve closes automatically on a leak (section 5.7).
+5. Log out of the panel in the Floconnex Installer app (door icon).
 
 # 11. Getting help
 

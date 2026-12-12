@@ -10,8 +10,8 @@ and allianz-home-backend (`dd1d141`).
 
 | Guide | Reader |
 |---|---|
-| Floconnex Installer Guide | Both: a household installing a ready-paired kit, and a professional installer (sections marked **Installer only**) |
-| Floconnex User Guide | The household. The phone app is documented here only: the app is for the household |
+| Floconnex Installer Guide | **Installer set.** Both a household installing a ready-paired kit and a professional installer (sections marked **Installer only**). Covers the panel and the **Floconnex Installer** app (`NubeIO/allianz-installer-app`, applicationId `io.nube.floconnex.installer`, origin/main `0a5a37d`) |
+| Floconnex User Guide | **Household set.** Covers the panel and the household's **Floconnex** app (`NubeIO/allianz-home-app`; launcher name "Floconnex", in-app name "Floconnex Home") |
 
 ## Changed from v0.2 (because the product changed)
 
@@ -39,11 +39,12 @@ and allianz-home-backend (`dd1d141`).
 | TBC-10 | Both | Support contact (name, email, phone, hours) | PO |
 | TBC-16 | Installer | Recommended maximum radio distance panel to devices | FW / HW |
 | TBC-17 | Installer | LoRa channel plan per region | FW |
-| TBC-18 | Installer | Screenshots: Installer access QR, Add device steps | FW (os shot) |
+| TBC-18 | Installer | Clean light-theme screenshots of the Floconnex Installer app (log in, Verified, Overview, Add device steps, channel dialog, Manage). The only post-rename shots are the LoRa tab and a debug-build Settings; the 12-05 manual-test set carries step markers and the Allianz header | Installer app |
 | TBC-19 | Installer | Plumbing Fitment Guide: separate guide, appendix, or dropped | PO |
 | TBC-20 | Both | Installer hand-over flow (app Installer mode, "I have a handover code", access Off / 14 / 90 days) | App / PO |
 | TBC-21 | User | Who replaces batteries, and how | Product |
 | TBC-22 | Both (back page) | Trademark owner line for Floconnex | PO |
+| TBC-24 | Installer | How the installer gets each panel's installer password (the QR carries it only while the panel has its default password; the Installer app cannot change it) | FW / PO |
 
 ## Not documented on purpose
 
@@ -57,6 +58,7 @@ and allianz-home-backend (`dd1d141`).
 - App `strings.xml:234` points to panel path "Settings › Account › Linked phones › Link a phone", which does not exist on the panel.
 - FW manual `steps/15` (MT-ALZPNL-323) still says "Allianz Home app"; Help & support / Privacy QR codes reportedly still point to allianz.com (MT-ALZPNL-212/213).
 - FW manual `steps/02` (MT-ALZPNL-044), backend `FAQ.md:441` and `MULTI-USER.md:20` say the home location is set in the app; code says panel only.
+- Installer app has no region selector: the LoRa plan is fixed CH1..CH5 = 919.0..920.6 MHz (AU915 band). Confirm for non-AU sites.
 - Link screen shows "Code expires in 04:50" next to "New code every 10 min" (known issue K4).
 - Panel *Installer access* screen still says "Open **Allianz** Installer on your phone" (visible in `img/lcd/fx-installer-access.png`).
 
