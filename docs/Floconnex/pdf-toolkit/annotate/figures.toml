@@ -49,7 +49,7 @@ out = "panel-installer-access.png"
 marks = [[115, 158, 1], [970, 236, 2], [970, 350, 3], [680, 468, 4]]
 
 [[figure]]
-src = "lcd/fx-home.png"
+src = "lcd/P07-home-sample.png"
 out = "panel-home.png"
 marks = [[35, 100, 1], [693, 100, 2], [35, 524, 3], [950, 25, 4]]
 
@@ -83,56 +83,51 @@ src = "lcd/fx-valve-closed.png"
 out = "panel-valve-closed.png"
 marks = [[680, 360, 1], [250, 424, 2], [535, 493, 3]]
 
-[[figure]]
-src = "lcd/fx-settings.png"
-out = "panel-settings.png"
-marks = [[30, 108, 1], [395, 100, 2], [388, 198, 3], [703, 198, 4], [388, 458, 5], [703, 458, 6]]
-
 # ---------- Floconnex app (household) ----------
 [[figure]]
-src = "app/fx-welcome.png"
+src = "app/U01-welcome.png"
 out = "app-welcome.png"
-marks = [[75, 1516, 1], [150, 1620, 2]]
+marks = [[90, 2138, 1], [180, 2282, 2]]
 
 [[figure]]
-src = "app/fx-create-account.png"
+src = "app/U02-create-account.png"
 out = "app-create-account.png"
-marks = [[735, 389, 1], [735, 837, 2], [735, 1061, 3], [735, 1413, 4]]
+marks = [[1000, 536, 1], [1000, 1152, 2], [1010, 1458, 3], [1000, 1944, 4]]
 
 [[figure]]
-src = "app/A5-allow-alerts.png"
+src = "app/U03-allow-alerts.png"
 out = "app-allow-alerts.png"
-marks = [[20, 488, 1], [20, 746, 2], [130, 805, 3]]
+marks = [[50, 943, 1], [90, 2138, 2], [370, 2282, 3]]
 
 [[figure]]
-src = "app/03-step2-link.png"
+src = "app/U06-link-panel.png"
 out = "app-link-panel.png"
-marks = [[45, 700, 1], [100, 2090, 2], [410, 2228, 3]]
+marks = [[40, 421, 1], [90, 670, 2], [90, 2138, 3], [350, 2282, 4]]
 
 [[figure]]
-src = "app/B1-home.png"
+src = "app/U07-home-linked.png"
 out = "app-home.png"
-marks = [[20, 190, 1], [290, 366, 2], [20, 455, 3], [20, 790, 4]]
+marks = [[1010, 470, 1], [790, 997, 2], [50, 1224, 3]]
 
 [[figure]]
-src = "app/fx-leak-detected.png"
+src = "app/U08-leak-detected.png"
 out = "app-leak.png"
-marks = [[735, 1324, 1], [735, 1508, 2], [200, 1625, 3]]
+marks = [[1000, 1876, 1], [1000, 2128, 2], [280, 2286, 3]]
 
 [[figure]]
-src = "app/C2-close-valve-sheet.png"
+src = "app/U10-close-valve-sheet.png"
 out = "app-close-valve.png"
-marks = [[20, 727, 1], [150, 786, 2]]
+marks = [[70, 2056, 1], [370, 2214, 2]]
 
 
 # ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
 [[figure]]
-src = "lcd/sim-home.png"
+src = "lcd/P07-home-sample.png"
 out = "panel-home-to-settings.png"
 marks = [[950, 20, 1]]
 
 [[figure]]
-src = "lcd/sim-settings-top.png"
+src = "lcd/P08-settings-linked-sample.png"
 out = "panel-settings-top.png"
 marks = [[30, 108, 1], [395, 100, 2], [703, 379, 3], [690, 585, 4]]
 
@@ -316,3 +311,54 @@ out = "inst-manage.png"
 blurs = [[150, 245, 460, 280]]
 marks = [[75, 750, 1], [545, 750, 2], [75, 1258, 3], [75, 1854, 4]]
 crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/U04-no-home.png"
+out = "app-no-home.png"
+marks = [[1025, 1346, 1], [1025, 1526, 2]]
+
+[[figure]]
+src = "app/U05-your-home.png"
+out = "app-your-home.png"
+marks = [[1000, 616, 1], [1000, 896, 2], [90, 2282, 3]]
+
+[[figure]]
+src = "app/U09-false-alarm-sheet.png"
+out = "app-false-alarm.png"
+marks = [[110, 1253, 1], [350, 1415, 2]]
+
+[[figure]]
+src = "app/U11-invite-someone.png"
+out = "app-invite.png"
+marks = [[95, 1271, 1], [1010, 1271, 2], [380, 1447, 3]]
+
+[[figure]]
+src = "app/U12-update-available.png"
+out = "app-update.png"
+marks = [[1010, 727, 1], [1010, 1210, 2], [95, 1210, 3]]
+
+[[figure]]
+src = "lcd/P01-about-update-available.png"
+out = "panel-about-update.png"
+marks = [[300, 132, 1], [770, 148, 2], [900, 350, 3], [790, 422, 4]]
+
+[[figure]]
+src = "lcd/P03-update-failed.png"
+out = "panel-update-failed.png"
+marks = [[300, 136, 1], [840, 144, 2]]
+
+[[figure]]
+src = "lcd/P04-link-cannot-reach-cloud.png"
+out = "panel-link-cloud.png"
+marks = [[370, 264, 1], [490, 396, 2], [800, 396, 3]]
+blurs = [[425, 340, 600, 364]]
+
+[[figure]]
+src = "lcd/P05-offline-notice.png"
+out = "panel-offline.png"
+marks = [[520, 96, 1]]
+
+[[figure]]
+src = "lcd/P06-add-device-timeout.png"
+out = "panel-add-timeout.png"
+marks = [[330, 340, 1], [310, 444, 2], [530, 484, 3], [720, 444, 4]]

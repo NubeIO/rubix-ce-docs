@@ -153,6 +153,10 @@ The panel shows a 6-digit code for the household's Floconnex app.
 | *The cloud refused this panel* | The panel's security certificate was not accepted. Contact support with the **Panel ID**. |
 | *This panel is not ready to link yet* | The panel was not set up by the factory. Tap **Set up later** and contact support with the **Panel ID**. |
 
+![Cannot reach the cloud.](img/fig/panel-link-cloud.png)
+
+*Figure 8: Cannot reach the cloud.* 1 = what is wrong. 2 = **Change Wi-Fi**. 3 = **Retry now**.
+
 ## 4.5 Installer only: Scan with the Installer app
 
 After **Set up later**, the panel shows this screen once, while the installer part is not done.
@@ -161,7 +165,7 @@ After **Set up later**, the panel shows this screen once, while the installer pa
 
 ![Scan with the Installer app, first setup.](img/fig/panel-installer-qr-setup.png)
 
-*Figure 8: Scan with the Installer app.* 1 = QR code (hidden in this picture). 2 = *Waiting for the installer*. 3 = **Skip for now**.
+*Figure 9: Scan with the Installer app.* 1 = QR code (hidden in this picture). 2 = *Waiting for the installer*. 3 = **Skip for now**.
 
 The card next to the QR code shows the **Panel ID**, the username `installer` and whether the password is the *Default* one. Later, the same screen opens from **Settings › Installer access**, with **Close** instead of **Skip for now**.
 
@@ -174,7 +178,7 @@ The panel waits here until the radio channel is set and the devices are added.
 
 ![Finish setting up this panel.](img/fig/panel-setup-ready.png)
 
-*Figure 9: Finish setting up this panel.* 1 = **Show what the installer needs**. 2 = **Continue to Home**. 3 = **Panel ID** (hidden in this picture). 4 = **Setup steps**.
+*Figure 10: Finish setting up this panel.* 1 = **Show what the installer needs**. 2 = **Continue to Home**. 3 = **Panel ID** (hidden in this picture). 4 = **Setup steps**.
 
 The **Setup steps** list (4) shows each step as **Done**, **Needed** or **Waiting**. On a panel from the factory, *Wi-Fi connected* and *Cloud identity* are **Done**; *Radio frequency* and *Link your phone* are **Needed**; *Add devices* is **Waiting** until the channel is set.
 
@@ -182,7 +186,7 @@ The **Setup steps** list (4) shows each step as **Done**, **Needed** or **Waitin
 
 ![Home while setup is not finished.](img/fig/panel-home-setup-not-finished.png)
 
-*Figure 10: Home.* 1 = *Setup not finished · An installer needs to finish setup · Tap to see*.
+*Figure 11: Home.* 1 = *Setup not finished · An installer needs to finish setup · Tap to see*.
 
 After a restart the panel starts on **Finish setting up this panel** until the installer has finished.
 
@@ -196,27 +200,27 @@ About 5 minutes. You need the phone on the panel's Wi-Fi network.
 
 ![Home with the Settings button.](img/fig/panel-home-to-settings.png)
 
-*Figure 11: Home.* 1 = **Settings**.
+*Figure 12: Home.* 1 = **Settings**.
 
 2. **To see more of Settings, swipe up on the right-hand column.**
 
 ![Settings, first screen.](img/fig/panel-settings-top.png)
 
-*Figure 12: Settings.* 1 = **Account**. 2 = **System configuration**. 3 = **About this panel**. 4 = swipe up here.
+*Figure 13: Settings.* 1 = **Account**. 2 = **System configuration**. 3 = **About this panel**. 4 = swipe up here.
 
 ![Settings, scrolled down.](img/fig/panel-settings-bottom.png)
 
-*Figure 13: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**.
+*Figure 14: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**.
 
 The full map of Settings is in *Appendix B*.
 
 ## 5.2 Open Installer access
 
-1. **In Settings, swipe up and tap Installer access** (Figure 13, 3).
+1. **In Settings, swipe up and tap Installer access** (Figure 14, 3).
 
 ![Installer access.](img/fig/panel-installer-qr.png)
 
-*Figure 14: Installer access.* 1 = QR code (hidden in this picture). 2 = **Panel ID** (hidden). 3 = **Password**: *Set by installer* or *Default*. 4 = **Close**.
+*Figure 15: Installer access.* 1 = QR code (hidden in this picture). 2 = **Panel ID** (hidden). 3 = **Password**: *Set by installer* or *Default*. 4 = **Close**.
 
 The card also shows the username, `installer`. Leave the panel on this screen while you log in. When you are done, **tap Close**: Settings opens again at the same place.
 
@@ -227,13 +231,13 @@ The card also shows the username, `installer`. Leave the panel on this screen wh
 
 <img src={require("./img/fig/inst-find-gateway.png").default} width="300" alt="Find your gateway." />
 
-*Figure 15: Find your gateway.* 1 = the panel's name and Panel ID. 2 = **Connect**. 3 = **Address**. 4 = **Scan label QR**.
+*Figure 16: Find your gateway.* 1 = the panel's name and Panel ID. 2 = **Connect**. 3 = **Address**. 4 = **Scan label QR**.
 
-3. **Tap Scan the panel QR and scan the code on the panel** (Figure 14, 1). While the panel has its default password, the code fills in everything. Otherwise type the installer password from your hand-over sheet.
+3. **Tap Scan the panel QR and scan the code on the panel** (Figure 15, 1). While the panel has its default password, the code fills in everything. Otherwise type the installer password from your hand-over sheet.
 
 <img src={require("./img/fig/inst-login.png").default} width="300" alt="Log in to the panel." />
 
-*Figure 16: Log in.* 1 = **Username** (`installer`). 2 = **Password**. 3 = **Scan the panel QR**. 4 = **Log in**.
+*Figure 17: Log in.* 1 = **Username** (`installer`). 2 = **Password**. 3 = **Scan the panel QR**. 4 = **Log in**.
 
 The app asks for the "remote password configured on the LCD console": this is the installer password from your hand-over sheet.
 
@@ -241,7 +245,7 @@ The app asks for the "remote password configured on the LCD console": this is th
 
 <img src={require("./img/fig/inst-verified.png").default} width="300" alt="Verified." />
 
-*Figure 17: Verified.* 1 = **Verified**. 2 = **Open gateway**.
+*Figure 18: Verified.* 1 = **Verified**. 2 = **Open gateway**.
 
 <div class="callout-warning">
 
@@ -270,13 +274,13 @@ About 2 minutes per device. Wake each device as you add it.
 
 <img src={require("./img/fig/inst-lora-tab.png").default} width="300" alt="The LoRa tab." />
 
-*Figure 18: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Set frequency**.
+*Figure 19: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Set frequency**.
 
 2. **Tap Set CH…** The app selects the lowest free channel; channels used by other panels nearby are marked.
 
 <img src={require("./img/fig/inst-channel.png").default} width="300" alt="Choose the LoRa channel." />
 
-*Figure 19: LoRa channel.* 1 = the suggested channel (*lowest free*). 2 = channels used by other panels. 3 = **Set CH…**.
+*Figure 20: LoRa channel.* 1 = the suggested channel (*lowest free*). 2 = channels used by other panels. 3 = **Set CH…**.
 
 <div class="callout-warning">
 
@@ -288,42 +292,42 @@ About 2 minutes per device. Wake each device as you add it.
 
 A panel takes up to **12 devices**, of which **4 valves**.
 
-1. **On the LoRa tab, tap Add** (Figure 18, 1).
+1. **On the LoRa tab, tap Add** (Figure 19, 1).
 2. **Hold the device's button for 3 seconds, then tap it in the list.** Not listed? Tap **Add device** and type the address.
 
 <img src={require("./img/fig/inst-add-which.png").default} width="300" alt="Which device?" />
 
-*Figure 20: Which device?* 1 = a device the panel has heard. 2 = **Add device**.
+*Figure 21: Which device?* 1 = a device the panel has heard. 2 = **Add device**.
 
 3. **Check the address, or tap Scan device label.** Leave the key as it is unless the label shows its own. **Tap Next: kind and name.**
 
 <img src={require("./img/fig/inst-add-address.png").default} width="300" alt="Device address and key." />
 
-*Figure 21: The device.* 1 = **Device address**. 2 = **Scan device label**. 3 = **Device key**. 4 = **Next: kind and name**.
+*Figure 22: The device.* 1 = **Device address**. 2 = **Scan device label**. 3 = **Device key**. 4 = **Next: kind and name**.
 
 4. **Tap the kind, type a short Device name, then tap Next: review.** Use words the household knows: *Laundry*, *Kitchen sink*.
 
 <img src={require("./img/fig/inst-add-kind.png").default} width="300" alt="What is it?" />
 
-*Figure 22: What is it?* 1 = **Water leak sensor**. 2 = **Water meter**. 3 = **Optical power meter** (energy meter sensor). 4 = **Water valve**.
+*Figure 23: What is it?* 1 = **Water leak sensor**. 2 = **Water meter**. 3 = **Optical power meter** (energy meter sensor). 4 = **Water valve**.
 
 5. **Check the details and tap Add to gateway.**
 
 <img src={require("./img/fig/inst-add-review.png").default} width="300" alt="Review and add." />
 
-*Figure 23: Review and add.* 1 = address, kind and name. 2 = **Add to gateway**.
+*Figure 24: Review and add.* 1 = address, kind and name. 2 = **Add to gateway**.
 
 6. **Hold the device's button for 3 seconds**: **Boot** on a leak sensor, **USR** on the meters and the valve. A short press is not enough. You can tap **Continue in the background** and add the next device.
 
 <img src={require("./img/fig/inst-add-waiting.png").default} width="300" alt="Waiting for the device." />
 
-*Figure 24: Waiting.* 1 = the button to hold. 2 = the app waits for the first message. 3 = **Continue in the background**.
+*Figure 25: Waiting.* 1 = the button to hold. 2 = the app waits for the first message. 3 = **Continue in the background**.
 
 7. **Tap Done** when the app shows **Added to** the panel. Check the battery reading.
 
 <img src={require("./img/fig/inst-add-done.png").default} width="300" alt="The device is added." />
 
-*Figure 25: Added.* 1 = *Added to* the panel. 2 = the battery voltage. 3 = **Done**.
+*Figure 26: Added.* 1 = *Added to* the panel. 2 = the battery voltage. 3 = **Done**.
 
 **If something goes wrong**
 
@@ -336,7 +340,7 @@ A panel takes up to **12 devices**, of which **4 valves**.
 
 ## 6.3 Name the rooms
 
-1. **On the LoRa tab, tap Add room** (Figure 18, 2) and type a name: *Kitchen*, *Laundry*.
+1. **On the LoRa tab, tap Add room** (Figure 19, 2) and type a name: *Kitchen*, *Laundry*.
 2. **Tap a device and choose its room.** The household sees the room in leak alerts.
 
 ## 6.4 Back up or reset the panel
@@ -345,7 +349,7 @@ A panel takes up to **12 devices**, of which **4 valves**.
 
 <img src={require("./img/fig/inst-manage.png").default} width="300" alt="Manage." />
 
-*Figure 26: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename**. 4 = **Factory reset…**.
+*Figure 27: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename**. 4 = **Factory reset…**.
 
 **Save to file** keeps the address, kind and name of every device, for a replacement panel. **Factory reset…** wipes the panel's devices and settings: back up first.
 
@@ -355,74 +359,78 @@ When you are done, log out (door icon, top right) and tap **Close** on the panel
 
 You can add devices on the panel itself instead of the app. The radio channel must be set first (section 6.1).
 
-1. **Open Settings › System configuration** (Figure 12, 2), **then the arrow on Water.** For the energy meter, use **Electrical**.
+1. **Open Settings › System configuration** (Figure 13, 2), **then the arrow on Water.** For the energy meter, use **Electrical**.
 
 ![System configuration.](img/fig/panel-systemconfig.png)
 
-*Figure 27: System configuration.* 1 = **Water**. 2 = **Electrical**.
+*Figure 28: System configuration.* 1 = **Water**. 2 = **Electrical**.
 
 2. **Tap All water devices.**
 
 ![The Water card.](img/fig/panel-water-details.png)
 
-*Figure 28: Water.* 1 = **All water devices**. 2 = **Leak protection**.
+*Figure 29: Water.* 1 = **All water devices**. 2 = **Leak protection**.
 
 3. **Tap Add device.**
 
 ![Water devices.](img/fig/panel-water-devices.png)
 
-*Figure 29: Water devices.* 1 = a device with its battery and signal. 2 = **Panel capacity**. 3 = **Add device**.
+*Figure 30: Water devices.* 1 = a device with its battery and signal. 2 = **Panel capacity**. 3 = **Add device**.
 
 4. **Tap the kind, then Next.**
 
 ![What are you adding?](img/fig/panel-add-kind.png)
 
-*Figure 30: What are you adding?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Water valve**. 4 = **Next**.
+*Figure 31: What are you adding?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Water valve**. 4 = **Next**.
 
 5. **Type the 8-character LoRa address from the label, then tap Next.**
 
 ![The LoRa address.](img/fig/panel-add-address.png)
 
-*Figure 31: LoRa address.* 1 = **LoRa address**. 2 = **Next**.
+*Figure 32: LoRa address.* 1 = **LoRa address**. 2 = **Next**.
 
 6. **Leave Gateway default key selected and tap Next.** Choose **Own key** only if the label shows one.
 
 ![The key.](img/fig/panel-add-key.png)
 
-*Figure 32: Key.* 1 = **Gateway default key**. 2 = **Own key**. 3 = **Next**.
+*Figure 33: Key.* 1 = **Gateway default key**. 2 = **Own key**. 3 = **Next**.
 
 7. **Type a Name, pick the Room and tap Next.**
 
 ![Name and room.](img/fig/panel-add-name.png)
 
-*Figure 33: Name and room.* 1 = **Name**. 2 = **Room**. 3 = **Next**.
+*Figure 34: Name and room.* 1 = **Name**. 2 = **Room**. 3 = **Next**.
 
 8. **Check the details and tap Add device.** Then hold the device's button for 3 seconds. The panel shows that the device **is added**.
 
 ![Check and add.](img/fig/panel-add-review.png)
 
-*Figure 34: Check and add.* 1 = the details. 2 = **Add device**.
+*Figure 35: Check and add.* 1 = the details. 2 = **Add device**.
 
 **If something goes wrong**
 
 | What you see | What to do |
 |---|---|
-| The wait runs out: **Try again** / **Keep waiting** / **Remove** | Hold the button 3 seconds again and tap **Try again**, or **Keep waiting**. **Remove** cancels the device. |
+| *No message from … yet* | Hold the device's button 3 seconds again and tap **Keep waiting**. **Remove** cancels the device. **Done** keeps it in the list; it joins when its first message arrives. |
 | *Waiting for its first message* in the list | The device was added but has not reported. Check its battery and distance, then hold its button again. |
 | *Ask your installer to set the LoRa frequency* | Set the channel in the Floconnex Installer app (section 6.1). |
+
+![No message from the device yet.](img/fig/panel-add-timeout.png)
+
+*Figure 36: No message yet.* 1 = the device has not answered. 2 = **Keep waiting**. 3 = **Remove**. 4 = **Done**.
 
 # 8. Installer only: turn on leak protection
 
 By default a leak raises an alert only; the valve does not close by itself. Ask the household what they want.
 
-1. **Open Settings › System configuration › Water › Leak protection** (Figure 28, 2).
+1. **Open Settings › System configuration › Water › Leak protection** (Figure 29, 2).
 2. **Turn on Close valves automatically** if the household wants it.
 3. **Tick the valve each sensor closes.** The row **Any new sensor** is used for sensors added later.
 4. **Tap Save.**
 
 ![Leak protection.](img/fig/panel-leak-protection.png)
 
-*Figure 35: Leak protection.* 1 = **Close valves automatically**. 2 = the valve each sensor closes. 3 = **Save**.
+*Figure 37: Leak protection.* 1 = **Close valves automatically**. 2 = the valve each sensor closes. 3 = **Save**.
 
 <div class="callout-info">
 
@@ -459,7 +467,7 @@ About 10 minutes. A device can take up to 15 minutes to show its first value.
 
 ![The Water page.](img/fig/panel-water.png)
 
-*Figure 36: Water.* 1 = water used today. 2 = valve state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
+*Figure 38: Water.* 1 = water used today. 2 = valve state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
 
 ## 10.2 Test a leak
 
@@ -469,7 +477,7 @@ Do this with the household, so they know what an alert looks like.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure 37: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+*Figure 39: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
 
 2. **Tap View water** to see which sensor is wet.
 3. **Dry the sensor.** The panel shows **Leak stopped**. Tap **Acknowledge**.
@@ -485,7 +493,7 @@ Do this with the household, so they know what an alert looks like.
 
 About 10 minutes. Keep the panel plugged in.
 
-1. **Open Settings › About this panel** (Figure 12, 3). The top card shows the **Version**.
+1. **Open Settings › About this panel** (Figure 13, 3). The top card shows the **Version**.
 2. **Tap Check for updates.** If there is one, the card shows **Update 0.10.12 is available** (the number is the new version).
 3. **Tap Download and install.** The panel shows **Updating software. Do not unplug.**, **Installing 0.10.12** and **Screen turns off in 6 s**. Then the screen turns off.
 4. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal.
@@ -493,7 +501,9 @@ About 10 minutes. Keep the panel plugged in.
 
 **Automatic updates**, in the same card, install at night (02:00 to 04:00) when the panel is idle. The household sees the same update in the Floconnex app.
 
-> [Pictures: About this panel with an update, and the update notice: P01, P02]
+![About this panel with an update.](img/fig/panel-about-update.png)
+
+*Figure 40: About this panel.* 1 = **Update … is available**. 2 = **Download and install**. 3 = **Automatic updates**. 4 = **Roll back**.
 
 **If something goes wrong**
 
@@ -502,6 +512,10 @@ About 10 minutes. Keep the panel plugged in.
 | **The update to 0.10.12 failed** · *The update server cannot be reached: check the network.* | Check the Wi-Fi, then tap **Try again**. |
 | **The update to 0.10.12 failed** · *The download was damaged.* or *The new version could not be written.* | Tap **Try again**. If it fails again, contact support. |
 | The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |
+
+![The update failed.](img/fig/panel-update-failed.png)
+
+*Figure 41: The update failed.* 1 = what went wrong; the old version is still running. 2 = **Try again**.
 
 ## 11.1 Roll back to the earlier version
 
@@ -516,13 +530,17 @@ During the first minute after an update the card offers **Keep this version** an
 
 The panel keeps protecting the home without Wi-Fi: leak detection, the alert on the panel and the valve all keep working. Only the phones cannot reach the panel meanwhile.
 
+![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
+
+*Figure 42: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
+
 | What you see | What it means |
 |---|---|
 | **No Wi-Fi connection** · "The panel lost its Wi-Fi. It reconnects by itself; the app cannot reach it meanwhile." | The router is off or out of range. Check it. |
 | **Cannot reach the Floconnex cloud** | The Wi-Fi works but the internet does not. Check the router. |
 | **Back online** | Everything works again. |
 
-To check or change the network: **Settings › Wi-Fi** (Figure 13, 2).
+To check or change the network: **Settings › Wi-Fi** (Figure 14, 2).
 
 # 13. Hand over to the household
 
@@ -533,7 +551,7 @@ About 10 minutes, with the household.
 
 ![Link to the app, opened from Settings.](img/fig/panel-link-code.png)
 
-*Figure 38: Link to the app.* 1 = the 6-digit code. 2 = the QR code. 3 = time left.
+*Figure 43: Link to the app.* 1 = the 6-digit code. 2 = the QR code. 3 = time left.
 
 3. **The household types the code in the Floconnex app.** The panel shows **Linked**.
 4. **Show the leak test** (section 10.2) **and how to open the valve.**
