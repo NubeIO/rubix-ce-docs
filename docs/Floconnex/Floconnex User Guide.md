@@ -83,7 +83,7 @@ You need the **6-digit code** on the wall panel. The panel shows it at the end o
 
 *Figure 4: The code on the panel.* 1 = the 6-digit code. 2 = the same code as a QR code. 3 = time left; a new code comes every 10 minutes.
 
-**Panel no longer showing the code?** On Home, tap the bar *Not linked yet · Link to the app*, or follow **Home › Settings › Link this panel**:
+**Panel no longer showing the code?** On Home, tap the bar *Not linked yet · Link to the app*, or follow **Home › Settings › Link this panel** (also at **Settings › Home › Link to the app**):
 
 1. On the panel's **Home**, tap **Settings** (Figure 8, 7).
 
@@ -109,7 +109,7 @@ You need the **6-digit code** on the wall panel. The panel shows it at the end o
 
 *Figure 7: The panel is linked.* 1 = your home's name. 2 = **Open dashboard**.
 
-5. The panel shows **Linked to** your home (1), then opens its Home screen by itself.
+5. The panel shows **Linked to** your home (1), then opens its Home screen by itself. (On panel software 0.10.11, **Settings** may still say *Not linked* until the panel restarts.)
 6. **Name your panel** (for example *Kitchen*), then **Continue**.
 7. **Invite your household** now, or tap **Skip for now** (see section 9.2).
 
