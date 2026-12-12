@@ -40,10 +40,13 @@ Install **Floconnex** on your phone [TBC-04: Google Play / App Store links or AP
 ## 2.2 Create your account
 
 1. Open the app. On the welcome screen, tap **Get started**.
+
+<img src={require("./img/app/fx-welcome.png").default} width="300" />
+
 2. Fill in **Your name**, **Username**, **Email**, **Password** and **Confirm password**.
 3. We email you a **6-digit code**. Type it in the app to confirm your email.
 
-> [Screenshot: Create account, release app: TBC-11]
+<img src={require("./img/app/fx-create-account.png").default} width="300" />
 
 Already have an account? Tap **I already have an account** and sign in with your username (or email) and password.
 
@@ -52,7 +55,7 @@ Already have an account? Tap **I already have an account** and sign in with your
 1. The app asks to send you notifications: **Get leak alerts even on silent**. Tap **Allow notifications**.
 2. Keep leak and valve alerts turned on. This is how you hear about a leak when you are away from home.
 
-![max300px](img/app/A5-allow-alerts.png)
+<img src={require("./img/app/A5-allow-alerts.png").default} width="300" />
 
 <div class="callout-warning">
 
@@ -69,11 +72,11 @@ You need the **6-digit code** on the wall panel. The panel shows it at the end o
 2. **Your home:** type a **Home name** (for example *Smith house*), then tap **Continue**. Your home's location comes from the wall panel, so you do not type it here.
 3. **Link your wall panel:** type the 6 digits shown on the panel, or tap **Scan QR code** and point the camera at the panel. Tap **Link panel**.
 
-![max300px](img/app/03-step2-link.png)
+<img src={require("./img/app/03-step2-link.png").default} width="300" />
 
 4. Within a few seconds the panel shows that it is linked to your home and opens its Home screen.
 
-![max800px](img/lcd/linked-real.png)
+![max800px](img/lcd/fx-linked.png)
 
 5. **Name your panel:** type a name or tap a suggestion (*Living room*, *Kitchen*, …), then **Continue**.
 6. **Invite your household:** add people now, or tap **Skip for now** (see section 6.2).
@@ -90,7 +93,7 @@ Only the person who sets up the home (the **owner**) can link a panel.
 
 ## 3.1 Home screen
 
-![max800px](img/lcd/light-01-home.png)
+![max800px](img/lcd/fx-home.png)
 
 - **Top:** the Floconnex logo, a greeting with the date and time, and the **settings** button (gear, top right).
 - **Tiles:** **Weather**, **Water**, **Electrical** and **Analysis**. Each shows a status and its main value. Tap a tile to open its page.
@@ -104,7 +107,7 @@ Only the person who sets up the home (the **owner**) can link a panel.
 - Pull down from the top edge for **Quick settings**: Wi-Fi, Leak auto-close, Theme, Text size, brightness and more.
 - After a while without a touch, the panel dims and shows a clock. Touch it to wake it up.
 
-![max800px](img/lcd/idle-light.png)
+![max800px](img/lcd/fx-standby.png)
 
 ## 3.3 Water page
 
@@ -141,7 +144,7 @@ When a leak sensor gets wet, within about a minute:
 
 ![max800px](img/lcd/leak-toast-real.png)
 
-![max300px](img/app/D2-leak-alert.png)
+<img src={require("./img/app/fx-leak-detected.png").default} width="300" />
 
 <div class="callout-info">
 
@@ -176,7 +179,7 @@ If water is near power points, appliances or the switchboard, keep away from it 
 2. Tap **Close valve** or **Open valve**.
 3. The card shows **Closing…** or **Opening…** until the valve confirms, then **Closed** or **Open**.
 
-![max800px](img/lcd/light-04-water-valve-closed.png)
+![max800px](img/lcd/fx-valve-closed.png)
 
 **In the app**
 
@@ -184,7 +187,7 @@ If water is near power points, appliances or the switchboard, keep away from it 
 2. To close: tap **Close**, then **Close valve** to confirm.
 3. To open: tap **Open**. There is no second question.
 
-![max300px](img/app/C2-close-valve-sheet.png)
+<img src={require("./img/app/C2-close-valve-sheet.png").default} width="300" />
 
 | Who | Close the valve | Open the valve |
 |---|---|---|
@@ -206,7 +209,7 @@ The app reaches the valve through the wall panel. If the panel is offline, nothi
 
 # 6. The Floconnex Home app
 
-![max300px](img/app/B1-home.png)
+<img src={require("./img/app/B1-home.png").default} width="300" />
 
 ## 6.1 Tabs
 
@@ -253,7 +256,7 @@ Open **settings** on the panel.
 - **Wi-Fi:** the network the panel uses. Change it here if your Wi-Fi changes.
 - **About:** the panel's version, **Software update**, and help.
 
-![max800px](img/lcd/light-13-settings-bottom.png)
+![max800px](img/lcd/fx-settings.png)
 
 <div class="callout-warning">
 

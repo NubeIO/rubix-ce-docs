@@ -37,13 +37,13 @@ and allianz-home-backend (`dd1d141`).
 | TBC-06..08 | Installer | Fitting photos and method: water meter sensor, optical sensor, leak sensor orientation | Hardware |
 | TBC-09 | Installer | How the valve is switched on | Valve FW / HW |
 | TBC-10 | Both | Support contact (name, email, phone, hours) | PO |
-| TBC-11 | User | Create-account screenshot from the release app | App |
 | TBC-16 | Installer | Recommended maximum radio distance panel to devices | FW / HW |
 | TBC-17 | Installer | LoRa channel plan per region | FW |
 | TBC-18 | Installer | Screenshots: Installer access QR, Add device steps | FW (os shot) |
 | TBC-19 | Installer | Plumbing Fitment Guide: separate guide, appendix, or dropped | PO |
 | TBC-20 | Both | Installer hand-over flow (app Installer mode, "I have a handover code", access Off / 14 / 90 days) | App / PO |
 | TBC-21 | User | Who replaces batteries, and how | Product |
+| TBC-22 | Both (back page) | Trademark owner line for Floconnex | PO |
 
 ## Not documented on purpose
 
@@ -58,9 +58,26 @@ and allianz-home-backend (`dd1d141`).
 - FW manual `steps/15` (MT-ALZPNL-323) still says "Allianz Home app"; Help & support / Privacy QR codes reportedly still point to allianz.com (MT-ALZPNL-212/213).
 - FW manual `steps/02` (MT-ALZPNL-044), backend `FAQ.md:441` and `MULTI-USER.md:20` say the home location is set in the app; code says panel only.
 - Link screen shows "Code expires in 04:50" next to "New code every 10 min" (known issue K4).
+- Panel *Installer access* screen still says "Open **Allianz** Installer on your phone" (visible in `img/lcd/fx-installer-access.png`).
+
+## Outputs
+
+| Output | Where | Build |
+|---|---|---|
+| Website pages | `docs/Floconnex/*.md` (Docusaurus) | `yarn build` |
+| PDF A4 + A5 | `docs/Floconnex/pdfs/` | `docs/Floconnex/pdf-toolkit/build.sh --a4 --toc` and `--a5 --toc` |
+| DOCX A4 + A5 | `docs/Floconnex/docx/` | `docs/Floconnex/pdf-toolkit/build-docx.sh` |
+
+Toolkit: copy of the Zoneconnex `pdf-toolkit` (doc-engine 1.0.0, unchanged) plus `floconnex-skin.css`,
+`project.toml` and the `docx/` scripts. DOCX has no Contents page (a Word TOC is a field Word asks to update).
 
 ## Screenshots
 
-All images are carried over from v0.2 and are **placeholders**: they show the old Allianz brand, sample data,
-and app screens from Figma. Recapture every panel image from the "latest" firmware (light theme) and every app
-image from the release app before publishing.
+Taken from the firmware and app evidence after the Floconnex rename (2026-12-10/11), named `fx-*.png`:
+splash, setup welcome, link to the app, linked, installer access, home, standby, valve closed, settings;
+app welcome, create account, leak detected.
+
+Still **placeholders from v0.2** (old Allianz rail logo, sample data, or Figma): `lcd/light-03-water.png`,
+`lcd/light-16-system-config.png`, `lcd/light-19-water-devices.png`, `lcd/leak-toast-real.png`,
+`lcd/toast-icon-warn-light.png`, `lcd/sim-*` (Wi-Fi), `app/A5-allow-alerts.png`, `app/03-step2-link.png` (dark theme),
+`app/B1-home.png`, `app/C2-close-valve-sheet.png`. Recapture all of them from the "latest" firmware and app.
