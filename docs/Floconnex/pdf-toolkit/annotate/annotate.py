@@ -14,6 +14,7 @@ figures.toml:
     src   = "lcd/fx-home.png"          # under img/orig/
     out   = "inst-04-home.png"         # under img/fig/
     marks = [[x, y, 1], [x, y, 2]]     # centre of each disc, in source pixels
+    masks = [[x1, y1, x2, y2]]         # optional: boxes hidden with dots (a password on screen)
 
 Usage:
     annotate.py IMG_DIR                 # build every figure
@@ -46,6 +47,22 @@ def disc_radius(img):
     w, h = img.size
     phone = h > w
     return max(13, round(w * (0.034 if phone else 0.016)))
+
+
+def draw_masks(img, masks):
+    """Hide a secret (a password on screen): fill the box with the page colour and draw dots."""
+    d = ImageDraw.Draw(img)
+    for x1, y1, x2, y2 in masks:
+        bg = img.getpixel((x1 - 2, y1 - 2))
+        d.rectangle([x1, y1, x2, y2], fill=bg)
+        r = max(3, (y2 - y1) // 5)
+        cy = (y1 + y2) // 2
+        for i in range(8):
+            cx = x1 + r + i * r * 3
+            if cx + r > x2:
+                break
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(11, 34, 54))
+    return img
 
 
 def draw_marks(img, marks):
@@ -86,7 +103,8 @@ def main():
     for fig in spec["figure"]:
         src = img_dir / "orig" / fig["src"]
         out = img_dir / "fig" / fig["out"]
-        draw_marks(Image.open(src), fig.get("marks", [])).save(out, optimize=True)
+        img = draw_masks(Image.open(src).convert("RGB"), fig.get("masks", []))
+        draw_marks(img, fig.get("marks", [])).save(out, optimize=True)
         print("  ", out.name, len(fig.get("marks", [])), "marks")
 
 

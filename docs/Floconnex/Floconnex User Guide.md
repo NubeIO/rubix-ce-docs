@@ -75,25 +75,39 @@ If you tap **Not now** (3), you will not get leak alerts on your phone. You can 
 
 # 5. Step 4 · Set up your home
 
-You need the **6-digit code** on the wall panel. The panel shows it at the end of its setup, or at any time in **Settings › Home**.
+## 5.1 The code on the panel
+
+You need the **6-digit code** on the wall panel. The panel shows it at the end of its first setup:
 
 ![max800px](img/fig/panel-link-code.png)
 
 *Figure 4: The code on the panel.* 1 = the 6-digit code. 2 = the same code as a QR code. 3 = time left; a new code comes every 10 minutes.
+
+**Panel no longer showing the code?** Flow: **Home › Settings › Link this panel**.
+
+1. On the panel's **Home**, tap **Settings** (Figure 8, 7).
+
+![max800px](img/fig/panel-settings-unlinked.png)
+
+*Figure 5: Settings on a panel that is not linked yet.* 1 = *No account linked*. 2 = **Link this panel**.
+
+2. Tap **Link this panel** (2). The code screen (Figure 4) opens.
+
+## 5.2 Link your home in the app
 
 1. In the app, tap **Set up a new home**. (Your installer gave you a hand-over code? Tap **I have a handover code** instead [TBC-20].)
 2. **Your home:** type a **Home name** (for example *Smith house*) and tap **Continue**. Your address comes from the wall panel.
 
 <img src={require("./img/fig/app-link-panel.png").default} width="300" />
 
-*Figure 5: Link your wall panel.* 1 = the 6 code boxes. 2 = **Link panel**. 3 = **Link later**.
+*Figure 6: Link your wall panel.* 1 = the 6 code boxes. 2 = **Link panel**. 3 = **Link later**.
 
 3. Type the code from the panel (Figure 4, 1) into the boxes (1), or tap **Scan QR code** and point the camera at the QR code (Figure 4, 2).
 4. Tap **Link panel** (2).
 
 ![max800px](img/fig/panel-linked.png)
 
-*Figure 6: The panel is linked.* 1 = your home's name. 2 = **Open dashboard**.
+*Figure 7: The panel is linked.* 1 = your home's name. 2 = **Open dashboard**.
 
 5. The panel shows **Linked to** your home (1), then opens its Home screen by itself.
 6. **Name your panel** (for example *Kitchen*), then **Continue**.
@@ -111,7 +125,7 @@ You need the **6-digit code** on the wall panel. The panel shows it at the end o
 
 ![max800px](img/fig/panel-home.png)
 
-*Figure 7: Home.* 1 = **Weather**. 2 = **Water**. 3 = **Electrical**. 4 = **Analysis**. 5 = **Insights**. 6 = home status. 7 = **Settings**.
+*Figure 8: Home.* 1 = **Weather**. 2 = **Water**. 3 = **Electrical**. 4 = **Analysis**. 5 = **Insights**. 6 = home status. 7 = **Settings**.
 
 - Tap a tile (1 to 4) to open its page. Tap the **back arrow** to return.
 - **Insights** (5) lists recent changes in your home.
@@ -119,19 +133,50 @@ You need the **6-digit code** on the wall panel. The panel shows it at the end o
 - **Settings** (7) is on every page, top right.
 - Pull down from the top edge for **Quick settings**: Wi-Fi, theme, text size, brightness.
 
-## 6.2 When the panel is idle
+## 6.2 Getting around the panel
+
+Everything is reached from **Home**. This map shows where things are:
+
+```
+Home
+ +-- tiles: Weather, Water, Electrical, Analysis     Figure 8, (1) to (4)
+ +-- Settings (gear, top right)                      Figure 8, (7)
+      +-- Account (your name, this panel, help)      Figure 9, (1)
+      +-- System configuration (your devices)        Figure 9, (2)
+      +-- Notifications, Home, Rates, Display        Figure 9, (3) to (6)
+      +-- (swipe up)
+           +-- Time & location, Wi-Fi                Figure 10, (1) and (2)
+           +-- Installer access (for your installer)
+           +-- Factory reset (only if support asks)
+```
+
+1. Tap **Settings** on Home (Figure 8, 7).
+
+![max800px](img/fig/panel-settings-top.png)
+
+*Figure 9: Settings.* 1 = **Account**. 2 = **System configuration**. 3 = **Notifications**. 4 = **Home**. 5 = **Rates**. 6 = **Display**. 7 = swipe up here to see more.
+
+2. To see more, put your finger on the right-hand column (7) and **swipe up**.
+
+![max800px](img/fig/panel-settings-bottom.png)
+
+*Figure 10: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access** (for your installer).
+
+3. To go back, tap the **back arrow** (top left) until Home shows.
+
+## 6.3 When the panel is idle
 
 ![max800px](img/fig/panel-standby.png)
 
-*Figure 8: Idle screen.* 1 = **Touch to wake**.
+*Figure 11: Idle screen.* 1 = **Touch to wake**.
 
 After a while without a touch, the panel dims and shows a clock. Touch the screen to wake it (1).
 
-## 6.3 Water page
+## 6.4 Water page
 
 ![max800px](img/fig/panel-water.png)
 
-*Figure 9: Water.* 1 = water used today. 2 = valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = leak sensors: **Dry** or **Leak**.
+*Figure 12: Water.* 1 = water used today. 2 = valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = leak sensors: **Dry** or **Leak**.
 
 The **Electrical** page shows the power you use now and today's cost. **Analysis** gives a home health score and your use by day, week, month or year.
 
@@ -139,21 +184,21 @@ The **Electrical** page shows the power you use now and today's cost. **Analysis
 
 When a leak sensor gets wet, within about a minute:
 
-- the **panel** wakes up and shows where the leak is (Figure 10);
-- **every phone** in your household gets a leak alert (Figure 11);
+- the **panel** wakes up and shows where the leak is (Figure 13);
+- **every phone** in your household gets a leak alert (Figure 14);
 - the **valve** does **not** close by itself, unless your installer turned on automatic closing. Close it yourself (section 8).
 
 ![max800px](img/fig/panel-leak.png)
 
-*Figure 10: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+*Figure 13: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="300" />
 
-*Figure 11: A leak in the app.* 1 = **Hold to close water valve** (hold for 1 second). 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
+*Figure 14: A leak in the app.* 1 = **Hold to close water valve** (hold for 1 second). 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
 
 ## What to do
 
-1. **Close the valve:** in the app, hold (1) for 1 second, or on the panel tap **View water** (Figure 10, 3), then **Close valve**.
+1. **Close the valve:** in the app, hold (1) for 1 second, or on the panel tap **View water** (Figure 13, 3), then **Close valve**.
 2. **Go and check** the room shown. Look for water on the floor, a dripping pipe, the washing machine hose or the hot water system.
 3. **Real leak:** keep the water off, call a plumber, move valuables away from the water, and take photos for your insurer.
 4. **False alarm** (a mop, a spilled glass): dry the sensor and put it back; in the app tap **It's a false alarm** (3).
@@ -176,17 +221,17 @@ The wall panel has **no speaker**: there is no alarm sound. Keep leak alerts all
 
 ## 8.1 On the wall panel
 
-1. Open the **Water** page and tap **Close valve** (Figure 9, 3).
+1. Open the **Water** page and tap **Close valve** (Figure 12, 3).
 
 ![max800px](img/fig/panel-valve-confirm.png)
 
-*Figure 12: Confirm.* 1 = the valve's state now. 2 = **Close valve**. 3 = **Cancel**.
+*Figure 15: Confirm.* 1 = the valve's state now. 2 = **Close valve**. 3 = **Cancel**.
 
 2. Tap **Close valve** (2).
 
 ![max800px](img/fig/panel-valve-closed.png)
 
-*Figure 13: Done.* 1 = **Closed**. 2 = *Valve closed, confirmed by the valve*. 3 = **Done**.
+*Figure 16: Done.* 1 = **Closed**. 2 = *Valve closed, confirmed by the valve*. 3 = **Done**.
 
 3. When the valve confirms, the panel shows **Closed** (1). Tap **Done** (3).
 
@@ -196,13 +241,13 @@ To open the valve again, tap **Open valve** on the same page.
 
 <img src={require("./img/fig/app-home.png").default} width="300" />
 
-*Figure 14: App Home.* 1 = home status. 2 = **Close** / **Open** for the main water valve. 3 = **Water** tile. 4 = the tabs: Home, Water, Energy, Activity, Settings.
+*Figure 17: App Home.* 1 = home status. 2 = **Close** / **Open** for the main water valve. 3 = **Water** tile. 4 = the tabs: Home, Water, Energy, Activity, Settings.
 
 1. On **Home**, tap **Close** next to **Main water valve** (2).
 
 <img src={require("./img/fig/app-close-valve.png").default} width="300" />
 
-*Figure 15: Confirm in the app.* 1 = **Close valve**. 2 = **Cancel**.
+*Figure 18: Confirm in the app.* 1 = **Close valve**. 2 = **Cancel**.
 
 2. Tap **Close valve** (1).
 3. To open it again, tap **Open**. There is no second question.
@@ -229,7 +274,7 @@ The app reaches the valve through the wall panel. If the panel is offline, nothi
 
 ## 9.1 Tabs
 
-The tabs at the bottom (Figure 14, 4):
+The tabs at the bottom (Figure 17, 4):
 
 - **Home:** your home's status, water and energy today, and any alert.
 - **Water:** the valve, the leak sensors and water use.
@@ -253,17 +298,16 @@ When a new version is ready for your panel, the app shows **Update available** i
 
 # 10. Panel settings
 
-![max800px](img/fig/panel-settings.png)
+Open **Home › Settings** (section 6.2). What each part does:
 
-*Figure 16: Settings on the panel.* 1 = **Account**. 2 = **System configuration**. 3 = **Notifications**. 4 = **Home**. 5 = **Rates**. 6 = **Display**.
-
-- **Account** (1): your name, your home and this panel; help and privacy.
-- **System configuration** (2): the devices in your kit, and which tiles show on Home.
-- **Notifications** (3): leak alerts, severe weather, weekly report.
-- **Home** (4): address, household, linked devices, and the link code for the app.
-- **Rates** (5): electricity and water prices, used for the cost figures.
-- **Display** (6): light or dark theme, °C or °F, text size.
-- Further down: **Time & location** (your home's location, used by the app and the weather), **Wi-Fi**, **About** (version and **Software update**).
+- **Account** (Figure 9, 1): your name, your home and this panel; help and privacy.
+- **System configuration** (Figure 9, 2): the devices in your kit with their battery, and which tiles show on Home.
+- **Notifications** (Figure 9, 3): leak alerts, severe weather, weekly report.
+- **Home** (Figure 9, 4): address, household, linked devices, about this panel.
+- **Rates** (Figure 9, 5): electricity and water prices, used for the cost figures.
+- **Display** (Figure 9, 6): light or dark theme, °C or °F, text size.
+- **Time & location** (Figure 10, 1): time zone, and your home's location, used by the app and the weather.
+- **Wi-Fi** (Figure 10, 2): the network the panel uses. **Change network** if your Wi-Fi changes.
 
 <div class="callout-warning">
 
@@ -280,6 +324,16 @@ The sensors and the valve run on batteries. The panel shows each battery in **pe
 | **Above 20 %** | Normal | Nothing. |
 | **20 % or less: low** | The bar at the bottom of Home names the device, for example *Water meter battery low (15 %)*, and **Insights** lists it. | Plan a new battery soon [TBC-21: who replaces batteries]. |
 | **10 % or less: critical** (leak sensor or valve) | Home shows **Battery almost empty** · *Replace it now*. | Replace the battery now: a leak sensor or valve with a flat battery cannot protect your home. |
+
+![max800px](img/fig/panel-battery-low.png)
+
+*Figure 19: A battery is low.* 1 = the device and its battery, in the bar at the bottom of Home.
+
+![max800px](img/fig/panel-battery-critical.png)
+
+*Figure 20: A leak sensor or valve battery is almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+
+To see every battery: **Home › Settings › System configuration**, then the arrow on **Water** or **Electrical**, then **All water devices**.
 
 The message goes away by itself once the battery reports more than 20 % again. The full table of battery levels is in the *Appendix* at the end of this guide.
 

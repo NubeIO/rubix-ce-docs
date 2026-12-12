@@ -44,8 +44,7 @@ and allianz-home-backend (`dd1d141`).
 | TBC-20 | Both | Installer hand-over flow (app Installer mode, "I have a handover code", access Off / 14 / 90 days) | App / PO |
 | TBC-21 | User | Who replaces batteries, and how | Product |
 | TBC-22 | Both (back page) | Trademark owner line for Floconnex | PO |
-| TBC-25 | Installer | Clean Time zone screenshot (panel setup step 3) | FW (os shot) |
-| TBC-26 | Installer | Clean Leak protection screenshot | FW (os shot) |
+| TBC-28 | Installer | Exact path to Software update on the Floconnex panel (the SDK's About page is not in the Floconnex Settings) | FW |
 | TBC-27 | User | Number and wording of the emergency line the app's "Call Floconnex 24/7 emergency" button dials | PO |
 | TBC-24 | Installer | How the installer gets each panel's installer password (the QR carries it only while the panel has its default password; the Installer app cannot change it) | FW / PO |
 
@@ -85,6 +84,17 @@ the callouts, "(1)". Short sentences, Floconnex basic features only: no SDK, con
 Callouts: `docs/Floconnex/pdf-toolkit/annotate/annotate.py` draws them from `annotate/figures.toml` (positions in source
 pixels). Originals stay in `img/orig/`, annotated copies go to `img/fig/`. After a new screenshot: replace the original, check
 the positions (`annotate.py img --grid SRC OUT` writes a 50 px grid), re-run `annotate.py img`, then rebuild PDF and DOCX.
+
+## Navigation flows (2026-12-12)
+
+Every path to a screen is written as a flow (**Home › Settings › …**) and each step of it has a picture with the control
+numbered: Home's gear, Settings (first screen, then swipe up), the row. Each guide opens its panel part with a map of the paths.
+
+Panel pictures from the **firmware simulator** (`lcd-os-sim`, firmware origin/main 503778d5 + SDK d66911d8, Floconnex
+brand, light theme): `img/orig/lcd/sim-*.png`, captured with `pdf-toolkit/annotate/sim_shots.py` (one entry per picture:
+screen, `ALZ_SIM_STATE`, part to scroll to). They replace TBC-25 (Time zone) and TBC-26 (Leak protection) and add the
+panel's own add-device steps, System configuration, Water devices, Installer access (first setup and from Settings), Finish
+setting up, and the battery banners. The default installer password is masked in every picture (`masks` in figures.toml).
 
 ## Screenshots
 
