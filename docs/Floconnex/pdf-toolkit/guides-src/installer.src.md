@@ -153,6 +153,10 @@ The panel shows a 6-digit code for the household's Floconnex app.
 | *The cloud refused this panel* | The panel's security certificate was not accepted. Contact support with the **Panel ID**. |
 | *This panel is not ready to link yet* | The panel was not set up by the factory. Tap **Set up later** and contact support with the **Panel ID**. |
 
+![Cannot reach the cloud.](img/fig/panel-link-cloud.png)
+
+*Figure @link-cloud: Cannot reach the cloud.* 1 = what is wrong. 2 = **Change Wi-Fi**. 3 = **Retry now**.
+
 ## 4.5 Installer only: Scan with the Installer app
 
 After **Set up later**, the panel shows this screen once, while the installer part is not done.
@@ -407,9 +411,13 @@ You can add devices on the panel itself instead of the app. The radio channel mu
 
 | What you see | What to do |
 |---|---|
-| The wait runs out: **Try again** / **Keep waiting** / **Remove** | Hold the button 3 seconds again and tap **Try again**, or **Keep waiting**. **Remove** cancels the device. |
+| *No message from … yet* | Hold the device's button 3 seconds again and tap **Keep waiting**. **Remove** cancels the device. **Done** keeps it in the list; it joins when its first message arrives. |
 | *Waiting for its first message* in the list | The device was added but has not reported. Check its battery and distance, then hold its button again. |
 | *Ask your installer to set the LoRa frequency* | Set the channel in the Floconnex Installer app (section 6.1). |
+
+![No message from the device yet.](img/fig/panel-add-timeout.png)
+
+*Figure @add-timeout: No message yet.* 1 = the device has not answered. 2 = **Keep waiting**. 3 = **Remove**. 4 = **Done**.
 
 # 8. Installer only: turn on leak protection
 
@@ -493,7 +501,9 @@ About 10 minutes. Keep the panel plugged in.
 
 **Automatic updates**, in the same card, install at night (02:00 to 04:00) when the panel is idle. The household sees the same update in the Floconnex app.
 
-> [Pictures: About this panel with an update, and the update notice: P01, P02]
+![About this panel with an update.](img/fig/panel-about-update.png)
+
+*Figure @about-update: About this panel.* 1 = **Update … is available**. 2 = **Download and install**. 3 = **Automatic updates**. 4 = **Roll back**.
 
 **If something goes wrong**
 
@@ -502,6 +512,10 @@ About 10 minutes. Keep the panel plugged in.
 | **The update to 0.10.12 failed** · *The update server cannot be reached: check the network.* | Check the Wi-Fi, then tap **Try again**. |
 | **The update to 0.10.12 failed** · *The download was damaged.* or *The new version could not be written.* | Tap **Try again**. If it fails again, contact support. |
 | The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |
+
+![The update failed.](img/fig/panel-update-failed.png)
+
+*Figure @update-failed: The update failed.* 1 = what went wrong; the old version is still running. 2 = **Try again**.
 
 ## 11.1 Roll back to the earlier version
 
@@ -515,6 +529,10 @@ During the first minute after an update the card offers **Keep this version** an
 # 12. If the panel loses Wi-Fi
 
 The panel keeps protecting the home without Wi-Fi: leak detection, the alert on the panel and the valve all keep working. Only the phones cannot reach the panel meanwhile.
+
+![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
+
+*Figure @offline: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|

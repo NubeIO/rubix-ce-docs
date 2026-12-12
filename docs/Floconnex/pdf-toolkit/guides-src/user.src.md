@@ -100,12 +100,22 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 ## 5.2 Link it in the app
 
 1. **In the app, tap Set up a new home.** Your installer gave you a hand-over code? Tap **I have a handover code** instead [TBC-20].
-2. **Type a Home name and tap Continue.** The home's location comes from the wall panel.
+
+<img src={require("./img/fig/app-no-home.png").default} width="300" alt="You are not in a home yet." />
+
+*Figure @no-home: Welcome.* 1 = **Set up a new home**. 2 = **I have a handover code**.
+
+2. **Type a Home name and tap Continue.** The home's location says *Not set yet* until you link the panel: it comes from the wall panel.
+
+<img src={require("./img/fig/app-your-home.png").default} width="300" alt="Your home." />
+
+*Figure @your-home: Your home.* 1 = **Home name**. 2 = **Home location** (from the panel). 3 = **Continue**.
+
 3. **Type the 6-digit code, or tap Scan QR code and scan the panel.** Then **tap Link panel.**
 
 <img src={require("./img/fig/app-link-panel.png").default} width="300" alt="Link your wall panel." />
 
-*Figure @link-panel: Link your wall panel.* 1 = the code boxes. 2 = **Link panel**. 3 = **Link later**.
+*Figure @link-panel: Link your wall panel.* 1 = the code boxes. 2 = **Scan QR code**. 3 = **Link panel**. 4 = **Link later**.
 
 4. **Check the panel.** It shows **Linked** with your home's name, then opens Home by itself.
 
@@ -180,7 +190,11 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
-4. **A false alarm** (a mop, a spilled glass): **tap It's a false alarm**, then **Yes, false alarm** in *Is this a false alarm?* (**Keep alert** goes back). The alert stays open until the sensor reports dry. Dry the sensor and put it back.
+4. **A false alarm** (a mop, a spilled glass): **tap It's a false alarm**, then **Yes, false alarm**. **Keep alert** goes back. Your household is told, and the valve stays as it is. Dry the sensor and put it back.
+
+<img src={require("./img/fig/app-false-alarm.png").default} width="300" alt="Is this a false alarm?" />
+
+*Figure @false-alarm: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 5. **When the sensor is dry**, the panel shows **Leak stopped**. **Tap Acknowledge.**
 6. **Open the valve again** (section 8). It never reopens by itself.
 
@@ -215,7 +229,7 @@ To open it, tap **Open valve** on the same page.
 
 <img src={require("./img/fig/app-home.png").default} width="300" alt="The app's Home tab." />
 
-*Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles. 4 = the tabs.
+*Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
 2. **Tap Close valve** to confirm. To open it again, tap **Open**: there is no second question.
 
@@ -239,25 +253,34 @@ To open it, tap **Open valve** on the same page.
 
 Up to 10 people can share a home. Owners can open and close the valve; Members can close it. Only owners can invite or remove people.
 
-1. **The other person installs Floconnex and creates an account.**
-2. **Open Settings › Household › Invite someone.**
-3. **Type their username or email and tap Send invitation.**
+1. **The other person installs Floconnex and creates an account.** They send you their username (the app shows it under *Send your username to the home owner*).
+2. **Open Settings › Household › Invite someone.** *Add to this home* opens.
+3. **Type their exact username and tap Find.**
+4. **Check that it is the right person and tap Add as Member.** Their app opens your home by itself.
 
-> [Picture: Invite someone: U11]
+<img src={require("./img/fig/app-invite.png").default} width="300" alt="Add to this home." />
+
+*Figure @invite: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
 
 # 10. Update the panel software
 
 About 10 minutes. Keep the panel plugged in.
 
-**In the app:** when a new version is ready, **Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
+**In the app:** when a new version is ready, **Settings › Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
+
+<img src={require("./img/fig/app-update.png").default} width="300" alt="Update available in the app." />
+
+*Figure @app-update: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
 
 **On the panel:**
 
 1. **Open Settings › About this panel** (Figure @settings, 3).
 2. **Tap Check for updates, then Download and install.** The panel shows **Updating software. Do not unplug.** and a countdown. Then the screen turns off.
-3. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself and shows **Confirmed** after about a minute.
+![About this panel with an update.](img/fig/panel-about-update.png)
 
-> [Pictures: Update available in the app and on the panel: U12, P01]
+*Figure @about-update: About this panel.* 1 = **Update … is available**. 2 = **Download and install**. 3 = **Automatic updates**. 4 = **Roll back**.
+
+3. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself and shows **Confirmed** after about a minute.
 
 **If something goes wrong**
 
@@ -271,6 +294,10 @@ About 10 minutes. Keep the panel plugged in.
 # 11. If the panel loses Wi-Fi
 
 The panel keeps protecting your home without Wi-Fi: leak detection, the alert on the panel and the valve all keep working. Only your phone cannot reach the panel meanwhile.
+
+![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
+
+*Figure @offline: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|

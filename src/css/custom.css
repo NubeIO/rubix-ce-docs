@@ -180,3 +180,77 @@ img[alt="max900px"] {
   padding: 2.4rem 0.8rem 0.8rem; position: relative; background: #f3f5f8; margin: 0; }
 .markdown .glance ol > li::before { content: counter(glance); position: absolute; top: 0.7rem; left: 0.8rem; width: 1.5rem;
   height: 1.5rem; border-radius: 50%; background: #0b2a4a; color: #fff; font-weight: 700; text-align: center; line-height: 1.5rem; }
+
+/* ===== Floconnex guides: motion and polish (docs/Floconnex only) ==================================
+   Scoped with the doc-id class Docusaurus puts on <html> for each doc page. CSS only: no script, no
+   layout shift. Everything is off for readers who ask for reduced motion. */
+html[class*="docs-doc-id-Floconnex"] .markdown {
+  animation: flx-rise 0.5s ease-out both;
+}
+@keyframes flx-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes flx-pop  { from { opacity: 0; transform: translateY(14px) scale(0.96); } to { opacity: 1; transform: none; } }
+
+/* At a glance: cards pop in one after another, with an arrow between them, and lift on hover */
+html[class*="docs-doc-id-Floconnex"] .glance ol > li {
+  animation: flx-pop 0.45s cubic-bezier(.2,.8,.2,1) both;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:nth-child(1) { animation-delay: .10s; }
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:nth-child(2) { animation-delay: .20s; }
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:nth-child(3) { animation-delay: .30s; }
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:nth-child(4) { animation-delay: .40s; }
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:nth-child(5) { animation-delay: .50s; }
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:nth-child(6) { animation-delay: .60s; }
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:not(:last-child)::after {
+  content: "›"; position: absolute; right: -0.62rem; top: 50%; transform: translateY(-50%);
+  color: #0b2a4a; font-weight: 700; font-size: 1.1rem; opacity: .55;
+}
+html[class*="docs-doc-id-Floconnex"] .glance ol > li:hover {
+  transform: translateY(-3px); border-color: #0b2a4a; box-shadow: 0 8px 22px rgba(11,42,74,.14);
+}
+
+/* Pictures: they rise into view as you scroll (scroll-driven animation; browsers without it show them
+   at once), and lift slightly under the pointer */
+html[class*="docs-doc-id-Floconnex"] .markdown img {
+  transition: transform .25s ease, filter .25s ease;
+  border-radius: 6px;
+}
+html[class*="docs-doc-id-Floconnex"] .markdown img:hover {
+  transform: translateY(-2px) scale(1.01); filter: drop-shadow(0 10px 18px rgba(11,42,74,.12));
+}
+@supports (animation-timeline: view()) {
+  html[class*="docs-doc-id-Floconnex"] .markdown img,
+  html[class*="docs-doc-id-Floconnex"] .markdown .callout-info,
+  html[class*="docs-doc-id-Floconnex"] .markdown .callout-warning,
+  html[class*="docs-doc-id-Floconnex"] .markdown .callout-danger,
+  html[class*="docs-doc-id-Floconnex"] .markdown table {
+    /* longhands only: the CSS minifier reorders a shorthand after animation-timeline, which resets it */
+    animation-name: flx-rise;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+
+/* Figure legends ("Figure 3: ...") read as captions: smaller, grey, close to their picture */
+html[class*="docs-doc-id-Floconnex"] .markdown p > em:first-child { color: #5b6b7c; }
+
+/* Tables: soft rows with a hover tint */
+html[class*="docs-doc-id-Floconnex"] .markdown table tr { transition: background-color .15s ease; }
+html[class*="docs-doc-id-Floconnex"] .markdown table tbody tr:hover { background-color: #eef2f7; }
+
+/* Numbered steps: navy number discs instead of plain digits */
+html[class*="docs-doc-id-Floconnex"] .markdown ol:not(.glance ol) > li::before {
+  content: counter(step); background: #0b2a4a; color: #fff; border-radius: 50%;
+  width: 1.35em; height: 1.35em; line-height: 1.35em; text-align: center; font-size: .8em; top: .2em; left: -1.9em;
+}
+
+/* Callouts: a soft entrance colour bar */
+html[class*="docs-doc-id-Floconnex"] .markdown [class^="callout-"] { box-shadow: 0 1px 2px rgba(11,42,74,.06); }
+
+@media (prefers-reduced-motion: reduce) {
+  html[class*="docs-doc-id-Floconnex"] *,
+  html[class*="docs-doc-id-Floconnex"] *::before,
+  html[class*="docs-doc-id-Floconnex"] *::after { animation: none !important; transition: none !important; }
+}

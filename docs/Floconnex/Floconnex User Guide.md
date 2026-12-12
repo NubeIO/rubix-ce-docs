@@ -84,7 +84,7 @@ About 3 minutes. Stand next to the wall panel.
 
 The panel shows a 6-digit code at the end of its setup. Not on the screen any more? On Home, tap the bar *Not linked yet · Link to the app*, or follow these steps:
 
-1. **On the panel's Home, tap Settings** (Figure 8, 4).
+1. **On the panel's Home, tap Settings** (Figure 10, 4).
 2. **Tap Link this panel.**
 
 ![Settings on a panel that is not linked.](img/fig/panel-settings-unlinked.png)
@@ -100,18 +100,28 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 ## 5.2 Link it in the app
 
 1. **In the app, tap Set up a new home.** Your installer gave you a hand-over code? Tap **I have a handover code** instead [TBC-20].
-2. **Type a Home name and tap Continue.** The home's location comes from the wall panel.
+
+<img src={require("./img/fig/app-no-home.png").default} width="300" alt="You are not in a home yet." />
+
+*Figure 6: Welcome.* 1 = **Set up a new home**. 2 = **I have a handover code**.
+
+2. **Type a Home name and tap Continue.** The home's location says *Not set yet* until you link the panel: it comes from the wall panel.
+
+<img src={require("./img/fig/app-your-home.png").default} width="300" alt="Your home." />
+
+*Figure 7: Your home.* 1 = **Home name**. 2 = **Home location** (from the panel). 3 = **Continue**.
+
 3. **Type the 6-digit code, or tap Scan QR code and scan the panel.** Then **tap Link panel.**
 
 <img src={require("./img/fig/app-link-panel.png").default} width="300" alt="Link your wall panel." />
 
-*Figure 6: Link your wall panel.* 1 = the code boxes. 2 = **Link panel**. 3 = **Link later**.
+*Figure 8: Link your wall panel.* 1 = the code boxes. 2 = **Scan QR code**. 3 = **Link panel**. 4 = **Link later**.
 
 4. **Check the panel.** It shows **Linked** with your home's name, then opens Home by itself.
 
 ![The panel is linked.](img/fig/panel-linked.png)
 
-*Figure 7: Linked.* 1 = your home's name. 2 = **Open dashboard**.
+*Figure 9: Linked.* 1 = your home's name. 2 = **Open dashboard**.
 
 **If something goes wrong**
 
@@ -135,7 +145,7 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 ![The panel's Home screen.](img/fig/panel-home.png)
 
-*Figure 8: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Analysis**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
+*Figure 10: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Analysis**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
 
 - **Tap a tile** to open its page. Tap the back arrow to return.
 - **The bar at the bottom** reads *Your home is protected* when all is well.
@@ -146,15 +156,15 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 ![The Water page.](img/fig/panel-water.png)
 
-*Figure 9: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
+*Figure 11: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
 
 ## 6.3 Settings
 
-1. **On Home, tap Settings** (Figure 8, 4). **Swipe up** on the right-hand column to see more.
+1. **On Home, tap Settings** (Figure 10, 4). **Swipe up** on the right-hand column to see more.
 
 ![Settings.](img/fig/panel-settings-top.png)
 
-*Figure 10: Settings.* 1 = **Account**. 2 = **System configuration**: your devices and their batteries. 3 = **About this panel**: version and updates. 4 = swipe up here.
+*Figure 12: Settings.* 1 = **Account**. 2 = **System configuration**: your devices and their batteries. 3 = **About this panel**: version and updates. 4 = swipe up here.
 
 Further down are **Time & location**, **Wi-Fi** and **Installer access** (for your installer). The full map is in *Appendix B*.
 
@@ -172,15 +182,19 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure 11: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+*Figure 13: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="300" alt="A leak in the app." />
 
-*Figure 12: A leak in the app.* 1 = **Hold to close water valve**. 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
+*Figure 14: A leak in the app.* 1 = **Hold to close water valve**. 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
-4. **A false alarm** (a mop, a spilled glass): **tap It's a false alarm**, then **Yes, false alarm** in *Is this a false alarm?* (**Keep alert** goes back). The alert stays open until the sensor reports dry. Dry the sensor and put it back.
+4. **A false alarm** (a mop, a spilled glass): **tap It's a false alarm**, then **Yes, false alarm**. **Keep alert** goes back. Your household is told, and the valve stays as it is. Dry the sensor and put it back.
+
+<img src={require("./img/fig/app-false-alarm.png").default} width="300" alt="Is this a false alarm?" />
+
+*Figure 15: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 5. **When the sensor is dry**, the panel shows **Leak stopped**. **Tap Acknowledge.**
 6. **Open the valve again** (section 8). It never reopens by itself.
 
@@ -194,18 +208,18 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 ## 8.1 On the wall panel
 
-1. **Open Water and tap Close valve** (Figure 9, 3).
+1. **Open Water and tap Close valve** (Figure 11, 3).
 2. **Tap Close valve** to confirm.
 
 ![Confirm closing the valve.](img/fig/panel-valve-confirm.png)
 
-*Figure 13: Water valve.* 1 = the valve now. 2 = **Close valve**. 3 = **Cancel**.
+*Figure 16: Water valve.* 1 = the valve now. 2 = **Close valve**. 3 = **Cancel**.
 
 3. **Wait for Closed, then tap Done.** The valve confirms when it has closed.
 
 ![The valve is closed.](img/fig/panel-valve-closed.png)
 
-*Figure 14: Closed.* 1 = **Closed**. 2 = *Valve closed, confirmed by the valve*. 3 = **Done**.
+*Figure 17: Closed.* 1 = **Closed**. 2 = *Valve closed, confirmed by the valve*. 3 = **Done**.
 
 To open it, tap **Open valve** on the same page.
 
@@ -215,13 +229,13 @@ To open it, tap **Open valve** on the same page.
 
 <img src={require("./img/fig/app-home.png").default} width="300" alt="The app's Home tab." />
 
-*Figure 15: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles. 4 = the tabs.
+*Figure 18: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
 2. **Tap Close valve** to confirm. To open it again, tap **Open**: there is no second question.
 
 <img src={require("./img/fig/app-close-valve.png").default} width="300" alt="Confirm in the app." />
 
-*Figure 16: Close the valve?* 1 = **Close valve**. 2 = **Cancel**.
+*Figure 19: Close the valve?* 1 = **Close valve**. 2 = **Cancel**.
 
 | Who | Can close | Can open |
 |---|---|---|
@@ -239,25 +253,34 @@ To open it, tap **Open valve** on the same page.
 
 Up to 10 people can share a home. Owners can open and close the valve; Members can close it. Only owners can invite or remove people.
 
-1. **The other person installs Floconnex and creates an account.**
-2. **Open Settings › Household › Invite someone.**
-3. **Type their username or email and tap Send invitation.**
+1. **The other person installs Floconnex and creates an account.** They send you their username (the app shows it under *Send your username to the home owner*).
+2. **Open Settings › Household › Invite someone.** *Add to this home* opens.
+3. **Type their exact username and tap Find.**
+4. **Check that it is the right person and tap Add as Member.** Their app opens your home by itself.
 
-> [Picture: Invite someone: U11]
+<img src={require("./img/fig/app-invite.png").default} width="300" alt="Add to this home." />
+
+*Figure 20: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
 
 # 10. Update the panel software
 
 About 10 minutes. Keep the panel plugged in.
 
-**In the app:** when a new version is ready, **Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
+**In the app:** when a new version is ready, **Settings › Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
+
+<img src={require("./img/fig/app-update.png").default} width="300" alt="Update available in the app." />
+
+*Figure 21: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
 
 **On the panel:**
 
-1. **Open Settings › About this panel** (Figure 10, 3).
+1. **Open Settings › About this panel** (Figure 12, 3).
 2. **Tap Check for updates, then Download and install.** The panel shows **Updating software. Do not unplug.** and a countdown. Then the screen turns off.
-3. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself and shows **Confirmed** after about a minute.
+![About this panel with an update.](img/fig/panel-about-update.png)
 
-> [Pictures: Update available in the app and on the panel: U12, P01]
+*Figure 22: About this panel.* 1 = **Update … is available**. 2 = **Download and install**. 3 = **Automatic updates**. 4 = **Roll back**.
+
+3. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself and shows **Confirmed** after about a minute.
 
 **If something goes wrong**
 
@@ -271,6 +294,10 @@ About 10 minutes. Keep the panel plugged in.
 # 11. If the panel loses Wi-Fi
 
 The panel keeps protecting your home without Wi-Fi: leak detection, the alert on the panel and the valve all keep working. Only your phone cannot reach the panel meanwhile.
+
+![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
+
+*Figure 23: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|
@@ -286,11 +313,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 ![A battery is low.](img/fig/panel-battery-low.png)
 
-*Figure 17: Battery low.* 1 = the device and its battery.
+*Figure 24: Battery low.* 1 = the device and its battery.
 
 ![A battery is almost empty.](img/fig/panel-battery-critical.png)
 
-*Figure 18: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+*Figure 25: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
 
 | Battery | What you see | What to do |
 |---|---|---|
