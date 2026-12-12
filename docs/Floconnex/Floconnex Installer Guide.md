@@ -50,7 +50,7 @@ You need:
 - the home's **Wi-Fi name and password** [TBC-02: supported Wi-Fi bands];
 - a **power point** near where the panel will go;
 - access to the **water meter** and the **electricity meter**;
-- **Installer only:** a phone with the **Floconnex Installer** app, on the **same Wi-Fi** as the panel, and the panel's installer password [TBC-24].
+- **Installer only:** a phone with the **Floconnex Installer** app, connected to the **same Wi-Fi network** as the panel (the app finds the panel only on the same network), and the panel's installer password [TBC-24].
 
 <div class="callout-danger">
 
@@ -239,9 +239,23 @@ During the first setup this screen opens by itself, with **Skip for now** instea
 
 > [Pictures: Floconnex Installer app, Find your gateway, Log in and Verified: TBC-18]
 
+<div class="callout-warning">
+
+**Phone and panel must be on the same Wi-Fi network.** The app finds panels on the local network (mDNS): it only lists a panel that is on the **same network** as the phone. On a guest network, a second router or mobile data, the panel does not appear.
+
+Panel not listed?
+
+- First, connect the phone to the **same Wi-Fi** as the panel (the panel's network is in **Settings › Wi-Fi**, Figure 12, 2).
+- Then, in the app, tap **Scan label QR** and scan the panel's **Installer access** QR code again (Figure 13, 1).
+- Still not listed: tap **Address** and type the panel's IP address.
+
+</div>
+
 <div class="callout-info">
 
-Panel not listed? Check the phone is on the panel's Wi-Fi, then tap **Address** and type the panel's IP address. The session ends after 15 minutes without use: tap **Log in again**.
+**Coming soon:** a software update will let the panel open its **own Wi-Fi access point** for the installer. The Floconnex Installer app will then connect to the panel directly, without depending on the home's network. This guide will be updated when it is available.
+
+The session ends after 15 minutes without use: tap **Log in again**.
 
 </div>
 
@@ -471,7 +485,7 @@ The panel has **no speaker**: alerts are shown on the screen and sent to phones.
 | The panel shows **Almost ready** | Contact support with the **Panel ID**. |
 | The link code shows `--` | Wait up to 90 seconds for the panel to reach the cloud. |
 | **Add device** says *Ask your installer to set the LoRa frequency* | Set the channel in the Floconnex Installer app (section 6.4). |
-| The Installer app does not list the panel | Same Wi-Fi as the panel? Then tap **Address** and type its IP address. |
+| The Installer app does not list the panel | The phone must be on the **same Wi-Fi network** as the panel. Connect it, then tap **Scan label QR** and scan the panel's Installer access QR code again (section 6.3). |
 | The Installer app says *LCD refused the remote password* | Type the password again. After 5 wrong tries the panel waits a short time. |
 | A device shows `--` | Wait 15 minutes. Check it is in place and switched on. |
 | Home shows *battery low* or **Battery almost empty** | The device is at 20 % or less (low) or 10 % or less (critical). Fit a new battery. |
