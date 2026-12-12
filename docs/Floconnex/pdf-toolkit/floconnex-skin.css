@@ -60,3 +60,10 @@
 /* The figure legend under each picture is written in the guide ("Figure N: ... 1 = ..."); the image's alt text
    stays on the <img> for screen readers but is not printed a second time as a caption. */
 figure > figcaption { display: none; }
+
+/* ---- Page flow (review fed6a31, 12) ------------------------------------------------------
+   A heading never ends a page alone; a picture never leaves its legend ("Figure N: ...") behind;
+   the Contents page lists the numbered sections only, so it fits on one page. */
+h1, h2, h3 { break-after: avoid; page-break-after: avoid; }
+figure, .img-row, p:has(> img) { break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+nav#TOC ul ul, #TOC ul ul { display: none; }

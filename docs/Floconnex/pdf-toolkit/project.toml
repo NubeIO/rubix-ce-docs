@@ -44,7 +44,7 @@ image_pairs     = []
 [[guides]]
 file        = "Floconnex Installer Guide.md"
 title       = "Floconnex<br>Installer Guide"
-subtitle    = "Baseline for review · v0.1"
+subtitle    = "December 2026"
 cover_sub   = "INSTALLER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true
@@ -52,7 +52,7 @@ toc         = true
 [[guides]]
 file        = "Floconnex User Guide.md"
 title       = "Floconnex<br>User Guide"
-subtitle    = "Baseline for review · v0.1"
+subtitle    = "December 2026"
 cover_sub   = "USER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true

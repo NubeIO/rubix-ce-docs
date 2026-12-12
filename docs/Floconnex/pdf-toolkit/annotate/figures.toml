@@ -7,6 +7,7 @@
 src = "lcd/fx-splash.png"
 out = "panel-splash.png"
 marks = []
+blurs = [[360, 565, 664, 595]]
 
 [[figure]]
 src = "lcd/fx-setup-welcome.png"
@@ -32,11 +33,13 @@ marks = [[525, 343, 1], [525, 270, 2]]
 src = "lcd/sim-link-setup.png"
 out = "panel-link-setup.png"
 marks = [[290, 275, 1], [690, 140, 2], [215, 352, 3], [910, 557, 4]]
+blurs = [[700, 150, 915, 365]]
 
 [[figure]]
 src = "lcd/fx-link-to-app.png"
 out = "panel-link-code.png"
 marks = [[290, 275, 1], [690, 140, 2], [215, 352, 3]]
+blurs = [[700, 150, 915, 365]]
 
 [[figure]]
 src = "lcd/fx-linked.png"
@@ -92,7 +95,7 @@ marks = [[90, 2138, 1], [180, 2282, 2]]
 [[figure]]
 src = "app/U02-create-account.png"
 out = "app-create-account.png"
-marks = [[1000, 536, 1], [1000, 1152, 2], [1010, 1458, 3], [1000, 1944, 4]]
+marks = [[1000, 536, 1], [1000, 731, 2], [1010, 1458, 3], [1000, 1944, 4]]
 
 [[figure]]
 src = "app/U03-allow-alerts.png"
@@ -153,7 +156,7 @@ marks = [[115, 158, 1], [505, 421, 2], [505, 469, 3]]
 src = "lcd/sim-setup-ready.png"
 out = "panel-setup-ready.png"
 blurs = [[40, 460, 220, 492]]
-marks = [[15, 345, 1], [110, 399, 2], [15, 468, 3], [385, 113, 4]]
+marks = [[15, 345, 1], [110, 399, 2], [15, 468, 3], [545, 113, 4]]
 
 [[figure]]
 src = "lcd/fx-home-setup-not-finished.png"
@@ -174,6 +177,7 @@ marks = [[961, 92, 1], [467, 345, 2]]
 src = "lcd/sim-water-details.png"
 out = "panel-water-details.png"
 marks = [[262, 332, 1], [262, 407, 2]]
+blurs = [[600, 140, 750, 162]]
 
 [[figure]]
 src = "lcd/sim-water-devices.png"
@@ -204,6 +208,7 @@ marks = [[320, 341, 1], [320, 453, 2], [510, 514, 3]]
 src = "lcd/sim-add-review.png"
 out = "panel-add-review.png"
 marks = [[320, 335, 1], [510, 504, 2]]
+blurs = [[560, 325, 700, 345]]
 
 [[figure]]
 src = "lcd/sim-leak-protection.png"
@@ -230,9 +235,9 @@ marks = [[30, 161, 1], [110, 287, 2]]
 [[figure]]
 src = "app/inst-02-home-list.png"
 out = "inst-find-gateway.png"
-blurs = [[255, 540, 750, 632], [255, 1084, 750, 1176], [255, 1628, 750, 1720]]
 marks = [[585, 1600, 1], [760, 1670, 2], [60, 2130, 3], [440, 2130, 4]]
 crop = [0, 310, 1080, 2290]
+blurs = [[255, 540, 750, 680], [255, 700, 890, 875], [255, 1084, 750, 1224], [255, 1244, 890, 1420], [255, 1628, 750, 1768], [255, 1788, 890, 1875]]
 
 [[figure]]
 src = "app/inst-04-login-typed.png"
@@ -266,44 +271,44 @@ crop = [0, 130, 1080, 2290]
 [[figure]]
 src = "app/inst-11-add-which.png"
 out = "inst-add-which.png"
-blurs = [[430, 245, 760, 280]]
 marks = [[75, 1396, 1], [650, 994, 2]]
 crop = [0, 130, 1080, 2290]
+blurs = [[430, 245, 760, 280], [270, 1350, 480, 1395], [270, 1670, 480, 1715], [270, 1990, 480, 2035]]
 
 [[figure]]
 src = "app/inst-12-add-picked.png"
 out = "inst-add-address.png"
-blurs = [[430, 245, 760, 280]]
 marks = [[45, 1188, 1], [330, 1414, 2], [45, 1604, 3], [90, 2175, 4]]
 crop = [0, 130, 1080, 2290]
+blurs = [[430, 245, 760, 280], [180, 1165, 380, 1212]]
 
 [[figure]]
 src = "app/inst-13-add-kind.png"
 out = "inst-add-kind.png"
-blurs = [[430, 245, 760, 280]]
 marks = [[75, 1840, 1], [585, 1840, 2], [75, 1440, 3], [585, 1440, 4]]
-crop = [0, 130, 1080, 2290]
+blurs = [[430, 245, 760, 280]]
+crop = [0, 1370, 1080, 2290]
 
 [[figure]]
 src = "app/inst-15-add-review.png"
 out = "inst-add-review.png"
-blurs = [[430, 245, 760, 280]]
 marks = [[50, 1185, 1], [370, 2175, 2]]
 crop = [0, 130, 1080, 2290]
+blurs = [[430, 245, 760, 280], [495, 1200, 690, 1245]]
 
 [[figure]]
 src = "app/inst-16-add-waiting.png"
 out = "inst-add-waiting.png"
-blurs = [[430, 245, 760, 280]]
 marks = [[60, 1310, 1], [60, 1560, 2], [370, 2175, 3]]
 crop = [0, 130, 1080, 2290]
+blurs = [[430, 245, 760, 280], [495, 905, 690, 950], [290, 1592, 560, 1632]]
 
 [[figure]]
 src = "app/inst-17-add-result.png"
 out = "inst-add-done.png"
-blurs = [[430, 245, 760, 280]]
 marks = [[60, 1806, 1], [60, 1654, 2], [90, 2175, 3]]
 crop = [0, 130, 1080, 2290]
+blurs = [[430, 245, 760, 280], [495, 1017, 690, 1062], [630, 1842, 880, 1882]]
 
 [[figure]]
 src = "app/inst-18-manage.png"
@@ -340,12 +345,14 @@ marks = [[1010, 727, 1], [1010, 1210, 2], [95, 1210, 3]]
 [[figure]]
 src = "lcd/P01-about-update-available.png"
 out = "panel-about-update.png"
-marks = [[300, 132, 1], [770, 148, 2], [900, 350, 3], [790, 422, 4]]
+marks = [[630, 132, 1], [760, 148, 2], [905, 350, 3], [770, 422, 4]]
+blanks = [[905, 198, 982, 216]]
 
 [[figure]]
 src = "lcd/P03-update-failed.png"
 out = "panel-update-failed.png"
-marks = [[300, 136, 1], [840, 144, 2]]
+marks = [[630, 136, 1], [840, 145, 2]]
+blanks = [[905, 190, 982, 208]]
 
 [[figure]]
 src = "lcd/P04-link-cannot-reach-cloud.png"
@@ -362,3 +369,10 @@ marks = [[520, 96, 1]]
 src = "lcd/P06-add-device-timeout.png"
 out = "panel-add-timeout.png"
 marks = [[330, 340, 1], [310, 444, 2], [530, 484, 3], [720, 444, 4]]
+
+[[figure]]
+src = "lcd/P02-updating-notice.png"
+out = "panel-updating.png"
+marks = [[390, 280, 1], [310, 318, 2]]
+crop = [40, 180, 984, 420]
+frame = "card"
