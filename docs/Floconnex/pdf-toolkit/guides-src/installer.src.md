@@ -227,25 +227,25 @@ The card also shows the username, `installer`. Leave the panel on this screen wh
 ## 5.3 Log in from the app
 
 1. **Install and open Floconnex Installer** [TBC-04: store links]. It needs Android 9 or later. Allow the camera when asked.
-2. **Find your panel and tap Connect.** **Find your gateway** lists the panels on this network.
+2. **Find your panel and tap Connect.** **Find your panel** lists the panels found on your network.
 
-<img src={require("./img/fig/inst-find-gateway.png").default} width="240" alt="Find your gateway." />
+<img src={require("./img/fig/inst-find-gateway.png").default} width="240" alt="Find your panel." />
 
-*Figure @find-gateway: Find your gateway.* 1 = the panel's name and Panel ID. 2 = **Connect**. 3 = **Address**. 4 = **Scan label QR**.
+*Figure @find-gateway: Find your panel.* 1 = the panel's name and Panel ID. 2 = **Connect**. 3 = **Address**. 4 = **Scan label QR**.
 
-3. **Tap Scan the panel QR and scan the code on the panel** (Figure @installer-qr, 1). While the panel has its default password, the code fills in everything. Otherwise type the installer password from your hand-over sheet.
+3. **Tap Scan the panel QR and scan the code on the panel** (Figure @installer-qr, 1). While the panel has its default password, the code fills in everything. Otherwise type the **Installer password** from your hand-over sheet.
 
 <img src={require("./img/fig/inst-login.png").default} width="240" alt="Log in to the panel." />
 
-*Figure @login: Log in.* 1 = **Username** (`installer`). 2 = **Password**. 3 = **Scan the panel QR**. 4 = **Log in**.
+*Figure @login: Log in.* 1 = **Username** (`installer`). 2 = **Installer password**. 3 = **Scan the panel QR**. 4 = **Log in**.
 
-The app asks you to **Enter the installer password of this panel**: it is on your hand-over sheet. [UPDATED-IN-0.10.13]
+The app says *Enter the installer password of this panel. The app connects over the local Wi-Fi.* The password is on your hand-over sheet.
 
-4. **Tap Log in, then Open gateway** when the app shows **Verified**.
+4. **Tap Log in, then Open panel** when the app shows **Verified**.
 
 <img src={require("./img/fig/inst-verified.png").default} width="240" alt="Verified." />
 
-*Figure @verified: Verified.* 1 = **Verified**. 2 = **Open gateway**.
+*Figure @verified: Verified.* 1 = **Verified**. 2 = **Open panel**.
 
 <div class="callout-warning">
 
@@ -258,8 +258,8 @@ The app asks you to **Enter the installer password of this panel**: it is on you
 | What you see | What to do |
 |---|---|
 | The panel is not in the list | Join the panel's Wi-Fi (**Settings › Wi-Fi** on the panel), then tap **Scan label QR** and scan the panel's code again. Still missing: tap **Address**. |
-| *LCD refused the remote password* | Type the password again. After 5 wrong tries the panel waits a short time. |
-| The app says the panel *is not provisioned yet* | The panel was not set up by the factory. Contact support with the Panel ID. |
+| *The panel did not accept this password (n attempts left)* | Type the installer password again. After 5 wrong attempts the panel locks for 5 minutes. |
+| The app says the panel *is not set up by the factory yet (no certificate)* | Contact support with the Panel ID. |
 | *Session expired* | Tap **Log in again**. A session ends after 15 minutes without use. |
 
 # 6. Installer only: set the radio channel and add devices
@@ -303,17 +303,17 @@ A panel takes up to **12 devices**, of which **4 valves**.
 
 *Figure @add-address: The device.* 1 = **Device address**. 2 = **Scan device label**. 3 = **Device key**. 4 = **Next: kind and name**.
 
-4. **Tap the kind, type a short Device name, then tap Next: review.** Use words the household knows: *Laundry*, *Kitchen sink*.
+4. **Tap the kind, type a short Device name, then tap Next: review.** The kinds are **Leak sensor**, **Water meter**, **Energy meter** and **Main water valve**, as on the panel. Use names the household knows: *Laundry*, *Kitchen sink*.
 
 <img src={require("./img/fig/inst-add-kind.png").default} width="240" alt="What is it?" />
 
-*Figure @add-kind: What is it?* 1 = **Water leak sensor**. 2 = **Water meter**. 3 = **Optical power meter** (energy meter sensor). 4 = **Water valve**.
+*Figure @add-kind: What is it?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Energy meter**. 4 = **Main water valve**.
 
-5. **Check the details and tap Add to gateway.**
+5. **Check the details and tap Add to panel.**
 
 <img src={require("./img/fig/inst-add-review.png").default} width="240" alt="Review and add." />
 
-*Figure @add-review: Review and add.* 1 = address, kind and name. 2 = **Add to gateway**.
+*Figure @add-review: Review and add.* 1 = address, kind and name. 2 = **Add to panel**.
 
 6. **Hold the device's button for 3 seconds**: **Boot** on a leak sensor, **USR** on the meters and the valve. A short press is not enough. You can tap **Continue in the background** and add the next device.
 
@@ -631,5 +631,5 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Water meter sensor, energy meter sensor | Sensors on the meters that count water and electricity. |
 | Main water valve | The valve that closes the water supply. |
 | Panel ID | The panel's unique name, `lcd-` and 12 characters. Give it to support. |
-| Gateway | The Floconnex Installer app's word for the wall panel. |
+| Gateway | A word some panel screens use for the wall panel, as in **Gateway default key**. |
 | LoRa, radio channel | The radio the sensors and the valve use to talk to the panel, and the channel (CH1 to CH5) it uses. |
