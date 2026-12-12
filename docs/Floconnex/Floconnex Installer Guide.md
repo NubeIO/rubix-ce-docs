@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Floconnex Installer Guide
 
-This guide takes a Floconnex kit from the box to a working, protected home. Look at each picture and follow the steps: the red numbers on a picture match the numbers in the steps under it.
+This guide takes a Floconnex kit from the box to a working, protected home. Look at each picture and follow the steps: the red numbers on a picture match the numbers in the steps under it. Each path to a screen is written as a flow, for example **Home › Settings › Installer access**, and each arrow in it is shown with a picture.
 
 | You are | Read |
 |---|---|
@@ -77,7 +77,7 @@ The panel has no battery. Without power it cannot raise a leak alert or close th
 
 # 4. Step 2 · Set up the panel
 
-The first time it starts, the panel walks you through **4 short screens** (about two minutes).
+The first time it starts, the panel walks you through **4 short screens**: Welcome › Wi-Fi › Time zone › Link to the app.
 
 ## 4.1 Welcome
 
@@ -85,7 +85,7 @@ The first time it starts, the panel walks you through **4 short screens** (about
 
 *Figure 2: Welcome.* 1 = **Start**.
 
-1. Tap **Start** (1).
+1. Tap **Start** (1). The Wi-Fi screen opens.
 
 <div class="callout-info">
 
@@ -105,13 +105,13 @@ If the panel shows **Almost ready** instead, it has not been prepared for the cl
 
 *Figure 4: Type the password.* 1 = **Password** field. 2 = **Join**.
 
-2. Tap the **Password** field (1), type the Wi-Fi password and tap **Join** (2).
+2. Tap the **Password** field (1). A keyboard opens. Type the Wi-Fi password and tap **Join** (2).
 
 ![max800px](img/fig/panel-wifi-joined.png)
 
 *Figure 5: Connected.* 1 = **Connected**. 2 = **Continue**.
 
-3. Wait for **Connected** (1), up to a minute, then tap **Continue** (2).
+3. Wait for **Connected** (1), up to a minute, then tap **Continue** (2). The Time zone screen opens.
 
 | If the panel says | Do this |
 |---|---|
@@ -121,45 +121,123 @@ If the panel shows **Almost ready** instead, it has not been prepared for the cl
 
 ## 4.3 Time zone
 
-1. The panel starts on **Sydney**. If the time is right, tap **Confirm**.
-2. Otherwise tap **Change**, pick the city, then **Confirm**.
+![max800px](img/fig/panel-setup-zone.png)
 
-> [Picture: Time zone screen: TBC-25]
+*Figure 6: Time zone.* 1 = **Confirm**. 2 = **Change**.
+
+1. If the time zone shown is right, tap **Confirm** (1).
+2. Otherwise tap **Change** (2), pick the city from the list, then **Confirm**. The Link to the app screen opens.
 
 ## 4.4 Link to the app
 
 ![max800px](img/fig/panel-link-code.png)
 
-*Figure 6: Link to the app.* 1 = the 6-digit code. 2 = the same code as a QR code. 3 = time left; a new code comes every 10 minutes.
+*Figure 7: Link to the app.* 1 = the 6-digit code. 2 = the same code as a QR code. 3 = time left; a new code comes every 10 minutes.
 
-- **Household installing the kit:** leave the panel on this screen and follow *Step 4 · Set up your home* in the *Floconnex User Guide*. Then come back to Step 4 of this guide.
-- **Professional installer:** tap **Set up later**. The household links the panel at hand-over (Step 7).
+- **Household installing the kit:** leave the panel on this screen and follow *Step 4 · Set up your home* in the *Floconnex User Guide*. When the panel says **Linked**, come back to Step 6 of this guide.
+- **Professional installer:** tap **Set up later**, then read section 4.5. The household links the panel at hand-over (Step 9).
 
-# 5. Step 3 · Installer only: the Floconnex Installer app
+## 4.5 Installer only: the installer screens
+
+On a new panel whose radio channel is not set yet, **Set up later** opens two installer screens by themselves.
+
+![max800px](img/fig/panel-installer-qr-setup.png)
+
+*Figure 8: Scan with the Installer app (first setup).* 1 = QR code for the Floconnex Installer app. 2 = the installer password (*Default* while it was never changed; hidden here). 3 = **Skip for now**.
+
+1. Scan the QR code (1) with the Floconnex Installer app now (section 6.2), or tap **Skip for now** (3) and do it later.
+
+![max800px](img/fig/panel-setup-ready.png)
+
+*Figure 9: Finish setting up this panel.* 1 = steps done. 2 = **Show what the installer needs**. 3 = **Cloud identity**. 4 = **Radio frequency**. 5 = **Add devices**. 6 = **Link your phone**.
+
+2. This checklist shows what is still **Needed**. Work down it: the radio frequency (4) and the devices (5) are Steps 3 and 4 of this guide; the household links their phone (6) at hand-over. **Cloud identity** (3) is done by Nube iO before delivery: if it shows *Needed*, contact support.
+
+# 5. Getting around the panel
+
+Every setting is reached from **Home** through **Settings**. This map shows the paths used in this guide:
+
+```
+Home
+ +-- Settings (gear, top right)                     Figure 10
+      +-- Account card: Link this panel               (not linked yet)
+      +-- System configuration                        Figure 11, (2)
+      |    +-- Water (>)                              Figure 15, (1)
+      |    |    +-- All water devices  > Add device   Figure 16, (1)
+      |    |    +-- Leak protection                   Figure 16, (2)
+      |    +-- Electrical (>)                         Figure 15, (2)
+      +-- Home, Notifications, Rates, Display         Figure 11
+      +-- (swipe up)
+           +-- Time & location, Wi-Fi                 Figure 12
+           +-- Installer access                       Figure 12, (3)
+           +-- Factory reset
+```
+
+## 5.1 Open Settings
+
+![max800px](img/fig/panel-home-to-settings.png)
+
+*Figure 10: Home.* 1 = **Settings** (the gear).
+
+1. On **Home**, tap **Settings** (1).
+2. Not on Home? Tap the **back arrow** (top left) until Home shows.
+
+## 5.2 Settings, the first screen
+
+![max800px](img/fig/panel-settings-top.png)
+
+*Figure 11: Settings.* 1 = **Account**. 2 = **System configuration**. 3 = **Notifications**. 4 = **Home**. 5 = **Rates**. 6 = **Display**. 7 = swipe up here to see more.
+
+## 5.3 Settings, further down
+
+1. Put your finger on the right-hand column (Figure 11, 7) and **swipe up**.
+
+![max800px](img/fig/panel-settings-bottom.png)
+
+*Figure 12: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**.
+
+2. **Installer access** (3) is the last row, just above **Factory reset**.
+3. To go back up, swipe down. To leave Settings, tap the **back arrow** (top left).
+
+# 6. Step 3 · Installer only: the Floconnex Installer app
 
 Skip this step if your kit came ready-paired.
 
 The **Floconnex Installer** app sets the panel's radio channel and adds the sensors and the valve. It talks to the panel directly over the home's Wi-Fi.
 
-## 5.1 Install the app
+## 6.1 Install the app
 
 1. Install **Floconnex Installer** [TBC-04: store links]. It needs Android 9 or later.
 2. Open it and allow the camera when asked (to scan QR codes). There is no account to create.
 
-## 5.2 Log in to the panel
+## 6.2 Open Installer access on the panel
 
-On the panel, open **Settings › Installer access**:
+**Flow:** Home › Settings › (swipe up) › Installer access.
 
-![max800px](img/fig/panel-installer-access.png)
+1. On **Home**, tap **Settings** (Figure 10, 1).
+2. In Settings, swipe up on the right-hand column (Figure 11, 7).
+3. Tap **Installer access** (Figure 12, 3). This screen opens:
 
-*Figure 7: Installer access on the panel.* 1 = QR code for the app. 2 = **Panel ID**. 3 = password: *Default* or *Set by installer*. 4 = **Close**.
+![max800px](img/fig/panel-installer-qr.png)
 
-1. In the app, the home screen **Find your gateway** lists the panels it hears. Tap **Connect** on yours.
-2. Tap **Scan the panel QR** and scan the QR code (1). While the panel still has its default password, the QR code fills in everything. Otherwise type the password [TBC-24].
+*Figure 13: Installer access.* 1 = QR code for the app. 2 = **Panel ID**. 3 = password: *Set by installer* (or *Default* while it was never changed). 4 = **Close**.
+
+4. Leave the panel on this screen and go to section 6.3.
+5. When you are done, tap **Close** (4). Settings opens again at the same place.
+
+<div class="callout-info">
+
+During the first setup this screen opens by itself, with **Skip for now** instead of **Close** (Figure 8).
+
+</div>
+
+## 6.3 Log in from the app
+
+1. Open the Floconnex Installer app. The home screen **Find your gateway** lists the panels it hears. Tap **Connect** on yours (check the **Panel ID**, Figure 13, 2).
+2. Tap **Scan the panel QR** and scan the QR code (Figure 13, 1). While the panel still has its default password, the QR code fills in everything. Otherwise type the password [TBC-24].
 3. Tap **Log in**. When the app shows **Verified**, tap **Open gateway**.
-4. On the panel, tap **Close** (4).
 
-> [Picture: Floconnex Installer app, Log in and Verified: TBC-18]
+> [Pictures: Floconnex Installer app, Find your gateway, Log in and Verified: TBC-18]
 
 <div class="callout-info">
 
@@ -167,11 +245,11 @@ Panel not listed? Check the phone is on the panel's Wi-Fi, then tap **Address** 
 
 </div>
 
-## 5.3 Set the radio channel
+## 6.4 Set the radio channel
 
 <img src={require("./img/fig/installer-lora-tab.png").default} width="300" />
 
-*Figure 8: The LoRa tab.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Change channel**. 5 = devices that have joined. 6 = **LoRa** tab.
+*Figure 14: The LoRa tab in the app.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Change channel**. 5 = devices that have joined. 6 = **LoRa** tab.
 
 1. Open the **LoRa** tab (6).
 2. Tap **Change channel** (4) (or **Set frequency** on a new panel). The app selects the lowest free channel.
@@ -183,11 +261,11 @@ Set the channel **before** you add devices. One building can have up to 5 panels
 
 </div>
 
-## 5.4 Add the devices
+## 6.5 Add the devices in the app
 
-Repeat for each sensor and the valve. A panel takes up to **12 devices**, of which **4 valves**.
+Repeat for each sensor and the valve. A panel takes up to **12 devices**, of which **4 valves**. (You can also add them on the panel: Step 4.)
 
-1. On the **LoRa** tab, tap **Add** (1).
+1. On the **LoRa** tab, tap **Add** (Figure 14, 1).
 2. **Which device?** Tap **Scan device label** and scan the QR code on the device, or pick it from the list the panel has heard. Tap **Next: kind and name**.
 3. **What is it?** Choose the kind:
 
@@ -201,39 +279,106 @@ Repeat for each sensor and the valve. A panel takes up to **12 devices**, of whi
 4. Type a short **Name** the household understands (*Kitchen sink*, *Laundry*). Tap **Next: review**.
 5. Tap **Add to gateway**.
 6. Wake the device: hold its button for **3 seconds** (**Boot** on the leak sensor, **USR** on the meters and the valve).
-7. When the app shows **Added and reporting**, tap **Done**. The count in (5) goes up.
+7. When the app shows **Added and reporting**, tap **Done**. The count in Figure 14 (5) goes up.
 
 > [Pictures: Add device steps in the Floconnex Installer app: TBC-18]
 
-## 5.5 Rooms
+## 6.6 Rooms
 
-1. Tap **Add room** (2) and type a room name (*Kitchen*, *Laundry*).
+1. Tap **Add room** (Figure 14, 2) and type a room name (*Kitchen*, *Laundry*).
 2. Tap a device and choose its room. The household sees the room in leak alerts.
 
-## 5.6 Leak protection (on the panel)
+# 7. Step 4 · Installer only: add devices on the panel
 
-By default a leak **raises an alert only**: the valve does **not** close by itself. Ask the household what they want:
+The same devices can be added on the panel itself, without the app. The radio channel must be set first (section 6.4).
 
-1. On the panel, open **Settings › System configuration › Water › Leak protection**.
-2. Turn on **Close valves automatically** if the household wants it, and choose which valve each sensor closes.
-3. Tap **Save**.
+**Flow:** Home › Settings › System configuration › Water › All water devices › Add device.
 
-> [Picture: Leak protection screen: TBC-26]
+1. On **Home**, tap **Settings** (Figure 10, 1), then **System configuration** (Figure 11, 2).
+
+![max800px](img/fig/panel-systemconfig.png)
+
+*Figure 15: System configuration.* 1 = open **Water** (leak sensors, water meter, valve). 2 = open **Electrical** (electricity meter).
+
+2. Tap the arrow on **Water** (1). For the electricity meter, tap the arrow on **Electrical** (2) instead.
+
+![max800px](img/fig/panel-water-details.png)
+
+*Figure 16: Water.* 1 = **All water devices**. 2 = **Leak protection** (Step 5).
+
+3. Tap **All water devices** (1).
+
+![max800px](img/fig/panel-water-devices.png)
+
+*Figure 17: Water devices.* 1 = a device, with its battery and signal. 2 = **Panel capacity** (12 devices). 3 = **Add device**.
+
+4. Tap **Add device** (3). The add steps open (Step 1 of 5 to Step 5 of 5).
+
+![max800px](img/fig/panel-add-kind.png)
+
+*Figure 18: What are you adding?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Water valve**. 4 = **Next**.
+
+5. Tap the kind (1, 2 or 3), then **Next** (4).
+
+![max800px](img/fig/panel-add-address.png)
+
+*Figure 19: LoRa address.* 1 = **LoRa address** field. 2 = **Next**.
+
+6. Tap the field (1) and type the **8 characters** printed on the device label under the QR code. Tap **Next** (2).
+
+![max800px](img/fig/panel-add-key.png)
+
+*Figure 20: The key.* 1 = **Gateway default key**. 2 = **Own key**. 3 = **Next**.
+
+7. Leave **Gateway default key** (1) selected, unless the label shows its own key (2). Tap **Next** (3).
+
+![max800px](img/fig/panel-add-name.png)
+
+*Figure 21: Name and room.* 1 = **Name**. 2 = **Room**. 3 = **Next**.
+
+8. Type a **Name** (1) the household understands, pick the **Room** (2) and tap **Next** (3).
+
+![max800px](img/fig/panel-add-review.png)
+
+*Figure 22: Check and add.* 1 = the details to check. 2 = **Add device**.
+
+9. Check the details (1) and tap **Add device** (2).
+10. The panel shows **Waiting for** the device, with a 3-minute countdown. Hold the device's button for **3 seconds** (**Boot** on the leak sensor, **USR** on the meters and the valve).
+11. When the panel says the device **is added**, tap **Add another** or **Done**.
+
+# 8. Step 5 · Installer only: leak protection and updates
+
+## 8.1 Leak protection
+
+By default a leak **raises an alert only**: the valve does **not** close by itself. Ask the household what they want.
+
+**Flow:** Home › Settings › System configuration › Water › Leak protection.
+
+1. Open **Settings › System configuration** (Figures 10 and 11) and tap the arrow on **Water** (Figure 15, 1).
+2. Tap **Leak protection** (Figure 16, 2).
+
+![max800px](img/fig/panel-leak-protection.png)
+
+*Figure 23: Leak protection.* 1 = **Close valves automatically**. 2 = which valve each sensor closes. 3 = **Save**.
+
+3. Turn on **Close valves automatically** (1) if the household wants it.
+4. For each sensor, tick the valve it closes (2). The **Any new sensor** row is used for sensors added later.
+5. Tap **Save** (3).
 
 <div class="callout-info">
 
-The valve **never reopens by itself**. After a leak someone opens it again, on the panel or in the Floconnex app.
+The valve **never reopens by itself**. After a leak someone opens it again, on the panel or in the Floconnex app. A valve must be added first: without one, a leak only alerts.
 
 </div>
 
-## 5.7 Software update (on the panel)
+## 8.2 Software update
 
-1. On the panel, open **Settings › About › Software update**.
+1. On the panel, open **Settings** and look for **Software update** [TBC-28: exact path on the Floconnex panel].
 2. If an update is shown, tap **Download and install**. Keep the panel powered until it restarts.
 
-# 6. Step 4 · Fit the sensors
+# 9. Step 6 · Fit the sensors
 
-## 6.1 Water meter sensor
+## 9.1 Water meter sensor
 
 1. Find the water meter (usually near the front boundary, in a box at ground level).
 2. Fit the sensor to the meter as shown [TBC-06].
@@ -241,7 +386,7 @@ The valve **never reopens by itself**. After a leak someone opens it again, on t
 
 > [Photo: water meter sensor fitted: TBC-06]
 
-## 6.2 Electricity meter sensor
+## 9.2 Electricity meter sensor
 
 1. Find the electricity meter and its small flashing light (often marked *1000 imp/kWh*).
 2. Attach the sensor over that light as shown [TBC-07].
@@ -254,14 +399,14 @@ Do not open or touch anything inside the electricity meter. The sensor sits only
 
 </div>
 
-## 6.3 Leak sensors
+## 9.3 Leak sensors
 
 1. Choose where a leak is most likely: under the kitchen sink, behind the washing machine, near the hot water system, beside a toilet.
 2. Place the sensor **flat on the floor** where water would collect first [TBC-08].
 
 > [Photo: leak sensor under a sink: TBC-08]
 
-# 7. Step 5 · Shut-off valve
+# 10. Step 7 · Shut-off valve
 
 1. Switch on the valve [TBC-09].
 2. **Plumbed in:** a licensed plumber fits the valve to the water supply first.
@@ -273,23 +418,22 @@ The valve saves its battery by checking in about **every 15 minutes**, so a clos
 
 </div>
 
-# 8. Step 6 · Check that everything works
+# 11. Step 8 · Check that everything works
 
-## 8.1 Every device is showing
+## 11.1 Every device is showing
 
-![max800px](img/fig/panel-system-config.png)
+**Flow:** Home › Settings › System configuration › Water › All water devices.
 
-*Figure 9: Settings › System configuration.* 1 = the Water card with its device and battery. 2 = **View all water devices**. 3 = **Shown on home screen**.
-
-1. On the panel, open **Settings › System configuration**.
-2. Check each card shows its device and battery (1). Tap **View all water devices** (2) to see the leak sensors and the valve.
+1. Open **Water devices** as in Step 4 (Figures 15 to 17).
+2. Check each device shows a **battery** and a **signal** (Figure 17, 1). Do the same for **Electrical** (Figure 15, 2).
+3. Check every battery is **above 20 %**. A device at **20 % or less** is *low*, at **10 % or less** *critical*: fit a new battery before you hand over. The *Appendix* turns the voltage a device reports into the percent the panel shows.
+4. Go back to **Home** and open the **Water** tile.
 
 ![max800px](img/fig/panel-water.png)
 
-*Figure 10: The Water page.* 1 = water used today. 2 = valve state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
+*Figure 24: The Water page.* 1 = water used today. 2 = valve state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
 
-3. Open the **Water** page. The valve shows **Open** (2) and each leak sensor shows **Dry** (4).
-4. Check every battery is **above 20 %**. A device at **20 % or less** is *low*, at **10 % or less** *critical*: fit a new battery before you hand over. The *Appendix* turns the voltage a device reports into the percent the panel shows.
+5. The valve shows **Open** (2) and each leak sensor shows **Dry** (4).
 
 <div class="callout-info">
 
@@ -297,20 +441,20 @@ A device can take up to **15 minutes** to show. `--` means *no value yet*, not z
 
 </div>
 
-## 8.2 Test a leak
+## 11.2 Test a leak
 
 Do this once with the household, so they know what a leak alert looks like.
 
 1. Put a leak sensor in a shallow dish of water (a few millimetres is enough).
-2. Within about a minute the panel shows the leak, with the sensor's room (1). Phones linked to the home get a leak alert.
+2. Within about a minute the panel shows the leak with the sensor's room. Phones linked to the home get a leak alert.
 
 ![max800px](img/fig/panel-leak.png)
 
-*Figure 11: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+*Figure 25: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
 
 3. Tap **View water** (3) to see which sensor is wet.
 4. Dry the sensor. The panel shows **Leak stopped**: tap **Acknowledge**.
-5. If the valve closed, open it again: **Water › Open valve**.
+5. If the valve closed, open it again: **Water › Open valve** (Figure 24, 3).
 
 <div class="callout-info">
 
@@ -318,7 +462,7 @@ The panel has **no speaker**: alerts are shown on the screen and sent to phones.
 
 </div>
 
-# 9. Troubleshooting
+# 12. Troubleshooting
 
 | Problem | What to do |
 |---|---|
@@ -326,28 +470,28 @@ The panel has **no speaker**: alerts are shown on the screen and sent to phones.
 | The panel will not join Wi-Fi | Type the password again; move the panel closer to the router. |
 | The panel shows **Almost ready** | Contact support with the **Panel ID**. |
 | The link code shows `--` | Wait up to 90 seconds for the panel to reach the cloud. |
-| The panel says *Ask your installer to set the LoRa frequency* | Set the channel in the Floconnex Installer app (section 5.3). |
+| **Add device** says *Ask your installer to set the LoRa frequency* | Set the channel in the Floconnex Installer app (section 6.4). |
 | The Installer app does not list the panel | Same Wi-Fi as the panel? Then tap **Address** and type its IP address. |
 | The Installer app says *LCD refused the remote password* | Type the password again. After 5 wrong tries the panel waits a short time. |
 | A device shows `--` | Wait 15 minutes. Check it is in place and switched on. |
 | Home shows *battery low* or **Battery almost empty** | The device is at 20 % or less (low) or 10 % or less (critical). Fit a new battery. |
 | The valve stays on **Closing…** | Normal for up to 15 minutes. After 20 minutes: check the valve is on, then try again. |
 
-# 10. Step 7 · Hand over to the household
+# 13. Step 9 · Hand over to the household
 
 Check each item before you leave:
 
 1. The household has the **Floconnex User Guide** and the **Floconnex** app [TBC-20: hand-over code].
-2. The panel is linked to their home (panel **Settings › Home** shows the link code).
-3. They have seen the leak test (section 8.2) and opened the valve.
-4. They know whether the valve closes by itself on a leak (section 5.6), and what a *battery low* message means (*Floconnex User Guide*, section 11).
+2. The panel is linked to their home. If not, they follow *Step 4 · Set up your home* in the *Floconnex User Guide*; the code is at **Home › Settings › Link this panel**.
+3. They have seen the leak test (section 11.2) and opened the valve.
+4. They know whether the valve closes by itself on a leak (section 8.1), and what a *battery low* message means (*Floconnex User Guide*, section 11).
 5. You logged out of the panel in the Floconnex Installer app (door icon).
 
-# 11. Getting help
+# 14. Getting help
 
 [TBC-10: support name, email, phone and hours]
 
-Please give the **Panel ID** (panel **Settings › Installer access**), what you see on the screen, and a photo of the panel if you can.
+Please give the **Panel ID** (**Home › Settings › Installer access**, Figure 13, 2), what you see on the screen, and a photo of the panel if you can.
 
 # Appendix: Battery levels
 

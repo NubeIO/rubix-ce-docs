@@ -124,3 +124,100 @@ marks = [[20, 727, 1], [150, 786, 2]]
 src = "app/fx-installer-lora-tab.png"
 out = "installer-lora-tab.png"
 marks = [[232, 490, 1], [752, 490, 2], [448, 669, 3], [96, 965, 4], [128, 1190, 5], [464, 1640, 6]]
+
+# ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
+[[figure]]
+src = "lcd/sim-home.png"
+out = "panel-home-to-settings.png"
+marks = [[950, 20, 1]]
+
+[[figure]]
+src = "lcd/sim-settings-top.png"
+out = "panel-settings-top.png"
+marks = [[30, 108, 1], [395, 100, 2], [388, 198, 3], [703, 198, 4], [388, 458, 5], [703, 458, 6], [690, 585, 7]]
+
+[[figure]]
+src = "lcd/sim-settings-installer.png"
+out = "panel-settings-bottom.png"
+marks = [[385, 135, 1], [385, 350, 2], [950, 552, 3]]
+
+[[figure]]
+src = "lcd/sim-installer-qr-set.png"
+out = "panel-installer-qr.png"
+marks = [[115, 158, 1], [975, 236, 2], [975, 350, 3], [680, 468, 4]]
+
+[[figure]]
+src = "lcd/sim-installer-qr-setup.png"
+out = "panel-installer-qr-setup.png"
+masks = [[578, 349, 702, 373]]
+marks = [[115, 158, 1], [975, 350, 2], [505, 469, 3]]
+
+[[figure]]
+src = "lcd/sim-setup-ready-freq.png"
+out = "panel-setup-ready.png"
+marks = [[15, 280, 1], [15, 345, 2], [395, 253, 3], [395, 331, 4], [395, 409, 5], [395, 487, 6]]
+
+[[figure]]
+src = "lcd/sim-setup-zone.png"
+out = "panel-setup-zone.png"
+marks = [[640, 124, 1], [640, 196, 2]]
+
+[[figure]]
+src = "lcd/sim-systemconfig.png"
+out = "panel-systemconfig.png"
+marks = [[961, 92, 1], [467, 345, 2]]
+
+[[figure]]
+src = "lcd/sim-water-details.png"
+out = "panel-water-details.png"
+marks = [[262, 332, 1], [262, 407, 2]]
+
+[[figure]]
+src = "lcd/sim-water-devices.png"
+out = "panel-water-devices.png"
+marks = [[318, 175, 1], [312, 316, 2], [545, 412, 3]]
+
+[[figure]]
+src = "lcd/sim-add-kind.png"
+out = "panel-add-kind.png"
+marks = [[330, 135, 1], [330, 262, 2], [330, 385, 3], [510, 534, 4]]
+
+[[figure]]
+src = "lcd/sim-add-address.png"
+out = "panel-add-address.png"
+marks = [[320, 384, 1], [510, 471, 2]]
+
+[[figure]]
+src = "lcd/sim-add-key.png"
+out = "panel-add-key.png"
+marks = [[325, 328, 1], [325, 408, 2], [510, 511, 3]]
+
+[[figure]]
+src = "lcd/sim-add-name.png"
+out = "panel-add-name.png"
+marks = [[320, 341, 1], [320, 453, 2], [510, 514, 3]]
+
+[[figure]]
+src = "lcd/sim-add-review.png"
+out = "panel-add-review.png"
+marks = [[320, 335, 1], [510, 504, 2]]
+
+[[figure]]
+src = "lcd/sim-leak-protection.png"
+out = "panel-leak-protection.png"
+marks = [[790, 226, 1], [495, 350, 2], [725, 542, 3]]
+
+[[figure]]
+src = "lcd/sim-home-battery-low.png"
+out = "panel-battery-low.png"
+marks = [[522, 551, 1]]
+
+[[figure]]
+src = "lcd/sim-home-battery-crit.png"
+out = "panel-battery-critical.png"
+marks = [[522, 551, 1]]
+
+[[figure]]
+src = "lcd/fx-settings-unlinked.png"
+out = "panel-settings-unlinked.png"
+marks = [[30, 161, 1], [110, 287, 2]]
