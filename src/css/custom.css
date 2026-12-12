@@ -173,3 +173,10 @@ img[alt="max900px"] {
 .markdown .callout-info > :last-child,
 .markdown .callout-warning > :last-child,
 .markdown .callout-danger > :last-child { margin-bottom: 0; }
+
+/* Floconnex guides: "At a glance" flow (docs/Floconnex). */
+.markdown .glance ol { list-style: none; counter-reset: glance; display: flex; flex-wrap: wrap; gap: 0.75rem; padding: 0; }
+.markdown .glance ol > li { counter-increment: glance; flex: 1 1 9rem; border: 1px solid #d5dce4; border-radius: 10px;
+  padding: 2.4rem 0.8rem 0.8rem; position: relative; background: #f3f5f8; margin: 0; }
+.markdown .glance ol > li::before { content: counter(glance); position: absolute; top: 0.7rem; left: 0.8rem; width: 1.5rem;
+  height: 1.5rem; border-radius: 50%; background: #0b2a4a; color: #fff; font-weight: 700; text-align: center; line-height: 1.5rem; }

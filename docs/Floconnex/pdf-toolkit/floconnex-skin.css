@@ -1,3 +1,8 @@
+/* Manrope (SIL Open Font License, assets/fonts/OFL.txt), the panel's typeface */
+@font-face { font-family: 'Manrope'; src: url('assets/fonts/Manrope-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Manrope'; src: url('assets/fonts/Manrope-SemiBold.ttf'); font-weight: 600; }
+@font-face { font-family: 'Manrope'; src: url('assets/fonts/Manrope-Bold.ttf'); font-weight: 700; }
+
 /* ============================================================
    Floconnex — BRAND SKIN
    Source: Floconnex logo pack (allianz-home-app design/brand/floconnex,
@@ -15,7 +20,7 @@
 
 :root {
   /* ---- PALETTE ------------------------------------------- */
-  --accent:      #2C7A84;   /* deep Nube teal: headings, table headers */
+  --accent:      #0B2A4A;   /* Floconnex navy: headings, table headers, callout numbers */
   --accent-dark: #07192C;   /* Night Navy */
   --text:        #0B2236;   /* Ink: body text */
   --text-soft:   #33475B;   /* secondary text */
@@ -25,19 +30,33 @@
   --white:       #FFFFFF;
 
   /* ---- TYPEFACE ------------------------------------------ */
-  --font:      Arial, Helvetica, sans-serif;
+  --font:      'Manrope', Arial, Helvetica, sans-serif;   /* as on the panel (style brief 5) */
   --font-mono: 'Courier New', monospace;
 
   /* ---- DERIVED SURFACES (tinted by hand from the teal) ---- */
-  --table-border:   #C9D6D8;
-  --table-zebra:    #F1F7F8;
-  --callout-info:   #E6F2F3;
+  --table-border:   #D5DCE4;
+  --table-zebra:    #F3F5F8;
+  --callout-info:   #EEF2F7;
   --callout-warn:   #FEF3C7;
   --callout-warn-b: #E0A800;
   --callout-danger: #FDE8EA;
   --code-bg:        #F2F5F6;
-  --link:           #2C7A84;
+  --link:           #0B2A4A;
 
   /* ---- COVER --------------------------------------------- */
   --cover-alt: #459AA4;     /* pack teal on the cover rules */
 }
+
+
+/* "At a glance": the guide's big steps as one flow of numbered boxes (style brief 3).
+   Brand chrome, so it lives in the skin; the engine has no such block. */
+.glance ol { list-style: none; counter-reset: glance; display: flex; flex-wrap: wrap; gap: 3mm; padding: 0; margin: 4mm 0 6mm; }
+.glance ol > li { counter-increment: glance; flex: 0 0 30%; box-sizing: border-box; border: 0.3mm solid var(--table-border); border-radius: 3mm;
+                  padding: 9mm 2.5mm 3mm; position: relative; font-size: 0.86em; line-height: 1.35; background: var(--table-zebra); }
+.glance ol > li::before { content: counter(glance); position: absolute; top: 2.5mm; left: 2.5mm; width: 5.5mm; height: 5.5mm;
+                          border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: 0.9em;
+                          text-align: center; line-height: 5.5mm; }
+
+/* The figure legend under each picture is written in the guide ("Figure N: ... 1 = ..."); the image's alt text
+   stays on the <img> for screen readers but is not printed a second time as a caption. */
+figure > figcaption { display: none; }

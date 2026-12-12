@@ -29,6 +29,11 @@ out = "panel-wifi-joined.png"
 marks = [[525, 343, 1], [525, 270, 2]]
 
 [[figure]]
+src = "lcd/sim-link-setup.png"
+out = "panel-link-setup.png"
+marks = [[290, 275, 1], [690, 140, 2], [215, 352, 3], [910, 557, 4]]
+
+[[figure]]
 src = "lcd/fx-link-to-app.png"
 out = "panel-link-code.png"
 marks = [[290, 275, 1], [690, 140, 2], [215, 352, 3]]
@@ -46,7 +51,7 @@ marks = [[115, 158, 1], [970, 236, 2], [970, 350, 3], [680, 468, 4]]
 [[figure]]
 src = "lcd/fx-home.png"
 out = "panel-home.png"
-marks = [[35, 100, 1], [365, 100, 2], [35, 315, 3], [365, 315, 4], [693, 100, 5], [35, 524, 6], [950, 25, 7]]
+marks = [[35, 100, 1], [693, 100, 2], [35, 524, 3], [950, 25, 4]]
 
 [[figure]]
 src = "lcd/fx-standby.png"
@@ -92,7 +97,7 @@ marks = [[75, 1516, 1], [150, 1620, 2]]
 [[figure]]
 src = "app/fx-create-account.png"
 out = "app-create-account.png"
-marks = [[735, 389, 1], [735, 613, 2], [735, 837, 3], [735, 1061, 4], [735, 1285, 5], [735, 1413, 6]]
+marks = [[735, 389, 1], [735, 837, 2], [735, 1061, 3], [735, 1413, 4]]
 
 [[figure]]
 src = "app/A5-allow-alerts.png"
@@ -129,7 +134,7 @@ marks = [[950, 20, 1]]
 [[figure]]
 src = "lcd/sim-settings-top.png"
 out = "panel-settings-top.png"
-marks = [[30, 108, 1], [395, 100, 2], [388, 198, 3], [703, 198, 4], [388, 458, 5], [703, 458, 6], [690, 585, 7], [703, 379, 8]]
+marks = [[30, 108, 1], [395, 100, 2], [703, 379, 3], [690, 585, 4]]
 
 [[figure]]
 src = "lcd/sim-settings-installer.png"
@@ -139,18 +144,21 @@ marks = [[385, 135, 1], [385, 350, 2], [950, 552, 3]]
 [[figure]]
 src = "lcd/sim-installer-qr-set.png"
 out = "panel-installer-qr.png"
-marks = [[115, 158, 1], [975, 236, 2], [975, 350, 3], [680, 468, 4]]
+blurs = [[140, 185, 372, 412], [578, 240, 745, 264]]
+marks = [[115, 158, 1], [975, 248, 2], [975, 350, 3], [680, 468, 4]]
 
 [[figure]]
 src = "lcd/sim-installer-qr-setup.png"
 out = "panel-installer-qr-setup.png"
+blurs = [[140, 185, 372, 412], [578, 240, 745, 264]]
 masks = [[578, 349, 702, 373]]
-marks = [[115, 158, 1], [975, 350, 2], [505, 469, 3]]
+marks = [[115, 158, 1], [505, 421, 2], [505, 469, 3]]
 
 [[figure]]
 src = "lcd/sim-setup-ready.png"
 out = "panel-setup-ready.png"
-marks = [[355, 169, 1], [15, 345, 2], [110, 399, 3], [15, 468, 4], [395, 331, 5], [395, 409, 6], [395, 487, 7]]
+blurs = [[40, 460, 220, 492]]
+marks = [[15, 345, 1], [110, 399, 2], [15, 468, 3], [385, 113, 4]]
 
 [[figure]]
 src = "lcd/fx-home-setup-not-finished.png"
@@ -227,18 +235,21 @@ marks = [[30, 161, 1], [110, 287, 2]]
 [[figure]]
 src = "app/inst-02-home-list.png"
 out = "inst-find-gateway.png"
+blurs = [[255, 540, 750, 632], [255, 1084, 750, 1176], [255, 1628, 750, 1720]]
 marks = [[585, 1600, 1], [760, 1670, 2], [60, 2130, 3], [440, 2130, 4]]
 crop = [0, 310, 1080, 2290]
 
 [[figure]]
 src = "app/inst-04-login-typed.png"
 out = "inst-login.png"
+blurs = [[225, 760, 860, 895]]
 marks = [[160, 1194, 1], [160, 1398, 2], [160, 1570, 3], [600, 1766, 4]]
 crop = [0, 310, 1080, 2290]
 
 [[figure]]
 src = "app/inst-05-connect.png"
 out = "inst-verified.png"
+blurs = [[150, 175, 600, 230], [625, 485, 925, 525], [215, 890, 770, 970], [505, 1455, 1000, 1500], [505, 1572, 860, 1616]]
 blanks = [[215, 1160, 345, 1205]]
 marks = [[980, 426, 1], [90, 2175, 2]]
 crop = [0, 130, 1080, 2290]
@@ -246,53 +257,62 @@ crop = [0, 130, 1080, 2290]
 [[figure]]
 src = "app/inst-07-lora-tab.png"
 out = "inst-lora-tab.png"
-marks = [[315, 810, 1], [1010, 810, 2], [1035, 1110, 3], [95, 1424, 4], [205, 1736, 5], [610, 2150, 6]]
+blurs = [[150, 245, 530, 280]]
+marks = [[315, 810, 1], [1010, 810, 2], [1035, 1110, 3], [95, 1424, 4]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-08-channel-dialog.png"
 out = "inst-channel.png"
+blurs = [[150, 245, 530, 280]]
 marks = [[650, 1192, 1], [640, 1016, 2], [945, 1548, 3]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-11-add-which.png"
 out = "inst-add-which.png"
+blurs = [[430, 245, 760, 280]]
 marks = [[75, 1396, 1], [650, 994, 2]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-12-add-picked.png"
 out = "inst-add-address.png"
+blurs = [[430, 245, 760, 280]]
 marks = [[45, 1188, 1], [330, 1414, 2], [45, 1604, 3], [90, 2175, 4]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-13-add-kind.png"
 out = "inst-add-kind.png"
-marks = [[75, 1840, 1], [585, 1840, 2], [75, 1440, 3], [585, 1440, 4], [375, 2175, 5]]
+blurs = [[430, 245, 760, 280]]
+marks = [[75, 1840, 1], [585, 1840, 2], [75, 1440, 3], [585, 1440, 4]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-15-add-review.png"
 out = "inst-add-review.png"
+blurs = [[430, 245, 760, 280]]
 marks = [[50, 1185, 1], [370, 2175, 2]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-16-add-waiting.png"
 out = "inst-add-waiting.png"
+blurs = [[430, 245, 760, 280]]
 marks = [[60, 1310, 1], [60, 1560, 2], [370, 2175, 3]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-17-add-result.png"
 out = "inst-add-done.png"
+blurs = [[430, 245, 760, 280]]
 marks = [[60, 1806, 1], [60, 1654, 2], [90, 2175, 3]]
 crop = [0, 130, 1080, 2290]
 
 [[figure]]
 src = "app/inst-18-manage.png"
 out = "inst-manage.png"
+blurs = [[150, 245, 460, 280]]
 marks = [[75, 750, 1], [545, 750, 2], [75, 1258, 3], [75, 1854, 4]]
 crop = [0, 130, 1080, 2290]

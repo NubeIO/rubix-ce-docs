@@ -35,6 +35,7 @@ SHOTS = {
     "sim-setup-zone":        ("setup_zone", "", "", {}),
     "sim-setup-zone-picker": ("setup_zone", "zone-picker", "", {}),
     "sim-link-app":          ("link_app", "link-online", "", {}),
+    "sim-link-setup":        ("link_app", "link-online", "", {"ALZ_SIM_SETUP": "1"}),
     "sim-linked":            ("linked", "linked-named", "", {}),
     "sim-setup-ready-freq":  ("setup_ready", "ready-prov", "", {}),
     "sim-setup-lock":        ("setup_lock", "boot-unprov", "", {}),
