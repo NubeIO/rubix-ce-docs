@@ -273,7 +273,16 @@ Do not use **Factory reset** unless support asks you to. It erases the panel's W
 
 # 11. Batteries and devices offline
 
-- The sensors and the valve run on batteries. **Settings › System configuration** shows each battery; red means low [TBC-21: who replaces them].
+The sensors and the valve run on batteries. The panel shows each battery in **percent**: in **Settings › System configuration**, on the **Water** page next to each leak sensor, and in the app.
+
+| Battery | What you see | What to do |
+|---|---|---|
+| **Above 20 %** | Normal | Nothing. |
+| **20 % or less: low** | The bar at the bottom of Home names the device, for example *Water meter battery low (15 %)*, and **Insights** lists it. | Plan a new battery soon [TBC-21: who replaces batteries]. |
+| **10 % or less: critical** (leak sensor or valve) | Home shows **Battery almost empty** · *Replace it now*. | Replace the battery now: a leak sensor or valve with a flat battery cannot protect your home. |
+
+The message goes away by itself once the battery reports more than 20 % again. The full table of battery levels is in the *Appendix* at the end of this guide.
+
 - A device that stops reporting shows as **Offline**. Check it is still in place, then contact support. Do not open it.
 - `--` on the panel means *no value yet*, never zero.
 
@@ -288,3 +297,33 @@ Do not use **Factory reset** unless support asks you to. It erases the panel's W
 [TBC-10: support name, email, phone and hours]
 
 Please give the name of your home in the app, what happened and when, and a photo of the panel screen if you can.
+
+# Appendix: Battery levels
+
+Each sensor and the valve reports its battery **voltage**. The panel turns it into the **percent** you see on the screen and in the app. Each kind of device has its own battery, so the same voltage can mean a different percent.
+
+| Voltage reported | Water meter and electricity meter sensors | Shut-off valve | Leak sensor |
+|---|---|---|---|
+| 4.2 V | 100 % | 100 % | 100 % |
+| 4.1 V | 100 % | 90 % | 100 % |
+| 4.0 V | 100 % | 80 % | 100 % |
+| 3.9 V | 100 % | 73 % | 100 % |
+| 3.8 V | 100 % | 67 % | 100 % |
+| 3.7 V | 100 % | 60 % | 100 % |
+| 3.6 V | 92 % | 40 % | 100 % |
+| 3.5 V | 85 % | 27 % | 100 % |
+| 3.4 V | 77 % | **17 % (low)** | 100 % |
+| 3.3 V | 69 % | **10 % (critical)** | 100 % |
+| 3.2 V | 62 % | 7 % | 100 % |
+| 3.1 V | 54 % | 3 % | 95 % |
+| 3.0 V | 46 % | 0 % | 82.5 % |
+| 2.9 V | 38 % | 0 % | 70 % |
+| 2.8 V | 31 % | 0 % | 40 % |
+| 2.7 V | 23 % | 0 % | **20 % (low)** |
+| 2.6 V | **15 % (low)** | 0 % | **10 % (critical)** |
+| 2.5 V | **8 % (critical)** | 0 % | 5 % |
+| 2.4 V | 0 % | 0 % | 3 % |
+| 2.3 V | 0 % | 0 % | 2 % |
+| 2.2 V | 0 % | 0 % | 0 % |
+
+The same two limits apply to every device: **low** at **20 %** or less, **critical** at **10 %** or less. The marked rows are the first voltage, going down in 0.1 V steps, where each limit is reached.
