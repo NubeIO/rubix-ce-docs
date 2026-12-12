@@ -368,19 +368,9 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 Last reviewed 2026-12-12.
 
-```
-Home
- +-- tiles: Weather, Water, Electrical, Analysis
- +-- Settings (gear, top right)
-      +-- Account (your name, this panel, help)
-      +-- System configuration (devices and batteries)
-      +-- Notifications, Home, Rates, Display
-      +-- Home > About this panel > Check for updates
-      +-- (swipe up)
-           +-- Time & location, Wi-Fi
-           +-- Installer access (for your installer)
-           +-- Factory reset (only if support asks)
-```
+![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
+
+*Figure 26: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
 
 # Appendix C: Terms
 

@@ -239,7 +239,7 @@ The card also shows the username, `installer`. Leave the panel on this screen wh
 
 *Figure @login: Log in.* 1 = **Username** (`installer`). 2 = **Password**. 3 = **Scan the panel QR**. 4 = **Log in**.
 
-The app asks for the "remote password configured on the LCD console": this is the installer password from your hand-over sheet.
+The app asks you to **Enter the installer password of this panel**: it is on your hand-over sheet. [UPDATED-IN-0.10.13]
 
 4. **Tap Log in, then Open gateway** when the app shows **Verified**.
 
@@ -491,7 +491,7 @@ Do this with the household, so they know what an alert looks like.
 
 # 11. Update the panel software
 
-About 10 minutes. Keep the panel plugged in.
+About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card is being redesigned; wording below is 0.10.12.]
 
 1. **Open Settings › About this panel** (Figure @settings-top, 3). The top card shows the **Version**.
 2. **Tap Check for updates.** If there is one, the card shows **Update 0.10.12 is available** (the number is the new version).
@@ -605,22 +605,9 @@ The full table in 0.1 V steps is in the *Floconnex User Guide*, Appendix A.
 
 Last reviewed 2026-12-12.
 
-```
-Home
- +-- bar at the bottom (Setup not finished / Not linked yet)
- +-- Settings (gear, top right)
-      +-- Account: Link this panel (when not linked)
-      +-- System configuration
-      |    +-- Water > All water devices > Add device
-      |    |         > Leak protection
-      |    +-- Electrical > All electrical devices > Add device
-      +-- Notifications, Home, Rates, Display
-      +-- Home > About this panel > Check for updates
-      +-- (swipe up)
-           +-- Time & location, Wi-Fi
-           +-- Installer access
-           +-- Factory reset
-```
+![Where each setting is on the wall panel.](img/fig/settings-map-installer.png)
+
+*Figure @settings-map: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
 
 # Appendix C: Terms
 

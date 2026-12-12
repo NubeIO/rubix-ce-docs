@@ -264,7 +264,7 @@ Up to 10 people can share a home. Owners can open and close the valve; Members c
 
 # 10. Update the panel software
 
-About 10 minutes. Keep the panel plugged in.
+About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card is being redesigned; wording below is 0.10.12.]
 
 **In the app:** when a new version is ready, **Settings › Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
 
@@ -368,19 +368,9 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 Last reviewed 2026-12-12.
 
-```
-Home
- +-- tiles: Weather, Water, Electrical, Analysis
- +-- Settings (gear, top right)
-      +-- Account (your name, this panel, help)
-      +-- System configuration (devices and batteries)
-      +-- Notifications, Home, Rates, Display
-      +-- Home > About this panel > Check for updates
-      +-- (swipe up)
-           +-- Time & location, Wi-Fi
-           +-- Installer access (for your installer)
-           +-- Factory reset (only if support asks)
-```
+![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
+
+*Figure @settings-map: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
 
 # Appendix C: Terms
 
