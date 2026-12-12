@@ -36,7 +36,7 @@ SHOTS = {
     "sim-setup-zone-picker": ("setup_zone", "zone-picker", "", {}),
     "sim-link-app":          ("link_app", "link-online", "", {}),
     "sim-linked":            ("linked", "linked-named", "", {}),
-    "sim-setup-ready-freq":  ("setup_ready", "ready-freq", "", {}),
+    "sim-setup-ready-freq":  ("setup_ready", "ready-prov", "", {}),
     "sim-setup-lock":        ("setup_lock", "boot-unprov", "", {}),
     "sim-home":              ("home", "", "", {}),
     "sim-home-battery-low":  ("home", "banner-battery-low", "", {}),

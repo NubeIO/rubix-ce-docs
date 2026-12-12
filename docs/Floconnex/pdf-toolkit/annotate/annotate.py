@@ -15,6 +15,8 @@ figures.toml:
     out   = "inst-04-home.png"         # under img/fig/
     marks = [[x, y, 1], [x, y, 2]]     # centre of each disc, in source pixels
     masks = [[x1, y1, x2, y2]]         # optional: boxes hidden with dots (a password on screen)
+    blanks = [[x1, y1, x2, y2]]        # optional: boxes filled with the background (a test-build word)
+    crop  = [x1, y1, x2, y2]           # optional: keep only this box (after the marks)
 
 Usage:
     annotate.py IMG_DIR                 # build every figure
@@ -104,7 +106,12 @@ def main():
         src = img_dir / "orig" / fig["src"]
         out = img_dir / "fig" / fig["out"]
         img = draw_masks(Image.open(src).convert("RGB"), fig.get("masks", []))
-        draw_marks(img, fig.get("marks", [])).save(out, optimize=True)
+        for x1, y1, x2, y2 in fig.get("blanks", []):   # remove a word (a test-build label) without leaving dots
+            ImageDraw.Draw(img).rectangle([x1, y1, x2, y2], fill=img.getpixel((x1 - 2, y1 - 2)))
+        img = draw_marks(img, fig.get("marks", []))
+        if "crop" in fig:   # e.g. drop a phone's status bar; marks are placed in source pixels, before the crop
+            img = img.crop(tuple(fig["crop"]))
+        img.save(out, optimize=True)
         print("  ", out.name, len(fig.get("marks", [])), "marks")
 
 

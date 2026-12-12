@@ -119,11 +119,6 @@ src = "app/C2-close-valve-sheet.png"
 out = "app-close-valve.png"
 marks = [[20, 727, 1], [150, 786, 2]]
 
-# ---------- Floconnex Installer app ----------
-[[figure]]
-src = "app/fx-installer-lora-tab.png"
-out = "installer-lora-tab.png"
-marks = [[232, 490, 1], [752, 490, 2], [448, 669, 3], [96, 965, 4], [128, 1190, 5], [464, 1640, 6]]
 
 # ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
 [[figure]]
@@ -134,7 +129,7 @@ marks = [[950, 20, 1]]
 [[figure]]
 src = "lcd/sim-settings-top.png"
 out = "panel-settings-top.png"
-marks = [[30, 108, 1], [395, 100, 2], [388, 198, 3], [703, 198, 4], [388, 458, 5], [703, 458, 6], [690, 585, 7]]
+marks = [[30, 108, 1], [395, 100, 2], [388, 198, 3], [703, 198, 4], [388, 458, 5], [703, 458, 6], [690, 585, 7], [703, 379, 8]]
 
 [[figure]]
 src = "lcd/sim-settings-installer.png"
@@ -153,9 +148,14 @@ masks = [[578, 349, 702, 373]]
 marks = [[115, 158, 1], [975, 350, 2], [505, 469, 3]]
 
 [[figure]]
-src = "lcd/sim-setup-ready-freq.png"
+src = "lcd/sim-setup-ready.png"
 out = "panel-setup-ready.png"
-marks = [[15, 280, 1], [15, 345, 2], [395, 253, 3], [395, 331, 4], [395, 409, 5], [395, 487, 6]]
+marks = [[355, 169, 1], [15, 345, 2], [110, 399, 3], [15, 468, 4], [395, 331, 5], [395, 409, 6], [395, 487, 7]]
+
+[[figure]]
+src = "lcd/fx-home-setup-not-finished.png"
+out = "panel-home-setup-not-finished.png"
+marks = [[535, 550, 1]]
 
 [[figure]]
 src = "lcd/sim-setup-zone.png"
@@ -221,3 +221,78 @@ marks = [[522, 551, 1]]
 src = "lcd/fx-settings-unlinked.png"
 out = "panel-settings-unlinked.png"
 marks = [[30, 161, 1], [110, 287, 2]]
+
+# ---------- Floconnex Installer app, emulator (debug build, Demo data), 1080 x 2340 ----------
+# crop drops the phone status bar (130 px) and, where it shows "demo", the app header (310 px)
+[[figure]]
+src = "app/inst-02-home-list.png"
+out = "inst-find-gateway.png"
+marks = [[585, 1600, 1], [760, 1670, 2], [60, 2130, 3], [440, 2130, 4]]
+crop = [0, 310, 1080, 2290]
+
+[[figure]]
+src = "app/inst-04-login-typed.png"
+out = "inst-login.png"
+marks = [[160, 1194, 1], [160, 1398, 2], [160, 1570, 3], [600, 1766, 4]]
+crop = [0, 310, 1080, 2290]
+
+[[figure]]
+src = "app/inst-05-connect.png"
+out = "inst-verified.png"
+blanks = [[215, 1160, 345, 1205]]
+marks = [[980, 426, 1], [90, 2175, 2]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-07-lora-tab.png"
+out = "inst-lora-tab.png"
+marks = [[315, 810, 1], [1010, 810, 2], [1035, 1110, 3], [95, 1424, 4], [205, 1736, 5], [610, 2150, 6]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-08-channel-dialog.png"
+out = "inst-channel.png"
+marks = [[650, 1192, 1], [640, 1016, 2], [945, 1548, 3]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-11-add-which.png"
+out = "inst-add-which.png"
+marks = [[75, 1396, 1], [650, 994, 2]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-12-add-picked.png"
+out = "inst-add-address.png"
+marks = [[45, 1188, 1], [330, 1414, 2], [45, 1604, 3], [90, 2175, 4]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-13-add-kind.png"
+out = "inst-add-kind.png"
+marks = [[75, 1840, 1], [585, 1840, 2], [75, 1440, 3], [585, 1440, 4], [375, 2175, 5]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-15-add-review.png"
+out = "inst-add-review.png"
+marks = [[50, 1185, 1], [370, 2175, 2]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-16-add-waiting.png"
+out = "inst-add-waiting.png"
+marks = [[60, 1310, 1], [60, 1560, 2], [370, 2175, 3]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-17-add-result.png"
+out = "inst-add-done.png"
+marks = [[60, 1806, 1], [60, 1654, 2], [90, 2175, 3]]
+crop = [0, 130, 1080, 2290]
+
+[[figure]]
+src = "app/inst-18-manage.png"
+out = "inst-manage.png"
+marks = [[75, 750, 1], [545, 750, 2], [75, 1258, 3], [75, 1854, 4]]
+crop = [0, 130, 1080, 2290]

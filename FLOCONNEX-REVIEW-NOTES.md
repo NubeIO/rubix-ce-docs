@@ -39,12 +39,10 @@ and allianz-home-backend (`dd1d141`).
 | TBC-10 | Both | Support contact (name, email, phone, hours) | PO |
 | TBC-16 | Installer | Recommended maximum radio distance panel to devices | FW / HW |
 | TBC-17 | Installer | LoRa channel plan per region | FW |
-| TBC-18 | Installer | Clean light-theme screenshots of the Floconnex Installer app (log in, Verified, Overview, Add device steps, channel dialog, Manage). The only post-rename shots are the LoRa tab and a debug-build Settings; the 12-05 manual-test set carries step markers and the Allianz header | Installer app |
 | TBC-19 | Installer | Plumbing Fitment Guide: separate guide, appendix, or dropped | PO |
 | TBC-20 | Both | Installer hand-over flow (app Installer mode, "I have a handover code", access Off / 14 / 90 days) | App / PO |
 | TBC-21 | User | Who replaces batteries, and how | Product |
 | TBC-22 | Both (back page) | Trademark owner line for Floconnex | PO |
-| TBC-28 | Installer | Exact path to Software update on the Floconnex panel (the SDK's About page is not in the Floconnex Settings) | FW |
 | TBC-27 | User | Number and wording of the emergency line the app's "Call Floconnex 24/7 emergency" button dials | PO |
 | TBC-24 | Installer | How the installer gets each panel's installer password (the QR carries it only while the panel has its default password; the Installer app cannot change it) | FW / PO |
 
@@ -96,6 +94,20 @@ brand, light theme): `img/orig/lcd/sim-*.png`, captured with `pdf-toolkit/annota
 screen, `ALZ_SIM_STATE`, part to scroll to). They replace TBC-25 (Time zone) and TBC-26 (Leak protection) and add the
 panel's own add-device steps, System configuration, Water devices, Installer access (first setup and from Settings), Finish
 setting up, and the battery banners. The default installer password is masked in every picture (`masks` in figures.toml).
+
+## Delivery flow and app pictures (2026-12-12, later)
+
+- **Factory delivery** (from the Floconnex coordinator session, kit v10.11 docs `02-first-run.md`, `11-installer-qr.md`,
+  `OTA-GUIDE.md`): panels ship provisioned; after Welcome > Wi-Fi > Time zone the panel stays on **Finish setting up this
+  panel** (Continue to Home; Home bar "Setup not finished · Tap to see") until the installer sets the radio frequency and adds
+  the devices. Link to the app is done by the household afterwards (Home bar *Not linked yet*, or Settings > Link this panel).
+  Installer Guide section 4.4 and Step 9 follow this. Simulator state `ready-prov` = this screen.
+- **Software update** (was TBC-28): Settings > About this panel > Check for updates > Download and install; the screen is dark
+  3 to 10 minutes; Roll back only when support asks. Both guides.
+- **Floconnex Installer app pictures** (was TBC-18): emulator `installer-e2e`, debug APK from tester kit v10.9
+  (`floconnex-installer-debug-7806580b.apk`), Demo data on, light theme. The app header ("Installer mode · demo") and the phone
+  status bar are cropped off; the word "(demo)" on Verified is blanked (`crop` / `blanks` in figures.toml). Originals in
+  `img/orig/app/inst-*.png`. Recapture from the release build for "latest".
 
 ## Screenshots
 
