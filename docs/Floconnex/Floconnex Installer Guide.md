@@ -257,7 +257,8 @@ The app says *Enter the installer password of this panel. The app connects over 
 
 | What you see | What to do |
 |---|---|
-| The panel is not in the list | Join the panel's Wi-Fi (**Settings › Wi-Fi** on the panel), then tap **Scan label QR** and scan the panel's code again. Still missing: tap **Address**. |
+| The panel is not in the list, or *Panels are found on the site network: join the panel's Wi-Fi, or type its address.* | Join the panel's Wi-Fi (**Settings › Wi-Fi** on the panel), then tap **Scan label QR** and scan the panel's code again. Still missing: tap **Address**. |
+| *No installer password* · "This panel has no installer password yet, so the app cannot log in to it. Set one on the wall panel first." | The panel needs an installer password first [TBC-24]. Contact support with the Panel ID. |
 | *The panel did not accept this password (n attempts left)* | Type the installer password again. After 5 wrong attempts the panel locks for 5 minutes. |
 | The app says the panel *is not set up by the factory yet (no certificate)* | Contact support with the Panel ID. |
 | *Session expired* | Tap **Log in again**. A session ends after 15 minutes without use. |
@@ -291,7 +292,7 @@ About 2 minutes per device. Wake each device as you add it.
 A panel takes up to **12 devices**, of which **4 valves**.
 
 1. **On the LoRa tab, tap Add** (Figure 19, 1).
-2. **Hold the device's button for 3 seconds, then tap it in the list.** Not listed? Tap **Add device** and type the address.
+2. **Hold the device's button for 3 seconds, then tap it under Heard by the panel.** Not listed? Tap **Add device** and type the address.
 
 <img src={require("./img/fig/inst-add-which.png").default} width="240" alt="Which device?" />
 
@@ -631,5 +632,4 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Water meter sensor, energy meter sensor | Sensors on the meters that count water and electricity. |
 | Main water valve | The valve that closes the water supply. |
 | Panel ID | The panel's unique name, `lcd-` and 12 characters. Give it to support. |
-| Gateway | A word some panel screens use for the wall panel, as in **Gateway default key**. |
 | LoRa, radio channel | The radio the sensors and the valve use to talk to the panel, and the channel (CH1 to CH5) it uses. |
