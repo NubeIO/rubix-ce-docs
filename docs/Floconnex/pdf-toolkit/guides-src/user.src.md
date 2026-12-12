@@ -48,25 +48,25 @@ About 3 minutes. You need an email address.
 
 1. **Open the app and tap Get started.** Already have an account? Tap **I already have an account** and sign in.
 
-<img src={require("./img/fig/app-welcome.png").default} width="300" alt="Welcome." />
+<img src={require("./img/fig/app-welcome.png").default} width="240" alt="Welcome." />
 
 *Figure @welcome: Welcome.* 1 = **Get started**. 2 = **I already have an account**.
 
-2. **Fill in the form and tap Create account.**
+2. **Fill in your name, a username, your email and a password, then tap Create account.**
 
-<img src={require("./img/fig/app-create-account.png").default} width="300" alt="Create account." />
+<img src={require("./img/fig/app-create-account.png").default} width="240" alt="Create account." />
 
-*Figure @create-account: Create account.* 1 = **Your name**. 2 = **Email**. 3 = **Password**. 4 = **Create account**.
+*Figure @create-account: Create account.* 1 = **Your name**. 2 = **Username**. 3 = **Password**. 4 = **Create account**.
 
 Your username has 3 to 32 letters, numbers, dots, dashes or underscores. Your password has at least 8 characters.
 
-3. **Type the 6-digit code we email you.** This confirms your email address.
+3. **Type the 6-digit code we email you** in **Confirm your email**. The code works for 15 minutes.
 
 # 4. Allow leak alerts
 
 1. **Keep Leak and valve alerts on and tap Allow notifications.**
 
-<img src={require("./img/fig/app-allow-alerts.png").default} width="300" alt="Get leak alerts even on silent." />
+<img src={require("./img/fig/app-allow-alerts.png").default} width="240" alt="Get leak alerts even on silent." />
 
 *Figure @alerts: Get leak alerts even on silent.* 1 = **Leak and valve alerts**. 2 = **Allow notifications**. 3 = **Not now**.
 
@@ -101,19 +101,19 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 1. **In the app, tap Set up a new home.** Your installer gave you a hand-over code? Tap **I have a handover code** instead [TBC-20].
 
-<img src={require("./img/fig/app-no-home.png").default} width="300" alt="You are not in a home yet." />
+<img src={require("./img/fig/app-no-home.png").default} width="240" alt="You are not in a home yet." />
 
 *Figure @no-home: Welcome.* 1 = **Set up a new home**. 2 = **I have a handover code**.
 
 2. **Type a Home name and tap Continue.** The home's location says *Not set yet* until you link the panel: it comes from the wall panel.
 
-<img src={require("./img/fig/app-your-home.png").default} width="300" alt="Your home." />
+<img src={require("./img/fig/app-your-home.png").default} width="240" alt="Your home." />
 
 *Figure @your-home: Your home.* 1 = **Home name**. 2 = **Home location** (from the panel). 3 = **Continue**.
 
 3. **Type the 6-digit code, or tap Scan QR code and scan the panel.** Then **tap Link panel.**
 
-<img src={require("./img/fig/app-link-panel.png").default} width="300" alt="Link your wall panel." />
+<img src={require("./img/fig/app-link-panel.png").default} width="240" alt="Link your wall panel." />
 
 *Figure @link-panel: Link your wall panel.* 1 = the code boxes. 2 = **Scan QR code**. 3 = **Link panel**. 4 = **Link later**.
 
@@ -184,7 +184,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 *Figure @leak-panel: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
 
-<img src={require("./img/fig/app-leak.png").default} width="300" alt="A leak in the app." />
+<img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
 *Figure @leak-app: A leak in the app.* 1 = **Hold to close water valve**. 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
 
@@ -192,9 +192,10 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
 4. **A false alarm** (a mop, a spilled glass): **tap It's a false alarm**, then **Yes, false alarm**. **Keep alert** goes back. Your household is told, and the valve stays as it is. Dry the sensor and put it back.
 
-<img src={require("./img/fig/app-false-alarm.png").default} width="300" alt="Is this a false alarm?" />
+<img src={require("./img/fig/app-false-alarm.png").default} width="240" alt="Is this a false alarm?" />
 
 *Figure @false-alarm: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
+
 5. **When the sensor is dry**, the panel shows **Leak stopped**. **Tap Acknowledge.**
 6. **Open the valve again** (section 8). It never reopens by itself.
 
@@ -227,15 +228,15 @@ To open it, tap **Open valve** on the same page.
 
 1. **On Home, tap Close on the main water valve card.**
 
-<img src={require("./img/fig/app-home.png").default} width="300" alt="The app's Home tab." />
+<img src={require("./img/fig/app-home.png").default} width="240" alt="The app's Home tab." />
 
 *Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
-2. **Tap Close valve** to confirm. To open it again, tap **Open**: there is no second question.
+2. **Tap Close valve** to confirm. To open it again, tap **Open**.
 
-<img src={require("./img/fig/app-close-valve.png").default} width="300" alt="Confirm in the app." />
+<img src={require("./img/fig/app-close-valve.png").default} width="240" alt="Confirm in the app." />
 
-*Figure @app-close: Close the valve?* 1 = **Close valve**. 2 = **Cancel**.
+*Figure @app-close: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
 
 | Who | Can close | Can open |
 |---|---|---|
@@ -258,7 +259,7 @@ Up to 10 people can share a home. Owners can open and close the valve; Members c
 3. **Type their exact username and tap Find.**
 4. **Check that it is the right person and tap Add as Member.** Their app opens your home by itself.
 
-<img src={require("./img/fig/app-invite.png").default} width="300" alt="Add to this home." />
+<img src={require("./img/fig/app-invite.png").default} width="240" alt="Add to this home." />
 
 *Figure @invite: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
 
@@ -268,7 +269,7 @@ About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card
 
 **In the app:** when a new version is ready, **Settings › Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
 
-<img src={require("./img/fig/app-update.png").default} width="300" alt="Update available in the app." />
+<img src={require("./img/fig/app-update.png").default} width="240" alt="Update available in the app." />
 
 *Figure @app-update: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
 
@@ -276,6 +277,11 @@ About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card
 
 1. **Open Settings › About this panel** (Figure @settings, 3).
 2. **Tap Check for updates, then Download and install.** The panel shows **Updating software. Do not unplug.** and a countdown. Then the screen turns off.
+
+![The update notice.](img/fig/panel-updating.png)
+
+*Figure @updating: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+
 ![About this panel with an update.](img/fig/panel-about-update.png)
 
 *Figure @about-update: About this panel.* 1 = **Update … is available**. 2 = **Download and install**. 3 = **Automatic updates**. 4 = **Roll back**.
@@ -286,7 +292,7 @@ About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card
 
 | What you see | What to do |
 |---|---|
-| **The update to … failed** and a reason | Check the Wi-Fi, then tap **Try again**. Your panel keeps the version it had. |
+| **The update to v0.10.13 failed** and a reason, for example *The download stopped part way: check the network.* | Check the Wi-Fi, then tap **Try again**. Your panel keeps the version it had. |
 | The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |
 
 **Roll back** in **About this panel** returns to the earlier version. Use it only if support asks you to.
@@ -336,7 +342,6 @@ The message goes away when the battery reports more than 20 % again. Every batte
 
 # Appendix A: Battery levels
 
-Last reviewed 2026-12-12.
 
 Each sensor and the valve reports its battery voltage. The panel shows it as a percent. **Low** is 20 % or less; **critical** is 10 % or less.
 
@@ -364,13 +369,16 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | 2.3 V | 0 % | 0 % | 2 % |
 | 2.2 V | 0 % | 0 % | 0 % |
 
+*Last reviewed 2026-12-12.*
+
 # Appendix B: Settings map
 
-Last reviewed 2026-12-12.
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
 *Figure @settings-map: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
+
+*Last reviewed 2026-12-12.*
 
 # Appendix C: Terms
 

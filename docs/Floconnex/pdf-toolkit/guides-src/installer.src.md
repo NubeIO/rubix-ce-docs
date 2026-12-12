@@ -126,7 +126,7 @@ No Wi-Fi yet? Tap **Set up later** (Figure @wifi-list, 2). The panel still detec
 
 ## 4.3 Check the time zone
 
-1. **Tap Confirm** if the time zone is right. Otherwise **tap Change**, pick the city, then tap **Confirm**. **Link to the app** opens.
+1. **Tap Confirm** if the time zone is right, or if it shows **Not set** (the home's zone is set when the app is linked). To choose the city now, **tap Change**, pick it, then tap **Confirm**. **Link to the app** opens.
 
 ![The time zone screen.](img/fig/panel-setup-zone.png)
 
@@ -229,13 +229,13 @@ The card also shows the username, `installer`. Leave the panel on this screen wh
 1. **Install and open Floconnex Installer** [TBC-04: store links]. It needs Android 9 or later. Allow the camera when asked.
 2. **Find your panel and tap Connect.** **Find your gateway** lists the panels on this network.
 
-<img src={require("./img/fig/inst-find-gateway.png").default} width="300" alt="Find your gateway." />
+<img src={require("./img/fig/inst-find-gateway.png").default} width="240" alt="Find your gateway." />
 
 *Figure @find-gateway: Find your gateway.* 1 = the panel's name and Panel ID. 2 = **Connect**. 3 = **Address**. 4 = **Scan label QR**.
 
 3. **Tap Scan the panel QR and scan the code on the panel** (Figure @installer-qr, 1). While the panel has its default password, the code fills in everything. Otherwise type the installer password from your hand-over sheet.
 
-<img src={require("./img/fig/inst-login.png").default} width="300" alt="Log in to the panel." />
+<img src={require("./img/fig/inst-login.png").default} width="240" alt="Log in to the panel." />
 
 *Figure @login: Log in.* 1 = **Username** (`installer`). 2 = **Password**. 3 = **Scan the panel QR**. 4 = **Log in**.
 
@@ -243,7 +243,7 @@ The app asks you to **Enter the installer password of this panel**: it is on you
 
 4. **Tap Log in, then Open gateway** when the app shows **Verified**.
 
-<img src={require("./img/fig/inst-verified.png").default} width="300" alt="Verified." />
+<img src={require("./img/fig/inst-verified.png").default} width="240" alt="Verified." />
 
 *Figure @verified: Verified.* 1 = **Verified**. 2 = **Open gateway**.
 
@@ -259,10 +259,8 @@ The app asks you to **Enter the installer password of this panel**: it is on you
 |---|---|
 | The panel is not in the list | Join the panel's Wi-Fi (**Settings › Wi-Fi** on the panel), then tap **Scan label QR** and scan the panel's code again. Still missing: tap **Address**. |
 | *LCD refused the remote password* | Type the password again. After 5 wrong tries the panel waits a short time. |
-| The panel *is not provisioned yet* | Contact support with the Panel ID. |
+| The app says the panel *is not provisioned yet* | The panel was not set up by the factory. Contact support with the Panel ID. |
 | *Session expired* | Tap **Log in again**. A session ends after 15 minutes without use. |
-
-Coming soon: a software update will let the panel open its own Wi-Fi access point for the installer, so the app no longer depends on the home's network.
 
 # 6. Installer only: set the radio channel and add devices
 
@@ -272,13 +270,13 @@ About 2 minutes per device. Wake each device as you add it.
 
 1. **Tap the LoRa tab at the bottom, then Set frequency** (on a panel with a channel: **Change channel**).
 
-<img src={require("./img/fig/inst-lora-tab.png").default} width="300" alt="The LoRa tab." />
+<img src={require("./img/fig/inst-lora-tab.png").default} width="240" alt="The LoRa tab." />
 
 *Figure @lora-tab: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Set frequency**.
 
 2. **Tap Set CH…** The app selects the lowest free channel; channels used by other panels nearby are marked.
 
-<img src={require("./img/fig/inst-channel.png").default} width="300" alt="Choose the LoRa channel." />
+<img src={require("./img/fig/inst-channel.png").default} width="240" alt="Choose the LoRa channel." />
 
 *Figure @channel: LoRa channel.* 1 = the suggested channel (*lowest free*). 2 = channels used by other panels. 3 = **Set CH…**.
 
@@ -295,37 +293,37 @@ A panel takes up to **12 devices**, of which **4 valves**.
 1. **On the LoRa tab, tap Add** (Figure @lora-tab, 1).
 2. **Hold the device's button for 3 seconds, then tap it in the list.** Not listed? Tap **Add device** and type the address.
 
-<img src={require("./img/fig/inst-add-which.png").default} width="300" alt="Which device?" />
+<img src={require("./img/fig/inst-add-which.png").default} width="240" alt="Which device?" />
 
 *Figure @add-which: Which device?* 1 = a device the panel has heard. 2 = **Add device**.
 
 3. **Check the address, or tap Scan device label.** Leave the key as it is unless the label shows its own. **Tap Next: kind and name.**
 
-<img src={require("./img/fig/inst-add-address.png").default} width="300" alt="Device address and key." />
+<img src={require("./img/fig/inst-add-address.png").default} width="240" alt="Device address and key." />
 
 *Figure @add-address: The device.* 1 = **Device address**. 2 = **Scan device label**. 3 = **Device key**. 4 = **Next: kind and name**.
 
 4. **Tap the kind, type a short Device name, then tap Next: review.** Use words the household knows: *Laundry*, *Kitchen sink*.
 
-<img src={require("./img/fig/inst-add-kind.png").default} width="300" alt="What is it?" />
+<img src={require("./img/fig/inst-add-kind.png").default} width="240" alt="What is it?" />
 
 *Figure @add-kind: What is it?* 1 = **Water leak sensor**. 2 = **Water meter**. 3 = **Optical power meter** (energy meter sensor). 4 = **Water valve**.
 
 5. **Check the details and tap Add to gateway.**
 
-<img src={require("./img/fig/inst-add-review.png").default} width="300" alt="Review and add." />
+<img src={require("./img/fig/inst-add-review.png").default} width="240" alt="Review and add." />
 
 *Figure @add-review: Review and add.* 1 = address, kind and name. 2 = **Add to gateway**.
 
 6. **Hold the device's button for 3 seconds**: **Boot** on a leak sensor, **USR** on the meters and the valve. A short press is not enough. You can tap **Continue in the background** and add the next device.
 
-<img src={require("./img/fig/inst-add-waiting.png").default} width="300" alt="Waiting for the device." />
+<img src={require("./img/fig/inst-add-waiting.png").default} width="240" alt="Waiting for the device." />
 
 *Figure @add-waiting: Waiting.* 1 = the button to hold. 2 = the app waits for the first message. 3 = **Continue in the background**.
 
 7. **Tap Done** when the app shows **Added to** the panel. Check the battery reading.
 
-<img src={require("./img/fig/inst-add-done.png").default} width="300" alt="The device is added." />
+<img src={require("./img/fig/inst-add-done.png").default} width="240" alt="The device is added." />
 
 *Figure @add-done: Added.* 1 = *Added to* the panel. 2 = the battery voltage. 3 = **Done**.
 
@@ -347,7 +345,7 @@ A panel takes up to **12 devices**, of which **4 valves**.
 
 1. **Tap the wrench at the top of the panel's page.** **Manage** opens.
 
-<img src={require("./img/fig/inst-manage.png").default} width="300" alt="Manage." />
+<img src={require("./img/fig/inst-manage.png").default} width="240" alt="Manage." />
 
 *Figure @manage: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename**. 4 = **Factory reset…**.
 
@@ -494,10 +492,15 @@ Do this with the household, so they know what an alert looks like.
 About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card is being redesigned; wording below is 0.10.12.]
 
 1. **Open Settings › About this panel** (Figure @settings-top, 3). The top card shows the **Version**.
-2. **Tap Check for updates.** If there is one, the card shows **Update 0.10.12 is available** (the number is the new version).
-3. **Tap Download and install.** The panel shows **Updating software. Do not unplug.**, **Installing 0.10.12** and **Screen turns off in 6 s**. Then the screen turns off.
+2. **Tap Check for updates.** If there is one, the card shows **Update v0.10.13 is available** (the number is the new version).
+3. **Tap Download and install.** The panel shows **Updating software. Do not unplug.**, **Installing v0.10.13** and a countdown. Then the screen turns off.
+
+![The update notice.](img/fig/panel-updating.png)
+
+*Figure @updating: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+
 4. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal.
-5. **Check the version.** The panel restarts by itself. **About this panel** shows **On trial - confirmed in about 1 min**, then **Confirmed**.
+5. **Check the version.** The panel restarts by itself. After about a minute, **About this panel** shows the new version and **State: Confirmed**.
 
 **Automatic updates**, in the same card, install at night (02:00 to 04:00) when the panel is idle. The household sees the same update in the Floconnex app.
 
@@ -509,8 +512,9 @@ About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card
 
 | What you see | What to do |
 |---|---|
-| **The update to 0.10.12 failed** · *The update server cannot be reached: check the network.* | Check the Wi-Fi, then tap **Try again**. |
-| **The update to 0.10.12 failed** · *The download was damaged.* or *The new version could not be written.* | Tap **Try again**. If it fails again, contact support. |
+| **The update to v0.10.13 failed** · *The download stopped part way: check the network. v0.10.12 is still running.* | Check the Wi-Fi, then tap **Try again**. |
+| **The update to v0.10.13 failed** · *The update server cannot be reached: check the network.* | Check the Wi-Fi, then tap **Try again**. |
+| **The update to v0.10.13 failed** · *The download was damaged.* or *The new version could not be written.* | Tap **Try again**. If it fails again, contact support. |
 | The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |
 
 ![The update failed.](img/fig/panel-update-failed.png)
@@ -521,10 +525,10 @@ About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card
 
 Use this only if support asks you to.
 
-1. **Open Settings › About this panel and tap Roll back to 0.10.11** (the number is the earlier version).
-2. **Tap Roll back now** in **Roll back to 0.10.11?** ("The panel restarts on the earlier version. Your settings stay."). **Cancel** keeps the current version; the question closes by itself after 10 seconds.
+1. **Open Settings › About this panel and tap Roll back to v0.10.11** (the number is the earlier version).
+2. **Tap Roll back now** in **Roll back to v0.10.11?** ("The panel restarts on the earlier version. Your settings stay."). **Cancel** keeps the current version; the question closes by itself after 10 seconds.
 
-During the first minute after an update the card offers **Keep this version** and **Roll back to …**. After a roll back, the panel shows **Rolled back from 0.10.12 to 0.10.11**.
+During the first minute after an update the card offers **Keep this version** and **Roll back to …**. After a roll back, the panel shows **Rolled back from v0.10.12 to v0.10.11**.
 
 # 12. If the panel loses Wi-Fi
 
@@ -577,37 +581,43 @@ About 10 minutes, with the household.
 
 # Appendix A: Battery levels
 
-Last reviewed 2026-12-12.
 
 Each sensor and the valve reports its battery voltage. The panel shows it as a percent. **Low** is 20 % or less; **critical** is 10 % or less. Home shows **Battery almost empty** only for a leak sensor or the valve.
 
 | Voltage | Meter sensors | Main water valve | Leak sensor |
 |---|---|---|---|
 | 4.2 V | 100 % | 100 % | 100 % |
+| 4.1 V | 100 % | 90 % | 100 % |
 | 4.0 V | 100 % | 80 % | 100 % |
+| 3.9 V | 100 % | 73 % | 100 % |
 | 3.8 V | 100 % | 67 % | 100 % |
+| 3.7 V | 100 % | 60 % | 100 % |
 | 3.6 V | 92 % | 40 % | 100 % |
 | 3.5 V | 85 % | 27 % | 100 % |
 | 3.4 V | 77 % | **17 % (low)** | 100 % |
 | 3.3 V | 69 % | **10 % (critical)** | 100 % |
+| 3.2 V | 62 % | 7 % | 100 % |
 | 3.1 V | 54 % | 3 % | 95 % |
 | 3.0 V | 46 % | 0 % | 82.5 % |
+| 2.9 V | 38 % | 0 % | 70 % |
 | 2.8 V | 31 % | 0 % | 40 % |
 | 2.7 V | 23 % | 0 % | **20 % (low)** |
 | 2.6 V | **15 % (low)** | 0 % | **10 % (critical)** |
 | 2.5 V | **8 % (critical)** | 0 % | 5 % |
 | 2.4 V | 0 % | 0 % | 3 % |
+| 2.3 V | 0 % | 0 % | 2 % |
 | 2.2 V | 0 % | 0 % | 0 % |
 
-The full table in 0.1 V steps is in the *Floconnex User Guide*, Appendix A.
+*Last reviewed 2026-12-12.*
 
 # Appendix B: Settings map
 
-Last reviewed 2026-12-12.
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-installer.png)
 
 *Figure @settings-map: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
+
+*Last reviewed 2026-12-12.*
 
 # Appendix C: Terms
 
@@ -621,3 +631,5 @@ Last reviewed 2026-12-12.
 | Water meter sensor, energy meter sensor | Sensors on the meters that count water and electricity. |
 | Main water valve | The valve that closes the water supply. |
 | Panel ID | The panel's unique name, `lcd-` and 12 characters. Give it to support. |
+| Gateway | The Floconnex Installer app's word for the wall panel. |
+| LoRa, radio channel | The radio the sensors and the valve use to talk to the panel, and the channel (CH1 to CH5) it uses. |
