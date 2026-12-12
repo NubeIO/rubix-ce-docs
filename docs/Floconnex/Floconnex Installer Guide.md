@@ -289,6 +289,7 @@ The valve saves its battery by checking in about **every 15 minutes**, so a clos
 *Figure 10: The Water page.* 1 = water used today. 2 = valve state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
 
 3. Open the **Water** page. The valve shows **Open** (2) and each leak sensor shows **Dry** (4).
+4. Check every battery is **above 20 %**. A device at **20 % or less** is *low*, at **10 % or less** *critical*: fit a new battery before you hand over. The *Appendix* turns the voltage a device reports into the percent the panel shows.
 
 <div class="callout-info">
 
@@ -329,6 +330,7 @@ The panel has **no speaker**: alerts are shown on the screen and sent to phones.
 | The Installer app does not list the panel | Same Wi-Fi as the panel? Then tap **Address** and type its IP address. |
 | The Installer app says *LCD refused the remote password* | Type the password again. After 5 wrong tries the panel waits a short time. |
 | A device shows `--` | Wait 15 minutes. Check it is in place and switched on. |
+| Home shows *battery low* or **Battery almost empty** | The device is at 20 % or less (low) or 10 % or less (critical). Fit a new battery. |
 | The valve stays on **Closing…** | Normal for up to 15 minutes. After 20 minutes: check the valve is on, then try again. |
 
 # 10. Step 7 · Hand over to the household
@@ -338,7 +340,7 @@ Check each item before you leave:
 1. The household has the **Floconnex User Guide** and the **Floconnex** app [TBC-20: hand-over code].
 2. The panel is linked to their home (panel **Settings › Home** shows the link code).
 3. They have seen the leak test (section 8.2) and opened the valve.
-4. They know whether the valve closes by itself on a leak (section 5.6).
+4. They know whether the valve closes by itself on a leak (section 5.6), and what a *battery low* message means (*Floconnex User Guide*, section 11).
 5. You logged out of the panel in the Floconnex Installer app (door icon).
 
 # 11. Getting help
@@ -346,3 +348,33 @@ Check each item before you leave:
 [TBC-10: support name, email, phone and hours]
 
 Please give the **Panel ID** (panel **Settings › Installer access**), what you see on the screen, and a photo of the panel if you can.
+
+# Appendix: Battery levels
+
+Each sensor and the valve reports its battery **voltage**. The panel turns it into the **percent** you see on the screen and in the app. Each kind of device has its own battery, so the same voltage can mean a different percent.
+
+| Voltage reported | Water meter and electricity meter sensors | Shut-off valve | Leak sensor |
+|---|---|---|---|
+| 4.2 V | 100 % | 100 % | 100 % |
+| 4.1 V | 100 % | 90 % | 100 % |
+| 4.0 V | 100 % | 80 % | 100 % |
+| 3.9 V | 100 % | 73 % | 100 % |
+| 3.8 V | 100 % | 67 % | 100 % |
+| 3.7 V | 100 % | 60 % | 100 % |
+| 3.6 V | 92 % | 40 % | 100 % |
+| 3.5 V | 85 % | 27 % | 100 % |
+| 3.4 V | 77 % | **17 % (low)** | 100 % |
+| 3.3 V | 69 % | **10 % (critical)** | 100 % |
+| 3.2 V | 62 % | 7 % | 100 % |
+| 3.1 V | 54 % | 3 % | 95 % |
+| 3.0 V | 46 % | 0 % | 82.5 % |
+| 2.9 V | 38 % | 0 % | 70 % |
+| 2.8 V | 31 % | 0 % | 40 % |
+| 2.7 V | 23 % | 0 % | **20 % (low)** |
+| 2.6 V | **15 % (low)** | 0 % | **10 % (critical)** |
+| 2.5 V | **8 % (critical)** | 0 % | 5 % |
+| 2.4 V | 0 % | 0 % | 3 % |
+| 2.3 V | 0 % | 0 % | 2 % |
+| 2.2 V | 0 % | 0 % | 0 % |
+
+The same two limits apply to every device: **low** at **20 %** or less, **critical** at **10 %** or less. The marked rows are the first voltage, going down in 0.1 V steps, where each limit is reached.
