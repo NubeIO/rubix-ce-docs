@@ -156,6 +156,30 @@ def raw_to_png(raw, png):
     img.save(png)
 
 
+def scrub(name, png):
+    """Blur and mask the raw picture itself, not only the figure: the raw files are published too (img/orig/lcd).
+    Uses the blurs / masks of every figures.toml entry made from this shot (QR codes, Panel IDs, passwords)."""
+    import tomllib
+    from PIL import ImageDraw, ImageFilter
+    figs = tomllib.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures.toml"), "rb"))["figure"]
+    mine = [f for f in figs if f.get("src") == "lcd/%s.png" % name]
+    blurs = [b for f in mine for b in f.get("blurs", []) if all(isinstance(v, int) for v in b)]
+    masks = [m for f in mine for m in f.get("masks", []) if all(isinstance(v, int) for v in m)]
+    if not blurs and not masks:
+        return
+    img = Image.open(png).convert("RGB")
+    for b in blurs:
+        r = img.crop(tuple(b))
+        for _ in range(3):
+            r = r.filter(ImageFilter.GaussianBlur(12))
+        r = r.resize((max(1, r.width // 16), max(1, r.height // 16))).resize(r.size).filter(ImageFilter.GaussianBlur(8))
+        img.paste(r, tuple(b[:2]))
+    d = ImageDraw.Draw(img)
+    for m in masks:
+        d.rectangle(m, fill=img.getpixel((max(0, m[0] - 2), max(0, m[1] - 2))))
+    img.save(png)
+
+
 # Leak alert pictures: the panel's own leak alert (AllianzLeakAlert, the v4 dialog) run through the simulator console with
 # ALZ_SIM_LEAK_FLOW (store steps written to a file), then `os shot`. name: (steps, extra env)
 CONSOLE_SHOTS = {
@@ -215,6 +239,7 @@ def console_shot(sim, out, name):
     finally:
         os.remove(flow)
     raw_to_png(raw, os.path.join(out, name + ".png"))
+    scrub(name, os.path.join(out, name + ".png"))
     os.remove(raw)
     bad = leaks(texts)
     if bad:
@@ -252,6 +277,7 @@ def shoot(sim, out, name):
     texts += [b.split("\t", 5)[5] for b in boxes if b.split("\t", 5)[5]]   # the settings pages print no SIM|alz_text: check their labels too
     bad = leaks(texts)
     raw_to_png(raw, os.path.join(out, name + ".png"))
+    scrub(name, os.path.join(out, name + ".png"))
     os.remove(raw)
     if bad:
         print("  BAD ", name, "shows", ", ".join(bad))
