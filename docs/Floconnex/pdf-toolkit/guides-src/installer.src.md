@@ -357,6 +357,7 @@ Repeat steps 1 to 7 for every device.
 |---|---|
 | The device is not under **Heard by the panel** | Check the battery is in and the channel is set (section 6.1). Hold the button for the full 3 seconds, close to the panel. Or type the address. |
 | The device never reports | Hold the button 3 seconds again. A meter also reports by itself within about 2 minutes, a valve within about 15 minutes. |
+| The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 | *Panel is full. Remove a device to add another.* | The panel has 12 devices. Remove one first (section 7.3). |
 | *N of 4 valves on this panel. Remove a valve to add another.* | The panel has 4 valves. Remove one first. |
 | The device is already on another panel | Remove it from that panel first. |
@@ -477,6 +478,7 @@ The panel asks what to do. The device is already saved.
 | *Not a LoRa address of this gateway (xxC0xxxx)* | Check the address on the label. This device does not belong to this kind of panel: contact support. |
 | *Only 0-9 and A-F* | The address uses only the digits 0 to 9 and the letters A to F. |
 | *Waiting for its first message* in the list | The device was added but has not reported. Check its battery and distance, then hold its button again. |
+| The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 
 <img src={require("./img/fig/panel-add-failed.png").default} width="320" alt="The panel could not add it." />
 
