@@ -50,7 +50,7 @@ Each sensor has buttons for two jobs. To **connect** it to the panel (when you a
 | **Leak sensor** | Flat on the floor, where water would collect. | Connect: hold **Boot** 3 s. Send now: press **USR** once. | About every 2 minutes, and at once when it gets wet or dry. |
 | **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Connect: hold **USR** 3 s. Send now: press **USR** once. | About every 2 minutes. |
 | **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Connect: hold **USR** 3 s. Send now: press **USR** once. | About every 2 minutes. |
-| **Main water valve** | On the main water pipe. A licensed plumber fits it. | Connect: set it to OFF (0 %), then hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
+| **Main water valve** | On the main water pipe. A licensed plumber fits it. | New valve: it wakes about every minute and connects by itself; just wait. Valve used on a panel before: set it to OFF (0 %), then hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
 
 ![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
 
@@ -322,7 +322,7 @@ About 2 minutes per device. Wake each device as you add it.
 A panel takes up to **12 devices**, of which **4 valves**. Add each device with the device in your hand, its battery in, close to the panel. Fit it in its place afterwards (section 9).
 
 1. **On the LoRa tab, tap Add** (Figure @lora-tab, 1).
-2. **Hold the device's button for 3 seconds** (**Boot** on a leak sensor, **USR** on the meter sensors; on the valve, the **OFF** steps; see section 1.1). **Then tap the device under Heard by the panel.** Not listed after a few seconds? Tap **Add device** and type the address.
+2. **Hold the device's button for 3 seconds** (**Boot** on a leak sensor, **USR** on the meter sensors; on the valve, wait about a minute, or the **OFF** steps for a valve used before; see section 1.1). **Then tap the device under Heard by the panel.** Not listed after a few seconds? Tap **Add device** and type the address.
 
 <img src={require("./img/fig/inst-add-which.png").default} width="240" alt="Which device?" />
 
@@ -346,7 +346,7 @@ A panel takes up to **12 devices**, of which **4 valves**. Add each device with 
 
 *Figure @add-review: Review and add.* 1 = address, kind and name. 2 = **Add to panel**.
 
-6. **Make the device answer again:** hold its button for 3 seconds, or on the valve repeat the **OFF** steps. The app waits for the device's first message. You can tap **Continue in the background** and add the next device.
+6. **Make the device answer again:** hold its button for 3 seconds, or on a valve wait about a minute (a valve used before: repeat the **OFF** steps). The app waits for the device's first message. You can tap **Continue in the background** and add the next device.
 
 <img src={require("./img/fig/inst-add-waiting.png").default} width="240" alt="Waiting for the device." />
 
@@ -462,7 +462,7 @@ The radio channel must be set first, with the Floconnex Installer app (section 6
 
 <div class="callout-warning">
 
-**Important:** For the **main water valve**, the panel's hint still says *Hold USR on the valve*. Do this instead: set the valve to OFF (0 %), then touch and hold its **OFF** button for 1 second and let go. Do this twice.
+**Important:** For the **main water valve**, the panel's hint still says *Hold USR on the valve*. Do this instead: a **new** valve wakes about every minute and connects by itself, so just wait. A valve **used on a panel before**: set it to OFF (0 %), then touch and hold its **OFF** button for 1 second and let go. Do this twice.
 
 </div>
 
@@ -542,7 +542,7 @@ About 20 minutes. Add each device first (section 6 or 7), then fit it where it b
 1. **Leak sensors:** place each one **flat on the floor** where water would collect first: under the sink, behind the washing machine, near the hot water system 
 2. **Water meter sensor:** clip it onto the water meter so it can count the meter's pulses, then close the meter box lid.
 3. **Energy meter sensor:** fit it over the **blinking light (LED)** on the electricity meter. Note the number printed next to the light (often *1000 imp/kWh*).
-4. **Main water valve:** a licensed plumber fits it to the main water pipe. Then set it to OFF (0 %) and touch and hold its **OFF** button for 1 second, twice, so it reports at once. For a demonstration, stand it near the panel, not connected to a pipe.
+4. **Main water valve:** a licensed plumber fits it to the main water pipe. A new valve connects by itself within about a minute; a valve used on a panel before needs the **OFF** steps (section 1.1). For a demonstration, stand it near the panel, not connected to a pipe.
 5. **Back at the panel, check that each device still reports** in its new place (section 10.1). Each one should show a signal of **Good** or **Fair**. **Weak**: move it closer, or away from metal.
 
 <div class="callout-danger">
