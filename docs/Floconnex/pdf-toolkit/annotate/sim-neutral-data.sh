@@ -2,8 +2,8 @@
 # sim-neutral-data.sh FIRMWARE_DIR: make the firmware simulator's sample data neutral before the guide shots
 # (sim_shots.py). Local edits only, never committed to the firmware repo: every Panel ID becomes
 # lcd-a0b1c2d3e4f5, the sample owner "Sample User", the sample device addresses A1C0B2D3 (listed) and B4C0D5E6 (added; a panel accepts only xxC0xxxx), the valves
-# "Main water valve", the meter "Water meter". Also adds SettingsHardware.cpp to sim.cmake (missing
-# on firmware main after #519: the simulator did not link). Re-run safe.
+# "Main water valve", the meter "Water meter". Also adds SettingsHardware.cpp to sim.cmake if missing (fixed on firmware main by #521; needed only for an older checkout
+# between #519 and #521, where the simulator did not link). Re-run safe.
 set -euo pipefail
 F=${1:?firmware dir (…/allianz-dashboard-lcd-firmware/firmware)}
 S=$F/vendor/nube/allianz/product/sim/src
