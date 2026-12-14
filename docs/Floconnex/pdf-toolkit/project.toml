@@ -47,7 +47,7 @@ image_pairs     = []
 [[guides]]
 file        = "Floconnex Installer Guide.md"
 title       = "Floconnex<br>Installer Guide"
-subtitle    = "Version 1.0 · panel software 0.10.13 · December 2026"
+subtitle    = "Version 1.0 · panel software 0.10.14 · December 2026"
 cover_sub   = "INSTALLER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true
@@ -55,7 +55,7 @@ toc         = true
 [[guides]]
 file        = "Floconnex User Guide.md"
 title       = "Floconnex<br>User Guide"
-subtitle    = "Version 1.0 · panel software 0.10.13 · December 2026"
+subtitle    = "Version 1.0 · panel software 0.10.14 · December 2026"
 cover_sub   = "USER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true

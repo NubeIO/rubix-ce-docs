@@ -39,20 +39,20 @@
 319	122	46	46	1	
 330	133	24	24	0	
 379	124	401	23	0	Up to date
-379	149	401	16	0	v0.10.13 is the latest version. Checked 09 Dec 0...
+379	149	401	16	0	v0.10.14 is the latest version. Checked 09 Dec 0...
 794	121	167	48	1	
 812	134	131	21	0	Check for updates
 288	196	47	20	0	Details
 284	230	712	285	1	
 301	255	59	21	0	Running
-919	256	60	20	0	v0.10.13
+919	256	60	20	0	v0.10.14
 301	300	38	21	0	State
 909	301	70	20	0	Confirmed
 301	345	104	21	0	Earlier version
-919	346	60	20	0	v0.10.12
+919	346	60	20	0	v0.10.13
 285	386	710	62	1	
 299	398	20	20	0	
-331	398	650	18	0	Roll back to v0.10.12?
+331	398	650	18	0	Roll back to v0.10.13?
 331	420	650	16	0	The panel restarts on the earlier version. Your ...
 766	462	78	40	1	
 783	473	44	18	0	Cancel

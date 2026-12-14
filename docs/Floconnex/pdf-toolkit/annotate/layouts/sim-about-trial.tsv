@@ -38,20 +38,20 @@
 284	108	712	74	1	
 319	122	46	46	1	
 330	133	24	24	0	
-379	124	408	23	0	v0.10.13 is on trial
+379	124	408	23	0	v0.10.14 is on trial
 379	149	408	16	0	It is kept by itself in about 1 min when the pan...
 801	121	160	48	1	
 819	134	124	21	0	Keep this version
 288	196	47	20	0	Details
 284	230	712	215	1	
 301	255	59	21	0	Running
-919	256	60	20	0	v0.10.13
+919	256	60	20	0	v0.10.14
 301	300	38	21	0	State
 931	301	48	20	0	On trial
 301	345	104	21	0	Earlier version
-919	346	60	20	0	v0.10.12
+919	346	60	20	0	v0.10.13
 810	392	169	40	1	
-827	403	135	18	0	Roll back to v0.10.12
+827	403	135	18	0	Roll back to v0.10.13
 284	455	712	89	1	
 301	480	136	21	0	Automatic updates
 301	503	612	16	0	Installs at night (02:00-04:00) when the panel i...
