@@ -9,7 +9,8 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PY="$HERE/.venv/bin/python"
 "$PY" -I "$HERE/annotate/number_figures.py" "$HERE/guides-src/installer.src.md" "$HERE/../Floconnex Installer Guide.md"
 "$PY" -I "$HERE/annotate/number_figures.py" "$HERE/guides-src/user.src.md" "$HERE/../Floconnex User Guide.md"
-"$PY" -I "$HERE/annotate/annotate.py" "$HERE/../img" | grep -E 'NOTE' || true
+ann="$("$PY" -I "$HERE/annotate/annotate.py" "$HERE/../img")"   # fails the build on a bad figures.toml
+grep -E 'NOTE' <<<"$ann" || true
 "$PY" -I "$HERE/annotate/settings_map.py" "$HERE/../img" installer settings-map-installer.png
 "$PY" -I "$HERE/annotate/settings_map.py" "$HERE/../img" user settings-map-user.png
 bash "$HERE/build.sh" --a4 --toc

@@ -8,7 +8,13 @@ Order of work for each figure in figures.toml:
      background);
   2. numbered callouts: `marks`, each [x, y, n] or [x, y, n, tx, ty]; with a
      target the disc gets a thin leader line to (tx, ty). Navy discs, white
-     Manrope numbers. The style brief allows at most 4 per figure;
+     Manrope numbers. The style brief allows at most 4 per figure.
+     A panel shot from sim_shots.py may name the text instead of the pixel:
+     ["Next", n] puts the disc left of the label that reads "Next", taken from
+     layouts/<shot>.tsv (the simulator's own layout, so a moved button moves
+     its callout too). Options in a third item: "right", "above", "below",
+     "on" (centre), "#2" (the second label with that text), "~" (contains
+     instead of equals), joined like "right#2~". A missing text fails the build;
   3. `crop` = [x1, y1, x2, y2] keeps what matters (marks are placed in source
      pixels, before the crop);
   4. a device frame (`frame`): "panel" (thin rounded bezel), "phone" (rounded
@@ -80,9 +86,108 @@ def hide(img, fig):
     return img
 
 
-def draw_marks(img, marks):
+def load_layout(src):
+    """The boxes of a simulator shot (sim_shots.py writes layouts/<shot>.tsv): [(x, y, w, h, filled, text)].
+    filled: the box has a background or a border (a button, a field, a card)."""
+    p = HERE / "layouts" / (Path(src).stem + ".tsv")
+    if not p.exists():
+        return None
+    rows = []
+    for ln in p.read_text().splitlines():
+        f = ln.split("\t", 5)
+        if len(f) == 5:   # older layouts: labels only
+            f = f[:4] + ["0", f[4]]
+        rows.append((int(f[0]), int(f[1]), int(f[2]), int(f[3]), f[4] == "1", f[5]))
+    return rows
+
+
+def find_text(layout, src, text, opt):
+    if layout is None:
+        sys.exit("error: %s: text %r but no layouts/%s.tsv" % (src, text, Path(src).stem))
+    nth = int(opt.split("#")[1].rstrip("~").split()[0]) if "#" in opt else 1
+    hits = [b for b in layout if b[5] and (text in b[5] if "~" in opt else b[5].strip() == text)]
+    if len(hits) < nth:
+        sys.exit("error: %s: no label %r (#%d) in its layout" % (src, text, nth))
+    return hits[nth - 1]
+
+
+def button_of(layout, label):
+    """The smallest filled box around a label that is button-sized: the button (or list row) the text sits on."""
+    x, y, w, h = label[:4]
+    best = None
+    for bx, by, bw, bh, filled, _ in layout:
+        if not filled or bw > 560 or bh > 100 or bh < h + 6 or (bw, bh) == (w, h):
+            continue
+        if bx <= x and by <= y and bx + bw >= x + w and by + bh >= y + h:
+            if best is None or bw * bh < best[2] * best[3]:
+                best = (bx, by, bw, bh)
+    return best
+
+
+def dialog_box(layout, marks, src, pad=30):
+    """crop = "dialog": the dialog the first text mark sits in (the smallest filled box, 300 to 800 px wide and at least
+    200 px high, around that label), with a margin: the step's own card, legible at print size."""
+    text = next((m for m in marks if isinstance(m[0], str)), None)
+    if text is None:
+        sys.exit("error: %s: crop = \"dialog\" needs a text mark" % src)
+    x, y, w, h = find_text(layout, src, text[0], text[2] if len(text) > 2 else "")[:4]
+    best = None
+    for bx, by, bw, bh, filled, _ in layout:
+        if filled and 300 <= bw <= 800 and bh >= 200 and bx <= x and by <= y and bx + bw >= x + w and by + bh >= y + h:
+            if best is None or bh > best[3]:   # the dialog is the tallest such box (a card behind it is shorter)
+                best = (bx, by, bw, bh)
+    if best is None:
+        sys.exit("error: %s: no dialog around %r" % (src, text[0]))
+    bx, by, bw, bh = best
+    return best, [max(0, bx - pad), max(0, by - pad), min(1024, bx + bw + pad), min(600, by + bh + pad)]
+
+
+def resolve_boxes(boxes, layout, src):
+    """blurs / masks / blanks may name a text: ["Kitchen leak"] covers that label (2 px around it)."""
+    out = []
+    for b in boxes:
+        if isinstance(b[0], str):
+            x, y, w, h = find_text(layout, src, b[0], b[1] if len(b) > 1 else "")[:4]
+            out.append([x - 2, y - 2, x + w + 2, y + h + 2])
+        else:
+            out.append(b)
+    return out
+
+
+def resolve_marks(marks, layout, src, r):
+    """A text mark goes on the button the text sits on (its top-left corner), else left of the text.
+    Options: "right", "above", "below" (of the button, or of the text), "on" (the text's centre), "text" (ignore
+    the button), "#2" (the second label with that text), "~" (contains)."""
+    out = []
+    for m in marks:
+        if not isinstance(m[0], str):
+            out.append(m)
+            continue
+        text, n = m[0], m[1]
+        opt = m[2] if len(m) > 2 else ""
+        lab = find_text(layout, src, text, opt)
+        box = None if "text" in opt or "on" in opt.split("#")[0] else button_of(layout, lab)
+        x, y, w, h = box if box else lab[:4]
+        cx, cy, gap = x + w // 2, y + h // 2, r + 6
+        if "right" in opt:
+            out.append([x + w + gap, cy, n])
+        elif "above" in opt:
+            out.append([cx, y - gap, n])
+        elif "below" in opt:
+            out.append([cx, y + h + gap, n])
+        elif "on" in opt.split("#")[0]:
+            out.append([cx, cy, n])
+        elif box:
+            out.append([x + 2, y + 2, n])
+        else:
+            out.append([max(r + 4, x - gap), cy, n])
+    return out
+
+
+def draw_marks(img, marks, layout=None, src=""):
     d = ImageDraw.Draw(img)
     r = disc_radius(img)
+    marks = resolve_marks(marks, layout, src, r)
     f = font(round(r * 1.2))
     for m in marks:   # leader lines first, under every disc
         if len(m) == 5:
@@ -159,8 +264,19 @@ def main():
         marks = fig.get("marks", [])
         if len(marks) > 4:
             print("  NOTE %s has %d callouts (brief: at most 4)" % (fig["out"], len(marks)))
+        layout = load_layout(fig["src"]) if fig["src"].startswith("lcd/") else None
+        for key in ("blurs", "masks", "blanks"):
+            if key in fig:
+                fig[key] = resolve_boxes(fig[key], layout, fig["src"])
         img = hide(Image.open(src).convert("RGB"), fig)
-        img = draw_marks(img, marks)
+        if fig.get("crop") == "dialog":
+            (dx, dy, dw, dh), fig["crop"] = dialog_box(layout, marks, fig["src"])
+            fig.setdefault("frame", "card")
+            # the margin around the dialog: one flat colour, not scraps of the dimmed page behind it
+            flat = Image.new("RGB", img.size, (226, 231, 238))
+            flat.paste(img.crop((dx, dy, dx + dw, dy + dh)), (dx, dy))
+            img = flat
+        img = draw_marks(img, marks, layout, fig["src"])
         if "crop" in fig:
             img = img.crop(tuple(fig["crop"]))
         kind = fig.get("frame", "phone" if fig["src"].startswith("app/") else "panel")

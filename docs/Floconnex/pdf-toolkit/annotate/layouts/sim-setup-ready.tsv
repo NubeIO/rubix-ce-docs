@@ -1,0 +1,72 @@
+0	0	1024	600	1	
+0	0	1024	600	1	
+0	40	1024	536	1	
+0	0	1024	40	1	
+20	11	40	18	0	08:00
+74	11	68	17	0	Wed 9 Dec
+867	8	23	24	0	
+896	11	48	17	0	Home-WiFi
+962	10	23	24	0	
+452	586	120	5	1	
+0	0	1024	600	1	
+24	23	46	46	1	
+35	34	24	24	0	
+86	21	308	31	0	Finish setting up this panel
+86	54	80	17	0	Almost ready
+24	89	53	56	1	
+36	103	28	28	0	
+24	155	344	26	0	An installer needs to finish setup
+24	191	344	61	0	The installer still needs to set the radio frequ...
+24	270	78	19	0	2 of 5 done
+24	299	344	6	1	
+24	323	344	44	1	
+88	334	215	21	0	Show what the installer needs
+131	388	129	21	0	Continue to Home
+24	439	344	62	1	
+43	450	44	15	0	Panel ID
+43	465	169	25	0	lcd-a0b1c2d3e4f5
+382	89	618	440	1	
+403	100	115	25	0	Setup steps
+403	155	40	40	1	
+413	165	19	20	0	
+455	157	455	19	0	Wi-Fi connected
+455	176	455	17	0	For updates and the phone app.
+932	165	37	19	0	Done
+403	233	40	40	1	
+413	243	19	20	0	
+455	235	455	19	0	Cloud identity
+455	254	455	17	0	Your installer, with the Panel Provisioner.
+932	243	37	19	0	Done
+393	303	596	56	1	
+403	311	40	40	1	
+411	319	23	24	0	
+455	313	436	19	0	Radio frequency
+455	332	436	17	0	Your installer, with the Installer app.
+903	319	76	24	1	
+913	321	56	19	0	Needed
+403	389	40	40	1	
+411	397	23	24	0	
+455	391	437	19	0	Add devices
+455	410	437	17	0	Your installer, in Settings.
+914	399	55	19	0	Waiting
+403	467	40	40	1	
+411	475	23	24	0	
+455	469	436	19	0	Link your phone
+455	488	436	17	0	You, with the Floconnex app.
+903	475	76	24	1	
+913	477	56	19	0	Needed
+867	28	133	36	0	
+0	0	1024	600	1	
+442	108	140	140	0	
+447	113	130	130	0	
+472	136	80	84	1	
+493	158	38	40	0	
+407	270	210	92	0	
+407	270	210	92	0	
+442	372	140	17	0	Your room, one touch.
+392	425	240	6	1	
+392	425	231	6	1	
+393	508	15	17	0	by
+420	471	210	92	0	
+420	471	210	92	0	
+451	549	122	15	0	Floconnex LCD OS sim

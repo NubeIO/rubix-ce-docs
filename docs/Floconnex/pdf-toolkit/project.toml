@@ -40,11 +40,14 @@ vector_dir      = "img/orig/lcd"
 image_pairs     = []
 
 [assets.tier_overrides]
+# cropped app parts (card frame, not a phone): a small picture (~77 mm on A4), never a squat "phone"
+"inst-find-gateway" = "small"
+"inst-add-kind"     = "small"
 
 [[guides]]
 file        = "Floconnex Installer Guide.md"
 title       = "Floconnex<br>Installer Guide"
-subtitle    = "December 2026"
+subtitle    = "Version 1.0 · panel software 0.10.13 · December 2026"
 cover_sub   = "INSTALLER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true
@@ -52,7 +55,7 @@ toc         = true
 [[guides]]
 file        = "Floconnex User Guide.md"
 title       = "Floconnex<br>User Guide"
-subtitle    = "December 2026"
+subtitle    = "Version 1.0 · panel software 0.10.13 · December 2026"
 cover_sub   = "USER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true

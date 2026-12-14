@@ -64,6 +64,29 @@ figure > figcaption { display: none; }
 /* ---- Page flow (review fed6a31, 12) ------------------------------------------------------
    A heading never ends a page alone; a picture never leaves its legend ("Figure N: ...") behind;
    the Contents page lists the numbered sections only, so it fits on one page. */
-h1, h2, h3 { break-after: avoid; page-break-after: avoid; }
-figure, .img-row, p:has(> img) { break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+h1, h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
+/* A picture is never split; its legend (the paragraph right after it) never starts a new page without it.
+   No break-after on the picture itself: that chained picture + legend + next step + next picture into one
+   unbreakable block and left half-empty pages (installer A4 p6, p18). */
+figure, .img-row, p:has(> img) { break-inside: avoid; page-break-inside: avoid; }
+figure + p, .img-row + p, p:has(> img) + p { break-before: avoid; page-break-before: avoid; }
+/* "If something goes wrong" (h4) stays with its table; a table row is never split. */
+h4 + table { break-before: avoid; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+p, li { orphans: 2; widows: 2; }
+/* Panel screenshots: smaller than the full column, so a picture and its legend fit with the step text. */
+figure img[src*="fig/panel-"], p > img[src*="fig/panel-"] { max-width: var(--fig-panel, 80%); }
 nav#TOC ul ul, #TOC ul ul { display: none; }
+
+/* ---- Phone screenshots: the phone, with its legend beside it (print) -------------------------
+   A full-width block per phone left half the column empty (user report 12-14). brand.py
+   float_phone_figures puts the phone and its legend in one <div class="phone-fig">: drawn as a
+   one-row table (phone | legend), never split over two pages. (A float split its legend away.) */
+.phone-fig { display: table; width: 100%; margin: 3mm 0 4mm; break-inside: avoid; page-break-inside: avoid; }
+.phone-fig > p { display: table-cell; vertical-align: middle; margin: 0; }
+.phone-fig > p:first-child { width: var(--img-phone, 54mm); padding-right: 6mm; }
+.phone-fig > p:last-child { color: #33475b; }
+.phone-fig img.phone { display: block; margin: 0; width: var(--img-phone, 54mm); max-width: var(--img-phone, 54mm); }
+/* A panel dialog cropped to the dialog (figures.toml crop = "dialog"): wider than a phone, same layout. */
+.phone-fig.dialog > p:first-child { width: var(--img-dialog, 78mm); }
+.phone-fig.dialog img.phone { width: var(--img-dialog, 78mm); max-width: var(--img-dialog, 78mm); }

@@ -28,3 +28,4 @@ yarn-error.log*
 # Floconnex PDF toolkit: local venv link
 docs/Floconnex/pdf-toolkit/.venv
 docs/Floconnex/pdf-toolkit/__pycache__/
+docs/Floconnex/pdf-toolkit/annotate/__pycache__/

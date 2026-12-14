@@ -383,6 +383,20 @@ def _screenshot_line(line):
     return None
 
 
+
+# ---- Floconnex: a phone screenshot and its legend float together at the right of the steps ----
+# `![](img/fig/x.png){.phone}` + blank + `*Figure N: ...* 1 = ...` -> one <div class="phone-fig"> (print only;
+# the website page keeps its own layout). Without the box the float left its legend behind (user report 12-14).
+PHONE_FIG = re.compile(r'^(!\[[^\]]*\]\([^)]+\)\{\.phone\})\n\n(\*Figure [^\n]+)$', re.M)
+
+
+def float_phone_figures(text):
+    def box(m):
+        cls = "phone-fig dialog" if "/panel-" in m.group(1) else "phone-fig"   # a panel dialog: wider than a phone
+        return '<div class="%s">\n\n%s\n\n%s\n\n</div>' % (cls, m.group(1), m.group(2))
+    return PHONE_FIG.sub(box, text)
+
+
 def group_screenshots(text, per_row=2):
     lines = text.split("\n")
     out = []
@@ -574,6 +588,7 @@ def brand(infile, cover, logo_path, mobile=False, subtitle=None,
         text = group_image_pairs(text)
         text = wrap_compliance_list(text)
         text = group_screenshots(text, per_row=PER_ROW)
+        text = float_phone_figures(text)
         text = fix_orphan_code_blocks(text)
     lines = text.split("\n")
     # The first top-level H1 is the document title. The branded cover page shows it,
