@@ -181,7 +181,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
-*Figure @leak-app: A leak in the app.* 1 = **Hold to close water valve**. 2 = call the emergency line [TBC-27]. 3 = **It's a false alarm**.
+*Figure @leak-app: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one [TBC-27]. 3 = **It's a false alarm**.
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
