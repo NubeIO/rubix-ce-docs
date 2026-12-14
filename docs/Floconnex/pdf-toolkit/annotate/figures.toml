@@ -167,7 +167,7 @@ marks = [[95, 1271, 1], [1010, 1271, 2], [380, 1447, 3]]
 [[figure]]
 src = "app/U12-update-available.png"
 out = "app-update.png"
-marks = [[1010, 727, 1], [1010, 1210, 2], [95, 1210, 3]]
+marks = [[1010, 727, 1], [900, 1292, 2], [200, 1292, 3]]
 
 [[figure]]
 src = "lcd/P04-link-cannot-reach-cloud.png"
