@@ -47,7 +47,7 @@ while the files are `.PNG` (commit 44fc750). Fix the case or the build stops on 
      (`leaks()`) and writes its layout to `annotate/layouts/<shot>.tsv`.
    - **Callouts by text:** in `figures.toml` a mark can name the text on screen, `["Next", 4]`; the number goes on the
      corner of the button that text sits on (options `right`, `above`, `below`, `on`, `text`, `#2`, `~`). A firmware change
-     that moves a button moves its callout. `masks = [["sim-demo-42"]]` hides a text the same way.
+     that moves a button moves its callout. `masks = [["Kitchen leak"]]` hides a text the same way.
    - **`crop = "dialog"`** keeps only the step's dialog (legible in print); in the source use
      `<img src={require("./img/fig/x.png").default} width="320" />`, and the PDF shows it with its legend beside it, like a
      phone screenshot.
