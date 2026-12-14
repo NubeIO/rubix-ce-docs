@@ -60,6 +60,7 @@ for size in "${SIZES[@]}"; do
     "$PY" -I "$SCRIPT_DIR/docx/prep_docx.py" "$SRC_DIR/$g.md" "$MANIFEST" "$size" "$LOGO_PNG" "$SCRIPT_DIR/$cover_rel" "$prep"
     out="$OUT_DIR/$g$SUFFIX.docx"
     "$PANDOC" "$prep" -f markdown -t docx --reference-doc="$REF" --resource-path="$SRC_DIR" -o "$out"
+    "$PY" -I "$SCRIPT_DIR/docx/fit_tables.py" "$out"   # tables to the text width (A5 grids were wider than the page)
     echo "    -> $out"
   done
 done

@@ -157,7 +157,7 @@ def shot_list():
 
 
 def device_lineup(img_dir):
-    devs = [("leak-sensor", "Leak sensor", "Boot", "When it gets wet or dry"),
+    devs = [("leak-sensor", "Leak sensor", "Boot", "About every 2 minutes"),
             ("water-meter", "Water meter sensor", "USR", "About every 2 minutes"),
             ("energy-meter", "Energy meter sensor", "USR", "About every 2 minutes"),
             ("main-water-valve", "Main water valve", None, "About every 15 minutes")]
@@ -171,13 +171,15 @@ def device_lineup(img_dir):
         a = Image.open(img_dir / "art" / (art + ".png")).convert("RGBA").resize((210, 210), Image.LANCZOS)
         im.paste(a, (x + (cw - 210) // 2, 50), a)
         d.text((x + cw // 2, 300), name, font=f(34, "Bold"), fill=INK, anchor="mm")
-        chip = "Hold %s · 3 s" % button if button else "OFF (0 %) · hold OFF 1 s, twice"
-        size = 32 if button else 22
+        chip = "Connect: hold %s 3 s" % button if button else "OFF (0 %) · hold OFF 1 s, twice"
+        size = 26 if button else 22
         tw = d.textlength(chip, font=f(size, "Bold"))
         d.rounded_rectangle([x + cw // 2 - tw / 2 - 22, 345, x + cw // 2 + tw / 2 + 22, 405], 30, fill=NAVY)
         d.text((x + cw // 2, 375), chip, font=f(size, "Bold"), fill=WHITE, anchor="mm")
-        d.text((x + cw // 2, 455), "Reports by itself:", font=f(26), fill=MUTED, anchor="mm")
-        d.text((x + cw // 2, 495), reports, font=f(28, "SemiBold"), fill=INK, anchor="mm")
+        d.text((x + cw // 2, 440), "Press USR once: sends now" if button else "Reports by itself:", font=f(24, "SemiBold") if button else f(26), fill=NAVY if button else MUTED, anchor="mm")
+        if button:
+            d.text((x + cw // 2, 474), "Reports by itself:", font=f(24), fill=MUTED, anchor="mm")
+        d.text((x + cw // 2, 508 if button else 495), reports, font=f(28, "SemiBold"), fill=INK, anchor="mm")
     return im
 
 

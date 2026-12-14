@@ -73,6 +73,9 @@ figure + p, .img-row + p, p:has(> img) + p { break-before: avoid; page-break-bef
 /* "If something goes wrong" (h4) stays with its table; a table row is never split. */
 h4 + table { break-before: avoid; }
 tr { break-inside: avoid; page-break-inside: avoid; }
+/* A table may continue on the next page (engine.css keeps tables whole): a long one, such as the battery table on
+   A5, was pushed to a fresh page and left the page before nearly empty. Rows stay whole; the header row repeats. */
+table { break-inside: auto; page-break-inside: auto; }
 p, li { orphans: 2; widows: 2; }
 /* Panel screenshots: smaller than the full column, so a picture and its legend fit with the step text. */
 figure img[src*="fig/panel-"], p > img[src*="fig/panel-"] { max-width: var(--fig-panel, 80%); }
