@@ -272,6 +272,12 @@ The app says *Enter the installer password of this panel. The app connects over 
 
 *Figure @verified: Verified.* 1 = **Verified**. 2 = **Open panel**.
 
+5. **Name the panel** the first time you open it: type a name the household knows, or tap a suggestion, then tap **Save**. The name shows on the panel and in the Floconnex app. **Later** skips it; you can rename the panel any time in **Manage** (section 6.4).
+
+![Name this panel.](img/fig/inst-name-panel.png)
+
+*Figure @name-panel: Name this panel.* 1 = **Panel name**. 2 = suggestions. 3 = **Later**. 4 = **Save**.
+
 <div class="callout-warning">
 
 **Important:** The phone must be on the same Wi-Fi network as the panel. The app finds panels on the local network only. A guest network, a second router or mobile data hides the panel.
@@ -298,17 +304,23 @@ About 2 minutes per device. Wake each device as you add it.
 
 <img src={require("./img/fig/inst-lora-tab.png").default} width="240" alt="The LoRa tab." />
 
-*Figure @lora-tab: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Set frequency**.
+*Figure @lora-tab: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's radio channel (*not set* until you set it). 4 = **Set frequency**.
 
-2. **Tap Set CH…** The app selects the lowest free channel; channels used by other panels nearby are marked.
+2. **Check the recommended channel and tap Use CH…** The app recommends a free channel; channels other panels nearby use are marked *In use*. If the panel already has devices, the sheet says how many will need to re-join.
 
-<img src={require("./img/fig/inst-channel.png").default} width="240" alt="Choose the LoRa channel." />
+<img src={require("./img/fig/inst-channel.png").default} width="240" alt="Choose the radio channel." />
 
-*Figure @channel: LoRa channel.* 1 = the suggested channel (*lowest free*). 2 = channels used by other panels. 3 = **Set CH…**.
+*Figure @channel: Radio channel.* 1 = the recommended channel. 2 = a channel another panel uses. 3 = devices that will need to re-join. 4 = **Use CH…**.
+
+3. **Devices already on the panel re-join.** The app shows **Channel changed to CH…** and lists the panel's devices as they re-join. On each sensor, open the cover and hold **USR** for 3 seconds; the main water valve finds the new channel by itself within about a minute. Tap **Done**, or **I'll do it later** to keep a reminder on the LoRa tab. On a new panel with no devices yet, just tap **Done**.
+
+<img src={require("./img/fig/inst-channel-changed.png").default} width="240" alt="Channel changed." />
+
+*Figure @channel-changed: Channel changed.* 1 = the new channel and how many devices re-joined. 2 = what to do on the sensors. 3 = the valve re-joins by itself. 4 = **Done**.
 
 <div class="callout-warning">
 
-**Important:** Set the channel before you add devices. Up to 5 panels can share a building, each on its own channel. Changing the channel later means waking every device again.
+**Important:** Set the channel before you add devices. Up to 5 panels can share a building, each on its own channel. Changing the channel later means every sensor must re-join (cover open, hold **USR** for 3 seconds).
 
 </div>
 
@@ -377,7 +389,7 @@ Repeat steps 1 to 7 for every device.
 
 <img src={require("./img/fig/inst-manage.png").default} width="240" alt="Manage." />
 
-*Figure @manage: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename**. 4 = **Factory reset…**.
+*Figure @manage: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename** the panel. 4 = **Factory reset…**.
 
 **Save to file** keeps the address, kind and name of every device, for a replacement panel. **Factory reset…** wipes the panel's devices and settings: back up first.
 
@@ -695,6 +707,8 @@ About 10 minutes, with the household.
 4. **Show the leak test** (section 10.3) **and how to open the valve** (section 10.2).
 5. **Tell the household** whether the valve closes by itself on a leak (section 8), and what a battery message means.
 6. **Log out of the panel** in the Floconnex Installer app.
+
+**Remote support:** there is nothing to set up on site. On panel software 0.10.14 or newer, Floconnex support sets it up from afar. It stays off until the household turns it on in **Settings › Remote support**, and support connects only after they tap **Allow** (User Guide, section 6.4).
 
 # 14. More help
 

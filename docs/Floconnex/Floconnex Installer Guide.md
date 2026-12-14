@@ -272,6 +272,12 @@ The app says *Enter the installer password of this panel. The app connects over 
 
 *Figure 21: Verified.* 1 = **Verified**. 2 = **Open panel**.
 
+5. **Name the panel** the first time you open it: type a name the household knows, or tap a suggestion, then tap **Save**. The name shows on the panel and in the Floconnex app. **Later** skips it; you can rename the panel any time in **Manage** (section 6.4).
+
+![Name this panel.](img/fig/inst-name-panel.png)
+
+*Figure 22: Name this panel.* 1 = **Panel name**. 2 = suggestions. 3 = **Later**. 4 = **Save**.
+
 <div class="callout-warning">
 
 **Important:** The phone must be on the same Wi-Fi network as the panel. The app finds panels on the local network only. A guest network, a second router or mobile data hides the panel.
@@ -298,17 +304,23 @@ About 2 minutes per device. Wake each device as you add it.
 
 <img src={require("./img/fig/inst-lora-tab.png").default} width="240" alt="The LoRa tab." />
 
-*Figure 22: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's channel. 4 = **Set frequency**.
+*Figure 23: LoRa.* 1 = **Add**. 2 = **Add room**. 3 = the panel's radio channel (*not set* until you set it). 4 = **Set frequency**.
 
-2. **Tap Set CH…** The app selects the lowest free channel; channels used by other panels nearby are marked.
+2. **Check the recommended channel and tap Use CH…** The app recommends a free channel; channels other panels nearby use are marked *In use*. If the panel already has devices, the sheet says how many will need to re-join.
 
-<img src={require("./img/fig/inst-channel.png").default} width="240" alt="Choose the LoRa channel." />
+<img src={require("./img/fig/inst-channel.png").default} width="240" alt="Choose the radio channel." />
 
-*Figure 23: LoRa channel.* 1 = the suggested channel (*lowest free*). 2 = channels used by other panels. 3 = **Set CH…**.
+*Figure 24: Radio channel.* 1 = the recommended channel. 2 = a channel another panel uses. 3 = devices that will need to re-join. 4 = **Use CH…**.
+
+3. **Devices already on the panel re-join.** The app shows **Channel changed to CH…** and lists the panel's devices as they re-join. On each sensor, open the cover and hold **USR** for 3 seconds; the main water valve finds the new channel by itself within about a minute. Tap **Done**, or **I'll do it later** to keep a reminder on the LoRa tab. On a new panel with no devices yet, just tap **Done**.
+
+<img src={require("./img/fig/inst-channel-changed.png").default} width="240" alt="Channel changed." />
+
+*Figure 25: Channel changed.* 1 = the new channel and how many devices re-joined. 2 = what to do on the sensors. 3 = the valve re-joins by itself. 4 = **Done**.
 
 <div class="callout-warning">
 
-**Important:** Set the channel before you add devices. Up to 5 panels can share a building, each on its own channel. Changing the channel later means waking every device again.
+**Important:** Set the channel before you add devices. Up to 5 panels can share a building, each on its own channel. Changing the channel later means every sensor must re-join (cover open, hold **USR** for 3 seconds).
 
 </div>
 
@@ -316,42 +328,42 @@ About 2 minutes per device. Wake each device as you add it.
 
 A panel takes up to **12 devices**, of which **4 valves**. Add each device with the device in your hand, its battery in, close to the panel. Fit it in its place afterwards (section 9).
 
-1. **On the LoRa tab, tap Add** (Figure 22, 1).
+1. **On the LoRa tab, tap Add** (Figure 23, 1).
 2. **Make the device answer** (section 1.1): on a sensor, open the cover and hold **USR** for 3 seconds; a new valve answers by itself within about a minute, a valve used before needs the **OFF** steps. **Then tap the device under Heard by the panel.** Not listed after a few seconds? Tap **Add device** and type the address.
 
 <img src={require("./img/fig/inst-add-which.png").default} width="240" alt="Which device?" />
 
-*Figure 24: Which device?* 1 = a device the panel has heard. 2 = **Add device**.
+*Figure 26: Which device?* 1 = a device the panel has heard. 2 = **Add device**.
 
 3. **Check the address, or tap Scan device label** and point the camera at the QR code on the label. Leave the **Device key** as it is, unless the label shows its own key. **Tap Next: kind and name.**
 
 <img src={require("./img/fig/inst-add-address.png").default} width="240" alt="Device address and key." />
 
-*Figure 25: The device.* 1 = **Device address**. 2 = **Scan device label**. 3 = **Device key**. 4 = **Next: kind and name**.
+*Figure 27: The device.* 1 = **Device address**. 2 = **Scan device label**. 3 = **Device key**. 4 = **Next: kind and name**.
 
 4. **Tap the kind, type a short Device name, then tap Next: review.** The kinds are **Leak sensor**, **Water meter**, **Energy meter** and **Main water valve**. Use names the household knows: *Laundry*, *Kitchen sink*.
 
 ![What is it?](img/fig/inst-add-kind.png)
 
-*Figure 26: What is it?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Energy meter**. 4 = **Main water valve**.
+*Figure 28: What is it?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Energy meter**. 4 = **Main water valve**.
 
 5. **Check the details and tap Add to panel.**
 
 <img src={require("./img/fig/inst-add-review.png").default} width="240" alt="Review and add." />
 
-*Figure 27: Review and add.* 1 = address, kind and name. 2 = **Add to panel**.
+*Figure 29: Review and add.* 1 = address, kind and name. 2 = **Add to panel**.
 
 6. **Make the device answer again:** hold **USR** for 3 seconds again (cover open), or on a valve wait about a minute (a valve used before: repeat the **OFF** steps). You can tap **Continue in the background** and add the next device.
 
 <img src={require("./img/fig/inst-add-waiting.png").default} width="240" alt="Waiting for the device." />
 
-*Figure 28: Waiting.* 1 = the button to hold. 2 = the app waits for the first message. 3 = **Continue in the background**.
+*Figure 30: Waiting.* 1 = the button to hold. 2 = the app waits for the first message. 3 = **Continue in the background**.
 
 7. **Tap Done** when the app shows **Added to** the panel. Check the battery reading (*Appendix A*), then **close the sensor's cover**.
 
 <img src={require("./img/fig/inst-add-done.png").default} width="240" alt="The device is added." />
 
-*Figure 29: Added.* 1 = *Added to* the panel. 2 = the battery voltage. 3 = **Done**.
+*Figure 31: Added.* 1 = *Added to* the panel. 2 = the battery voltage. 3 = **Done**.
 
 Repeat steps 1 to 7 for every device.
 
@@ -368,7 +380,7 @@ Repeat steps 1 to 7 for every device.
 
 ## 6.3 Name the rooms
 
-1. **On the LoRa tab, tap Add room** (Figure 22, 2) and type a name: *Kitchen*, *Laundry*.
+1. **On the LoRa tab, tap Add room** (Figure 23, 2) and type a name: *Kitchen*, *Laundry*.
 2. **Tap a device and choose its room.** The household sees the room in leak alerts.
 
 ## 6.4 Back up or reset the panel
@@ -377,7 +389,7 @@ Repeat steps 1 to 7 for every device.
 
 <img src={require("./img/fig/inst-manage.png").default} width="240" alt="Manage." />
 
-*Figure 30: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename**. 4 = **Factory reset…**.
+*Figure 32: Manage.* 1 = **Save to file**. 2 = **Open file**. 3 = **Rename** the panel. 4 = **Factory reset…**.
 
 **Save to file** keeps the address, kind and name of every device, for a replacement panel. **Factory reset…** wipes the panel's devices and settings: back up first.
 
@@ -393,7 +405,7 @@ The radio channel must be set first, with the Floconnex Installer app (section 6
 
 ![Ask your installer to set the LoRa frequency.](img/fig/panel-add-frequency.png)
 
-*Figure 31: The channel is not set yet.* 1 = *Ask your installer to set the LoRa frequency*. 2 = **See setup steps**.
+*Figure 33: The channel is not set yet.* 1 = *Ask your installer to set the LoRa frequency*. 2 = **See setup steps**.
 
 ## 7.2 Add a device
 
@@ -401,59 +413,59 @@ The radio channel must be set first, with the Floconnex Installer app (section 6
 
 ![System configuration.](img/fig/panel-systemconfig.png)
 
-*Figure 32: System configuration.* 1 = **Water**. 2 = **Electrical**.
+*Figure 34: System configuration.* 1 = **Water**. 2 = **Electrical**.
 
 2. **Tap All water devices.**
 
 <img src={require("./img/fig/panel-water-details.png").default} width="320" alt="The Water card." />
 
-*Figure 33: Water.* 1 = **All water devices**. 2 = **Leak protection**. 3 = **Close**.
+*Figure 35: Water.* 1 = **All water devices**. 2 = **Leak protection**. 3 = **Close**.
 
 3. **Tap Add device.** The bar shows how many places are left.
 
 <img src={require("./img/fig/panel-water-devices.png").default} width="320" alt="Water devices." />
 
-*Figure 34: Water devices.* 1 = a device with its battery and signal. 2 = **Panel capacity**. 3 = **Add device**.
+*Figure 36: Water devices.* 1 = a device with its battery and signal. 2 = **Panel capacity**. 3 = **Add device**.
 
 4. **Tap what you are adding, then Next** (step 1 of 5).
 
 <img src={require("./img/fig/panel-add-kind.png").default} width="320" alt="What are you adding?" />
 
-*Figure 35: What are you adding?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Water valve**. 4 = **Next**.
+*Figure 37: What are you adding?* 1 = **Leak sensor**. 2 = **Water meter**. 3 = **Water valve**. 4 = **Next**.
 
 5. **Type the LoRa address from the label, then tap Next** (step 2 of 5). It is under the QR code: 8 characters, 0 to 9 and A to F. The keyboard opens when you tap the field.
 
 <img src={require("./img/fig/panel-add-address.png").default} width="320" alt="The LoRa address." />
 
-*Figure 36: LoRa address.* 1 = **LoRa address**. 2 = *8 hex characters, on the label under the QR code.* 3 = **Next**.
+*Figure 38: LoRa address.* 1 = **LoRa address**. 2 = *8 hex characters, on the label under the QR code.* 3 = **Next**.
 
 6. **Leave Gateway default key selected and tap Next** (step 3 of 5). Choose **Own key** only if the label shows a key of its own (32 characters).
 
 <img src={require("./img/fig/panel-add-key.png").default} width="320" alt="The key." />
 
-*Figure 37: Key.* 1 = **Gateway default key** (*Nothing to type*). 2 = **Own key**. 3 = **Next**.
+*Figure 39: Key.* 1 = **Gateway default key** (*Nothing to type*). 2 = **Own key**. 3 = **Next**.
 
 7. **Type a Name, pick the Room and tap Next** (step 4 of 5). The name shows on Home and in alerts, up to 24 characters.
 
 <img src={require("./img/fig/panel-add-name.png").default} width="320" alt="Name and room." />
 
-*Figure 38: Name and room.* 1 = **Name**. 2 = **Room**. 3 = **Next**.
+*Figure 40: Name and room.* 1 = **Name**. 2 = **Room**. 3 = **Next**.
 
 8. **Check the details and tap Add device** (step 5 of 5). The card reminds you which button to hold.
 
 <img src={require("./img/fig/panel-add-review.png").default} width="320" alt="Check and add." />
 
-*Figure 39: Check and add.* 1 = the button to hold after **Add**. 2 = kind, address, key, name and room. 3 = **Add device**.
+*Figure 41: Check and add.* 1 = the button to hold after **Add**. 2 = kind, address, key, name and room. 3 = **Add device**.
 
 9. **Now make the device answer** (section 1.1). The panel shows **Waiting for** the device and counts down 3 minutes. It tells you which button to hold:
 
 <img src={require("./img/fig/panel-add-waiting.png").default} width="320" alt="Waiting for a leak sensor." />
 
-*Figure 40: Waiting for a leak sensor.* 1 = the panel's hint (open the cover, hold **USR** for 3 seconds), and under it the time left.
+*Figure 42: Waiting for a leak sensor.* 1 = the panel's hint (open the cover, hold **USR** for 3 seconds), and under it the time left.
 
 <img src={require("./img/fig/panel-add-waiting-valve.png").default} width="320" alt="Waiting for the main water valve." />
 
-*Figure 41: Waiting for the main water valve.* 1 = the panel's hint: a new valve joins by itself, a valve used before needs the **OFF** steps.
+*Figure 43: Waiting for the main water valve.* 1 = the panel's hint: a new valve joins by itself, a valve used before needs the **OFF** steps.
 
 The meters show the same hint as the leak sensor: open the cover and hold **USR** for 3 seconds.
 
@@ -461,7 +473,7 @@ The meters show the same hint as the leak sensor: open the cover and hold **USR*
 
 <img src={require("./img/fig/panel-add-joined.png").default} width="320" alt="The device is added." />
 
-*Figure 42: Added.* 1 = *Laundry leak is added*. 2 = **Add another**. 3 = **Done**.
+*Figure 44: Added.* 1 = *Laundry leak is added*. 2 = **Add another**. 3 = **Done**.
 
 #### No message after 3 minutes
 
@@ -469,7 +481,7 @@ The panel asks what to do. The device is already saved.
 
 <img src={require("./img/fig/panel-add-timeout.png").default} width="320" alt="No message from the device yet." />
 
-*Figure 43: No message yet.* 1 = *No message from … yet*. 2 = **Keep waiting**. 3 = **Remove**. 4 = **Keep in list**.
+*Figure 45: No message yet.* 1 = *No message from … yet*. 2 = **Keep waiting**. 3 = **Remove**. 4 = **Keep in list**.
 
 - **Keep waiting:** hold **USR** for 3 seconds again (cover open), then wait.
 - **Keep in list:** the device stays in the list and joins when its first message arrives. A sensor reports by itself about every 2 minutes, a valve about every 15 minutes.
@@ -488,7 +500,7 @@ The panel asks what to do. The device is already saved.
 
 <img src={require("./img/fig/panel-add-failed.png").default} width="320" alt="The panel could not add it." />
 
-*Figure 44: The panel could not add it.* 1 = why. 2 = **Try again**.
+*Figure 46: The panel could not add it.* 1 = why. 2 = **Try again**.
 
 ## 7.3 Rename, move or remove a device
 
@@ -497,26 +509,26 @@ The panel asks what to do. The device is already saved.
 
 <img src={require("./img/fig/panel-device-edit.png").default} width="320" alt="A device." />
 
-*Figure 45: A device.* 1 = **Name** and **Room**. 2 = address, battery, last heard and signal. 3 = **Remove**. 4 = **Save**.
+*Figure 47: A device.* 1 = **Name** and **Room**. 2 = address, battery, last heard and signal. 3 = **Remove**. 4 = **Save**.
 
 3. **To remove it, tap Remove, then Remove again.** The device stops reporting to this panel. You can add it again later.
 
 <img src={require("./img/fig/panel-device-remove.png").default} width="320" alt="Remove a device." />
 
-*Figure 46: Remove?* 1 = **Cancel**. 2 = **Remove**.
+*Figure 48: Remove?* 1 = **Cancel**. 2 = **Remove**.
 
 # 8. Installer only: choose what a leak does
 
 By default a leak raises an alert only: the valve does not close by itself. Ask the household what they want.
 
-1. **Open Settings › System configuration › Water › Leak protection** (Figure 33, 2).
+1. **Open Settings › System configuration › Water › Leak protection** (Figure 35, 2).
 2. **Turn on Close valve on leak** if the household wants it. The panel then closes the valves you tick, then alerts. This works without internet.
 3. **Tick the valve each sensor closes.** The row **Any new sensor** is used for sensors added later.
 4. **Tap Save.**
 
 ![Leak protection.](img/fig/panel-leak-protection.png)
 
-*Figure 47: Leak protection.* 1 = **Close valve on leak**. 2 = the valve each sensor closes. 3 = **Any new sensor**. 4 = **Save**.
+*Figure 49: Leak protection.* 1 = **Close valve on leak**. 2 = the valve each sensor closes. 3 = **Any new sensor**. 4 = **Save**.
 
 The same switch is in the panel's Quick settings and in the Floconnex app.
 
@@ -548,13 +560,13 @@ About 10 minutes. A device can take up to 15 minutes to show its first value.
 
 ## 10.1 Check every device and battery
 
-1. **Open Settings › System configuration › Water › All water devices** (Figure 32 to Figure 34). Do the same for **Electrical**.
+1. **Open Settings › System configuration › Water › All water devices** (Figure 34 to Figure 36). Do the same for **Electrical**.
 2. **Check that each device shows a battery and a signal**, and that every battery is **above 20 %**. Fit a new battery in any device at 20 % or less. See *Appendix A*.
 3. **On Home, open Water.** The valve shows **Open** and each leak sensor shows **Dry**.
 
 ![The Water page.](img/fig/panel-water.png)
 
-*Figure 48: Water.* 1 = water used today. 2 = **Main water valve** and its state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
+*Figure 50: Water.* 1 = water used today. 2 = **Main water valve** and its state. 3 = **Close valve** / **Open valve**. 4 = leak sensors.
 
 ## 10.2 Test the valve
 
@@ -564,19 +576,19 @@ The valve must be fitted by a plumber, or standing in demonstration mode.
 
 <img src={require("./img/fig/panel-valve-confirm.png").default} width="320" alt="Close the main water valve?" />
 
-*Figure 49: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
+*Figure 51: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
 2. **Tap Close valve.** The card shows **Closing…** until the valve answers. The valve answers at its next report, so this can take up to 15 minutes. You can leave the page meanwhile.
 
 ![The valve is closing.](img/fig/panel-valve-closing.png)
 
-*Figure 50: Closing.* 1 = **Closing…**.
+*Figure 52: Closing.* 1 = **Closing…**.
 
 3. **When the card shows Closed, tap Open valve** and confirm. The card shows **Open** again.
 
 ![The valve is closed.](img/fig/panel-valve-closed.png)
 
-*Figure 51: Closed.* 1 = **Closed**. 2 = **Open valve**.
+*Figure 53: Closed.* 1 = **Closed**. 2 = **Open valve**.
 
 If the valve does not answer within 20 minutes, the panel shows **Valve not changed**: check the valve's battery and that it is within range.
 
@@ -588,14 +600,14 @@ Do this with the household, so they know what an alert looks like.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure 52: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
+*Figure 54: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
 
 2. **Tap View water** to see which sensor is wet.
 3. **Dry the sensor.** The panel says the room *is dry again*. Tap **OK**.
 
 ![The leak stopped.](img/fig/panel-leak-stopped.png)
 
-*Figure 53: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
+*Figure 55: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
 
 4. **If the valve closed** (section 8), **open it again:** **Water › Open valve**.
 
@@ -613,30 +625,30 @@ About 10 minutes. Keep the panel plugged in. The panel can also update itself at
 
 ![Up to date.](img/fig/panel-about-uptodate.png)
 
-*Figure 54: Up to date.* 1 = **Up to date** and when the panel last checked. 2 = **Check for updates**. 3 = **Running**: the version on the panel. 4 = **Automatic updates**.
+*Figure 56: Up to date.* 1 = **Up to date** and when the panel last checked. 2 = **Check for updates**. 3 = **Running**: the version on the panel. 4 = **Automatic updates**.
 
 2. **Tap Check for updates.** If there is one, the card shows **Update v… is available** with what is new and the download size.
 
 ![An update is available.](img/fig/panel-about-update.png)
 
-*Figure 55: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
+*Figure 57: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
 
 3. **Tap Download and install.** The card shows **Installing v…** and how far it is. The panel then shows **Updating software. Do not unplug.** and the screen turns off.
 
 ![Installing.](img/fig/panel-about-installing.png)
 
-*Figure 56: Installing.* 1 = **Installing v…** and the percent done. 2 = **State**: *Installing an update*.
+*Figure 58: Installing.* 1 = **Installing v…** and the percent done. 2 = **State**: *Installing an update*.
 
 ![The update notice.](img/fig/panel-updating.png)
 
-*Figure 57: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+*Figure 59: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
 
 4. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself.
 5. **Check the new version.** For about a minute the card says the new version is **on trial**. The panel keeps it by itself when it runs well; **Keep this version** keeps it at once. Then the card shows **Up to date** and **State: Confirmed**.
 
 ![The new version is on trial.](img/fig/panel-about-trial.png)
 
-*Figure 58: On trial.* 1 = *v0.10.14 is on trial*. 2 = **Keep this version**. 3 = **Earlier version**. 4 = **Roll back to v…**.
+*Figure 60: On trial.* 1 = *v0.10.14 is on trial*. 2 = **Keep this version**. 3 = **Earlier version**. 4 = **Roll back to v…**.
 
 The household sees the same update in the Floconnex app.
 
@@ -651,7 +663,7 @@ The household sees the same update in the Floconnex app.
 
 ![The update failed.](img/fig/panel-update-failed.png)
 
-*Figure 59: The update failed.* 1 = what went wrong; the old version is still running. 2 = **Try again**.
+*Figure 61: The update failed.* 1 = what went wrong; the old version is still running. 2 = **Try again**.
 
 ## 11.1 Roll back to the earlier version
 
@@ -662,7 +674,7 @@ Use this only if support asks you to.
 
 ![Roll back?](img/fig/panel-about-rollback.png)
 
-*Figure 60: Roll back?* 1 = the question. 2 = **Cancel**. 3 = **Roll back now**.
+*Figure 62: Roll back?* 1 = the question. 2 = **Cancel**. 3 = **Roll back now**.
 
 # 12. If the panel loses Wi-Fi
 
@@ -670,7 +682,7 @@ The panel keeps protecting the home without Wi-Fi: leak detection, the alert on 
 
 ![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
 
-*Figure 61: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
+*Figure 63: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|
@@ -689,12 +701,14 @@ About 10 minutes, with the household.
 
 ![Link to the app, opened from Settings.](img/fig/panel-link-code.png)
 
-*Figure 62: Link to the app.* 1 = the 6-digit code. 2 = the QR code. 3 = time left.
+*Figure 64: Link to the app.* 1 = the 6-digit code. 2 = the QR code. 3 = time left.
 
 3. **The household types the code in the Floconnex app.** The panel shows **Linked**.
 4. **Show the leak test** (section 10.3) **and how to open the valve** (section 10.2).
 5. **Tell the household** whether the valve closes by itself on a leak (section 8), and what a battery message means.
 6. **Log out of the panel** in the Floconnex Installer app.
+
+**Remote support:** there is nothing to set up on site. On panel software 0.10.14 or newer, Floconnex support sets it up from afar. It stays off until the household turns it on in **Settings › Remote support**, and support connects only after they tap **Allow** (User Guide, section 6.4).
 
 # 14. More help
 
@@ -741,7 +755,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-installer.png)
 
-*Figure 63: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
+*Figure 65: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
 
 *Last reviewed 2026-12-12.*
 
