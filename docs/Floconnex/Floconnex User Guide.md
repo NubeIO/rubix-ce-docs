@@ -354,7 +354,7 @@ The message goes away when the battery reports more than 20 % again. Every batte
 - Do not cover the leak sensors, and do not leave them standing in water.
 - Do not open the panel, the sensors or the valve.
 
-**Contact your installer first.** Then Floconnex support (details on the back of this guide). Give your home's name, what happened and when, and a photo of the panel screen.
+**Contact your installer.** Give your home's name, what happened and when, and a photo of the panel screen.
 
 # Appendix A: Battery levels
 

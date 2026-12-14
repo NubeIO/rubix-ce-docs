@@ -56,8 +56,9 @@ while the files are `.PNG` (commit 44fc750). Fix the case or the build stops on 
 
 ## Open items
 
-- **TBC-10:** the real support email and phone number (back page, `pdf-toolkit/project.toml` `contact`). Every other
-  decision is approved and applied (`lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md`).
+- **Support contact:** PoC, so no email or phone (operator 12-14): the guides send households to their installer and
+  installers to their Floconnex contact person. Add a support block in `pdf-toolkit/project.toml` `contact` before a
+  production release. Every decision is approved and applied (`lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md`).
 - **Firmware wording:** the panel's add-device waiting hint for the valve still says "Hold USR on the valve"; the right
   steps are OFF (0 %), hold OFF 1 s, twice. When the firmware text changes, re-shoot `sim-add-waiting-valve` and drop
   the warning box in Installer §7.2 step 9.

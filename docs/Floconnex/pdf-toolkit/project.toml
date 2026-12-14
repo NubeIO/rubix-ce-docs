@@ -27,7 +27,7 @@ company    = "Nube iO"
 links      = [
   { text = "nube-io.com", href = "https://nube-io.com" },
 ]
-contact    = "Floconnex support · [email] · [phone] · Monday to Friday, 9:00 to 17:00 (AEST) [TBC-10]"
+contact    = "Questions: your installer, or your Floconnex contact person."
 
 [assets]
 image_dir       = "img"
