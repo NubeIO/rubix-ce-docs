@@ -126,7 +126,7 @@ def shot_list():
              ("Leak sensor: label + Boot", "45° view, Boot button circled, address label readable", "TBC-29"),
              ("Water meter sensor: label + USR", "Same framing as the leak sensor", "TBC-29"),
              ("Energy meter sensor: label + USR", "Same framing; the LED window visible", "TBC-29"),
-             ("Main water valve: OFF + USR", "Front view, OFF and USR buttons circled", "TBC-29"),
+             ("Main water valve: OFF button", "Front view, the OFF button circled", "TBC-29"),
              ("Leak sensor in place", "On the floor under a sink, wide enough to see where", "TBC-08"),
              ("Water meter sensor fitted", "On a typical meter, lid open, sensor seated", "TBC-06"),
              ("Energy meter sensor fitted", "Over the meter's LED, the imp/kWh print visible", "TBC-07")]
@@ -160,7 +160,7 @@ def device_lineup(img_dir):
     devs = [("leak-sensor", "Leak sensor", "Boot", "When it gets wet or dry"),
             ("water-meter", "Water meter sensor", "USR", "About every 2 minutes"),
             ("energy-meter", "Energy meter sensor", "USR", "About every 2 minutes"),
-            ("main-water-valve", "Main water valve", "USR", "About every 15 minutes")]
+            ("main-water-valve", "Main water valve", None, "About every 15 minutes")]
     cw, gap = 400, 30
     w, h = 4 * cw + 5 * gap, 560
     im = Image.new("RGB", (w, h), WHITE)
@@ -171,10 +171,11 @@ def device_lineup(img_dir):
         a = Image.open(img_dir / "art" / (art + ".png")).convert("RGBA").resize((210, 210), Image.LANCZOS)
         im.paste(a, (x + (cw - 210) // 2, 50), a)
         d.text((x + cw // 2, 300), name, font=f(34, "Bold"), fill=INK, anchor="mm")
-        chip = "Hold %s · 3 s" % button
-        tw = d.textlength(chip, font=f(32, "Bold"))
-        d.rounded_rectangle([x + cw // 2 - tw / 2 - 26, 345, x + cw // 2 + tw / 2 + 26, 405], 30, fill=NAVY)
-        d.text((x + cw // 2, 375), chip, font=f(32, "Bold"), fill=WHITE, anchor="mm")
+        chip = "Hold %s · 3 s" % button if button else "OFF (0 %) · hold OFF 1 s, twice"
+        size = 32 if button else 22
+        tw = d.textlength(chip, font=f(size, "Bold"))
+        d.rounded_rectangle([x + cw // 2 - tw / 2 - 22, 345, x + cw // 2 + tw / 2 + 22, 405], 30, fill=NAVY)
+        d.text((x + cw // 2, 375), chip, font=f(size, "Bold"), fill=WHITE, anchor="mm")
         d.text((x + cw // 2, 455), "Reports by itself:", font=f(26), fill=MUTED, anchor="mm")
         d.text((x + cw // 2, 495), reports, font=f(28, "SemiBold"), fill=INK, anchor="mm")
     return im

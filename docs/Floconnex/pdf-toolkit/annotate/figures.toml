@@ -183,7 +183,7 @@ marks = [[520, 96, 1]]
 [[figure]]
 src = "lcd/P02-updating-notice.png"
 out = "panel-updating.png"
-marks = [[390, 280, 1], [310, 318, 2]]
+marks = [[420, 280, 1], [92, 322, 2]]
 crop = [40, 180, 984, 420]
 frame = "card"
 
@@ -356,10 +356,10 @@ crop = "dialog"   # the step's dialog only: legible in print, shown beside its l
 marks = [["Hold Boot on the sensor", 1, "~"]]
 
 [[figure]]
-src = "lcd/sim-add-waiting-valve.png"
-out = "panel-add-waiting-valve.png"
+src = "lcd/sim-add-waiting-meter.png"
+out = "panel-add-waiting-meter.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Hold USR on the valve", 1, "~"]]
+marks = [["Hold USR on the meter", 1, "~"]]
 
 [[figure]]
 src = "lcd/sim-add-joined.png"
