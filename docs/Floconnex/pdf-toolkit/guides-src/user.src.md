@@ -40,7 +40,7 @@ If your kit is not installed yet, start with the *Floconnex Installer Guide*.
 
 # 2. Install the Floconnex app
 
-1. **Install Floconnex** from your phone's app store [TBC-04: store links and QR codes].
+1. **Install Floconnex** from Google Play or the App Store: search for *Floconnex* [TBC-04: links and QR codes].
 
 # 3. Create your account
 
@@ -99,7 +99,7 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 ## 5.2 Link it in the app
 
-1. **In the app, tap Set up a new home.** Your installer gave you a hand-over code? Tap **I have a handover code** instead [TBC-20].
+1. **In the app, tap Set up a new home.**
 
 <img src={require("./img/fig/app-no-home.png").default} width="240" alt="You are not in a home yet." />
 
@@ -173,11 +173,11 @@ Further down are **Time & location**, **Wi-Fi** and **Installer access** (for yo
 
 Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless your installer turned on **Close valve on leak**.
 
-1. **Close the valve.** In the app, hold **Hold to close water valve** for 1 second. On the panel, tap **View water**, then **Close valve**.
+1. **Close the valve.** In the app, hold **Hold to close water valve** for 1 second. On the panel, tap **Close main valve**.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure @leak-panel: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+*Figure @leak-panel: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
@@ -191,7 +191,12 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 *Figure @false-alarm: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 
-5. **When the sensor is dry**, the panel shows **Leak stopped**. **Tap Acknowledge.**
+5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.**
+
+![The leak stopped.](img/fig/panel-leak-stopped.png)
+
+*Figure @leak-stopped: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
+
 6. **Open the valve again** (section 8). It never reopens by itself.
 
 <div class="callout-danger">
@@ -207,7 +212,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 1. **On Home, tap the Water tile.** The **Main water valve** card shows **Open** or **Closed**.
 2. **Tap Close valve** (Figure @water, 3). The panel asks to confirm.
 
-![Confirm closing the valve.](img/fig/panel-valve-confirm.png)
+<img src={require("./img/fig/panel-valve-confirm.png").default} width="320" alt="Confirm closing the valve." />
 
 *Figure @valve-confirm: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
@@ -335,7 +340,7 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 | Battery | What you see | What to do |
 |---|---|---|
-| 20 % or less | The bar on Home names the device, for example *Water meter battery low (15 %)*. | Plan a new battery [TBC-21]. |
+| 20 % or less | The bar on Home names the device, for example *Water meter battery low (15 %)*. | Leak sensor: fit a new battery of the same type (printed inside the cover). Meter sensors and the valve: call your installer [TBC-21]. |
 | 10 % or less, leak sensor or valve | **Battery almost empty** · *Replace it now*. | Replace it now. |
 
 The message goes away when the battery reports more than 20 % again. Every battery is listed in **Settings › System configuration**, under **All water devices**. The full table is in *Appendix A*.
@@ -350,7 +355,7 @@ The message goes away when the battery reports more than 20 % again. Every batte
 - Do not cover the leak sensors, and do not leave them standing in water.
 - Do not open the panel, the sensors or the valve.
 
-**Contact support** [TBC-10: name, email, phone and hours]. Give your home's name, what happened and when, and a photo of the panel screen.
+**Contact your installer first.** Then Floconnex support (details on the back of this guide). Give your home's name, what happened and when, and a photo of the panel screen.
 
 # Appendix A: Battery levels
 

@@ -44,6 +44,10 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+# The panel's glass has non-square pixels: 154.21 x 85.92 mm for 1024 x 600, a pixel 1.052 times wider than tall
+# (DWIN, 2026-11-04). The firmware draws for that glass, so a frame-buffer shot shown with square pixels looks
+# squeezed (a ring is taller than wide). Every panel picture is stretched to the glass before its callouts are drawn.
+PANEL_PIXEL_ASPECT = 1.052
 NAVY = (11, 42, 74)          # callout disc and leader line
 WHITE = (255, 255, 255)
 BEZEL_PANEL = (28, 31, 36)
@@ -154,7 +158,7 @@ def resolve_boxes(boxes, layout, src):
     return out
 
 
-def resolve_marks(marks, layout, src, r):
+def resolve_marks(marks, layout, src, r, dialog=None):
     """A text mark goes on the button the text sits on (its top-left corner), else left of the text.
     Options: "right", "above", "below" (of the button, or of the text), "on" (the text's centre), "text" (ignore
     the button), "#2" (the second label with that text), "~" (contains)."""
@@ -177,10 +181,36 @@ def resolve_marks(marks, layout, src, r):
             out.append([cx, y + h + gap, n])
         elif "on" in opt.split("#")[0]:
             out.append([cx, cy, n])
+        elif box and dialog:
+            out.append([x + r + 8, y + h + r + 2, n])   # a dialog's button: just below it (the dialog's own padding)
         elif box:
-            out.append([x + 2, y + 2, n])
+            out.append([x - 4, y - 4, n])   # on the button's corner, clear of its text
         else:
             out.append([max(r + 4, x - gap), cy, n])
+    return out
+
+
+def check_marks(fig, marks, layout, size, dialog=None):
+    """Self-review of a figure's callouts: keep every disc inside the crop, and report a disc that covers text."""
+    r = disc_radius(Image.new("RGB", size)) + 3
+    res = resolve_marks(marks, layout, fig["src"], r - 3, dialog)
+    x1, y1, x2, y2 = fig["crop"] if isinstance(fig.get("crop"), list) else (0, 0) + size
+    out = []
+    for m in res:
+        x = min(max(m[0], x1 + r + 2), x2 - r - 2)
+        y = min(max(m[1], y1 + r + 2), y2 - r - 2)
+        if (x, y) != (m[0], m[1]):
+            print("  NOTE %s: callout %s moved inside the picture" % (fig["out"], m[2]))
+        for bx, by, bw, bh, _, txt in layout:
+            if dialog and not (bx >= dialog[0] and by >= dialog[1] and bx + bw <= dialog[0] + dialog[2] and by + bh <= dialog[1] + dialog[3]):
+                continue   # behind the dialog: painted over in the figure
+            if not (x1 <= bx and bx + bw <= x2 and y1 <= by and by + bh <= y2):
+                continue   # outside the picture
+            if txt and bx < x + r - 4 and bx + bw > x - r + 4 and by < y + r - 4 and by + bh > y - r + 4:
+                # the label box covers the whole line: check against the text's real extent only roughly
+                print("  CHECK %s: callout %s on text %r" % (fig["out"], m[2], txt[:30]))
+                break
+        out.append([x, y] + list(m[2:]))
     return out
 
 
@@ -269,13 +299,25 @@ def main():
             if key in fig:
                 fig[key] = resolve_boxes(fig[key], layout, fig["src"])
         img = hide(Image.open(src).convert("RGB"), fig)
+        dialog = None
         if fig.get("crop") == "dialog":
-            (dx, dy, dw, dh), fig["crop"] = dialog_box(layout, marks, fig["src"])
+            dialog, fig["crop"] = dialog_box(layout, marks, fig["src"])
+            dx, dy, dw, dh = dialog
             fig.setdefault("frame", "card")
             # the margin around the dialog: one flat colour, not scraps of the dimmed page behind it
             flat = Image.new("RGB", img.size, (226, 231, 238))
             flat.paste(img.crop((dx, dy, dx + dw, dy + dh)), (dx, dy))
             img = flat
+        if layout is not None:
+            marks = check_marks(fig, marks, layout, img.size, dialog)
+        if fig["src"].startswith("lcd/"):   # to the glass: stretch the width, and every x placed in frame-buffer pixels
+            k = PANEL_PIXEL_ASPECT
+            marks = resolve_marks(marks, layout, fig["src"], disc_radius(img))
+            img = img.resize((round(img.width * k), img.height), Image.LANCZOS)
+            marks = [[round(m[0] * k), m[1], m[2]] + [round(v * k) if i % 2 == 0 else v for i, v in enumerate(m[3:])] for m in marks]
+            if isinstance(fig.get("crop"), list):
+                c = fig["crop"]
+                fig["crop"] = [round(c[0] * k), c[1], round(c[2] * k), c[3]]
         img = draw_marks(img, marks, layout, fig["src"])
         if "crop" in fig:
             img = img.crop(tuple(fig["crop"]))

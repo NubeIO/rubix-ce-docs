@@ -1,0 +1,194 @@
+#!/usr/bin/env python3
+"""
+mockups.py: the drawn figures of the Floconnex guides that are not screenshots.
+
+  installer-card.png   the Installer card in the box (Panel ID, QR, installer password under a peel strip)
+  panel-placement.png  where to mount the panel: height, power point, distance to the devices
+  photo-shot-list.png  the photos the guides still need, with their framing (for the person who takes them)
+  device-lineup.png    the four devices (their art from the Installer app), the button to hold and how often they report
+
+Usage: mockups.py IMG_DIR   (writes IMG_DIR/fig/<name>.png)
+"""
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+HERE = Path(__file__).resolve().parent
+FONTS = HERE.parent / "assets" / "fonts"
+NAVY, TEAL, INK, MUTED, LINE, BG = (11, 42, 74), (18, 140, 150), (20, 31, 46), (96, 110, 128), (203, 213, 227), (243, 246, 250)
+WHITE = (255, 255, 255)
+
+
+def f(size, w="Regular"):
+    return ImageFont.truetype(str(FONTS / ("Manrope-%s.ttf" % w)), size)
+
+
+def shadowed(card, pad=40):
+    out = Image.new("RGBA", (card.width + 2 * pad, card.height + 2 * pad), WHITE + (255,))
+    sh = Image.new("L", out.size, 0)
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 10, pad + card.width, pad + card.height + 10], 36, fill=90)
+    out.paste((0, 0, 0, 255), (0, 0), sh.filter(ImageFilter.GaussianBlur(18)))
+    out.alpha_composite(card, (pad, pad))
+    return out.convert("RGB")
+
+
+def installer_card():
+    w, h = 1700, 1070   # 85 x 53.5 mm at 20 px/mm
+    c = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(c)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 40, fill=WHITE, outline=LINE, width=3)
+    d.rounded_rectangle([0, 0, w - 1, 170], 40, fill=NAVY)
+    d.rectangle([0, 120, w - 1, 170], fill=NAVY)
+    d.text((70, 85), "Floconnex  Installer card", font=f(64, "Bold"), fill=WHITE, anchor="lm")
+    d.text((w - 70, 85), "Keep this card. Do not leave it in the home.", font=f(34), fill=(200, 215, 235), anchor="rm")
+    # QR placeholder (never a live code in a picture)
+    qx, qy, qs = 70, 240, 560
+    d.rounded_rectangle([qx, qy, qx + qs, qy + qs], 24, fill=BG, outline=LINE, width=3)
+    for fx, fy in ((qx + 60, qy + 60), (qx + qs - 200, qy + 60), (qx + 60, qy + qs - 200)):   # finder squares
+        d.rounded_rectangle([fx, fy, fx + 140, fy + 140], 14, outline=(150, 162, 180), width=22)
+        d.rectangle([fx + 45, fy + 45, fx + 95, fy + 95], fill=(150, 162, 180))
+    for i in range(8):
+        for j in range(8):
+            if (i * 7 + j * 3) % 5 < 2 and not ((i < 3 and j < 3) or (i > 4 and j < 3) or (i < 3 and j > 4)):
+                d.rectangle([qx + 60 + i * 55, qy + 60 + j * 55, qx + 100 + i * 55, qy + 100 + j * 55], fill=(170, 180, 196))
+    d.text((qx + qs // 2, qy + qs // 2), "Sample", font=f(44, "Bold"), fill=(120, 132, 150), anchor="mm")
+    d.text((qx + qs // 2, qy + qs + 50), "Scan with the Installer app", font=f(34, "SemiBold"), fill=MUTED, anchor="mm")
+    x = 720
+    rows = [("Panel ID", "lcd-a0b1c2d3e4f5", None), ("Username", "installer", None), ("Installer password", None, "peel")]
+    y = 260
+    for label, value, kind in rows:
+        d.text((x, y), label, font=f(38), fill=MUTED)
+        if kind == "peel":
+            d.rounded_rectangle([x, y + 60, x + 860, y + 160], 18, fill=(196, 202, 212))
+            for k in range(0, 820, 28):
+                d.line([(x + k, y + 160), (x + k + 40, y + 60)], fill=(210, 215, 224), width=8)
+            d.text((x + 430, y + 110), "Peel to read: unique to this panel", font=f(36, "SemiBold"), fill=INK, anchor="mm")
+            y += 210
+        else:
+            d.text((x, y + 52), value, font=f(56, "Bold"), fill=INK)
+            y += 170
+    d.text((x, h - 110), "One password per panel, set at the factory.", font=f(32), fill=MUTED)
+    d.text((x, h - 66), "Keep the card with your job records.", font=f(32), fill=MUTED)
+    return shadowed(c)
+
+
+def placement():
+    w, h = 1800, 1050
+    im = Image.new("RGB", (w, h), WHITE)
+    d = ImageDraw.Draw(im)
+    floor = 930
+    d.rectangle([80, 60, 1000, floor], fill=BG)                       # the wall
+    d.line([(60, floor), (1740, floor)], fill=INK, width=6)           # the floor
+    # panel at eye height, centre 1.5 m (scale: 1 m = 500 px)
+    px, py = 380, floor - 750
+    d.rounded_rectangle([px - 150, py - 95, px + 150, py + 95], 16, fill=(28, 31, 36))
+    d.rounded_rectangle([px - 135, py - 80, px + 135, py + 80], 8, fill=(222, 232, 245))
+    d.text((px, py), "Floconnex", font=f(30, "Bold"), fill=NAVY, anchor="mm")
+    # height arrow
+    ax = px - 230
+    d.line([(ax, py), (ax, floor)], fill=TEAL, width=5)
+    d.polygon([(ax, py), (ax - 14, py + 26), (ax + 14, py + 26)], fill=TEAL)
+    d.polygon([(ax, floor), (ax - 14, floor - 26), (ax + 14, floor - 26)], fill=TEAL)
+    d.text((ax + 24, (py + floor) // 2), "about 1.5 m", font=f(36, "SemiBold"), fill=TEAL, anchor="lm")
+    # power point and cable
+    sx, sy = px + 260, floor - 150
+    d.rounded_rectangle([sx - 45, sy - 45, sx + 45, sy + 45], 10, fill=WHITE, outline=INK, width=4)
+    d.rectangle([sx - 18, sy - 22, sx - 8, sy + 2], fill=INK); d.rectangle([sx + 8, sy - 22, sx + 18, sy + 2], fill=INK)
+    d.line([(px + 120, py + 95), (px + 120, sy), (sx - 45, sy)], fill=(120, 130, 145), width=6)
+    d.text((sx + 70, sy), "Power point\n(USB adaptor)", font=f(32), fill=INK, anchor="lm")
+    # do / do not
+    tips = [("Indoors, where the household passes often", True), ("At least two Wi-Fi bars on a phone (2.4 GHz)", True),
+            ("Not in direct sun, not on or in a metal box", False), ("Not behind a door or inside a cupboard", False)]
+    y = 110
+    for text, ok in tips:
+        col = (22, 128, 61) if ok else (190, 40, 40)
+        d.ellipse([1060, y, 1104, y + 44], fill=col)
+        if ok:
+            d.line([(1071, y + 23), (1079, y + 31), (1094, y + 14)], fill=WHITE, width=6)
+        else:
+            d.line([(1072, y + 12), (1092, y + 32)], fill=WHITE, width=6); d.line([(1092, y + 12), (1072, y + 32)], fill=WHITE, width=6)
+        d.text((1124, y + 22), text, font=f(32), fill=INK, anchor="lm")
+        y += 80
+    # radio range
+    d.text((1060, 480), "Distance to the sensors and the valve", font=f(36, "Bold"), fill=NAVY)
+    cx, cy = 1190, 720
+    for r in (150, 105, 60):
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=TEAL, width=4)
+    d.ellipse([cx - 18, cy - 18, cx + 18, cy + 18], fill=NAVY)
+    for i, line in enumerate(("Up to about 30 m indoors,", "through 2 to 3 walls.", "Each device should show", "signal Good or Fair.")):
+        d.text((cx + 175, cy - 95 + i * 48 + (18 if i > 1 else 0)), line, font=f(32), fill=INK)
+    return im
+
+
+def shot_list():
+    shots = [("Kit contents", "All items on a white table, top view, labels readable", "TBC-01"),
+             ("Leak sensor: label + Boot", "45° view, Boot button circled, address label readable", "TBC-29"),
+             ("Water meter sensor: label + USR", "Same framing as the leak sensor", "TBC-29"),
+             ("Energy meter sensor: label + USR", "Same framing; the LED window visible", "TBC-29"),
+             ("Main water valve: OFF + USR", "Front view, OFF and USR buttons circled", "TBC-29"),
+             ("Leak sensor in place", "On the floor under a sink, wide enough to see where", "TBC-08"),
+             ("Water meter sensor fitted", "On a typical meter, lid open, sensor seated", "TBC-06"),
+             ("Energy meter sensor fitted", "Over the meter's LED, the imp/kWh print visible", "TBC-07")]
+    cols, cw, ch, gap = 4, 420, 420, 30
+    w = cols * cw + (cols + 1) * gap
+    h = 2 * (ch + 150) + 3 * gap + 80
+    im = Image.new("RGB", (w, h), WHITE)
+    d = ImageDraw.Draw(im)
+    d.text((gap, 30), "Photos the guides need (white background, 1600 px or more, no people, no addresses)",
+           font=f(32, "Bold"), fill=NAVY)
+    for i, (title, how, tbc) in enumerate(shots):
+        x = gap + (i % cols) * (cw + gap)
+        y = 100 + (i // cols) * (ch + 150 + gap)
+        d.rounded_rectangle([x, y, x + cw, y + ch], 20, fill=BG, outline=LINE, width=3)
+        for k in (1, 2):   # rule of thirds
+            d.line([(x + k * cw // 3, y + 12), (x + k * cw // 3, y + ch - 12)], fill=LINE, width=2)
+            d.line([(x + 12, y + k * ch // 3), (x + cw - 12, y + k * ch // 3)], fill=LINE, width=2)
+        d.ellipse([x + cw // 2 - 85, y + ch // 2 - 85, x + cw // 2 + 85, y + ch // 2 + 85], outline=(232, 120, 40), width=6)
+        d.text((x + cw // 2, y + ch // 2), tbc, font=f(28, "Bold"), fill=MUTED, anchor="mm")
+        d.text((x, y + ch + 18), title, font=f(25, "Bold"), fill=INK)
+        words, line, ly = how.split(), "", y + ch + 60
+        for wd in words:
+            if d.textlength(line + " " + wd, font=f(24)) > cw:
+                d.text((x, ly), line.strip(), font=f(24), fill=MUTED); ly += 32; line = ""
+            line += " " + wd
+        d.text((x, ly), line.strip(), font=f(24), fill=MUTED)
+    return im
+
+
+def device_lineup(img_dir):
+    devs = [("leak-sensor", "Leak sensor", "Boot", "When it gets wet or dry"),
+            ("water-meter", "Water meter sensor", "USR", "About every 2 minutes"),
+            ("energy-meter", "Energy meter sensor", "USR", "About every 2 minutes"),
+            ("main-water-valve", "Main water valve", "USR", "About every 15 minutes")]
+    cw, gap = 400, 30
+    w, h = 4 * cw + 5 * gap, 560
+    im = Image.new("RGB", (w, h), WHITE)
+    d = ImageDraw.Draw(im)
+    for i, (art, name, button, reports) in enumerate(devs):
+        x = gap + i * (cw + gap)
+        d.rounded_rectangle([x, 20, x + cw, h - 20], 28, fill=BG, outline=LINE, width=3)
+        a = Image.open(img_dir / "art" / (art + ".png")).convert("RGBA").resize((210, 210), Image.LANCZOS)
+        im.paste(a, (x + (cw - 210) // 2, 50), a)
+        d.text((x + cw // 2, 300), name, font=f(34, "Bold"), fill=INK, anchor="mm")
+        chip = "Hold %s · 3 s" % button
+        tw = d.textlength(chip, font=f(32, "Bold"))
+        d.rounded_rectangle([x + cw // 2 - tw / 2 - 26, 345, x + cw // 2 + tw / 2 + 26, 405], 30, fill=NAVY)
+        d.text((x + cw // 2, 375), chip, font=f(32, "Bold"), fill=WHITE, anchor="mm")
+        d.text((x + cw // 2, 455), "Reports by itself:", font=f(26), fill=MUTED, anchor="mm")
+        d.text((x + cw // 2, 495), reports, font=f(28, "SemiBold"), fill=INK, anchor="mm")
+    return im
+
+
+def main():
+    out = Path(sys.argv[1]) / "fig"
+    out.mkdir(exist_ok=True)
+    installer_card().save(out / "installer-card.png", optimize=True)
+    placement().save(out / "panel-placement.png", optimize=True)
+    shot_list().save(out / "photo-shot-list.png", optimize=True)
+    device_lineup(Path(sys.argv[1])).save(out / "device-lineup.png", optimize=True)
+    print("  mockups: installer-card, panel-placement, photo-shot-list")
+
+
+if __name__ == "__main__":
+    main()
