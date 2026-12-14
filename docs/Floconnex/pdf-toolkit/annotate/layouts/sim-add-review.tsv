@@ -117,8 +117,8 @@
 363	182	37	39	1	
 377	197	8	8	1	
 358	174	37	18	1	
-435	183	250	20	0	Leak sensor
-435	207	250	16	0	After Add, hold Boot on the sensor 3 s.
+435	175	250	20	0	Leak sensor
+435	199	250	31	0	After Add, open the cover and hold USR for 3 s.
 326	258	372	19	0	Check and add
 326	277	372	38	1	
 326	286	27	19	0	Kind

@@ -44,11 +44,11 @@
 288	208	47	20	0	Details
 284	242	712	161	1	
 301	267	59	21	0	Running
-919	268	60	20	0	v0.10.13
+919	268	60	20	0	v0.10.14
 301	312	38	21	0	State
 848	313	131	20	0	Installing an update
 301	357	104	21	0	Earlier version
-919	358	60	20	0	v0.10.12
+919	358	60	20	0	v0.10.13
 284	413	712	89	1	
 301	438	136	21	0	Automatic updates
 301	461	612	16	0	Installs at night (02:00-04:00) when the panel i...

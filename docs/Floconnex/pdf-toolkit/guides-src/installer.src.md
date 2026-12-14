@@ -449,17 +449,13 @@ The radio channel must be set first, with the Floconnex Installer app (section 6
 
 <img src={require("./img/fig/panel-add-waiting.png").default} width="320" alt="Waiting for a leak sensor." />
 
-*Figure @panel-add-waiting: Waiting for a leak sensor.* 1 = the panel's hint, and under it the time left.
+*Figure @panel-add-waiting: Waiting for a leak sensor.* 1 = the panel's hint (open the cover, hold **USR** for 3 seconds), and under it the time left.
 
-<img src={require("./img/fig/panel-add-waiting-meter.png").default} width="320" alt="Waiting for a meter sensor." />
+<img src={require("./img/fig/panel-add-waiting-valve.png").default} width="320" alt="Waiting for the main water valve." />
 
-*Figure @panel-add-waiting-meter: Waiting for a meter sensor.* 1 = the panel's hint.
+*Figure @panel-add-waiting-valve: Waiting for the main water valve.* 1 = the panel's hint: a new valve joins by itself, a valve used before needs the **OFF** steps.
 
-<div class="callout-warning">
-
-**Important:** Panel software 0.10.13 still shows older hints here. On a **leak sensor** it says *Hold Boot*: hold **USR** for 3 seconds instead (cover open), as on the meters. A **new main water valve** connects by itself within about a minute; a valve **used on a panel before**: set it to OFF (0 %), then touch and hold its **OFF** button for 1 second and let go, twice.
-
-</div>
+The meters show the same hint as the leak sensor: open the cover and hold **USR** for 3 seconds.
 
 10. **Tap Done** when the panel shows that the device **is added** (*Its first message arrived*), then **close the sensor's cover**. **Add another** starts again at step 4.
 
@@ -640,7 +636,7 @@ About 10 minutes. Keep the panel plugged in. The panel can also update itself at
 
 ![The new version is on trial.](img/fig/panel-about-trial.png)
 
-*Figure @about-trial: On trial.* 1 = *v0.10.13 is on trial*. 2 = **Keep this version**. 3 = **Earlier version**. 4 = **Roll back to v…**.
+*Figure @about-trial: On trial.* 1 = *v0.10.14 is on trial*. 2 = **Keep this version**. 3 = **Earlier version**. 4 = **Roll back to v…**.
 
 The household sees the same update in the Floconnex app.
 
@@ -648,7 +644,7 @@ The household sees the same update in the Floconnex app.
 
 | What you see | What to do |
 |---|---|
-| **The update to v… failed** · *The download stopped part way: check the network. v0.10.13 is still running.* | Check the Wi-Fi, then tap **Try again**. |
+| **The update to v… failed** · *The download stopped part way: check the network. v0.10.14 is still running.* | Check the Wi-Fi, then tap **Try again**. |
 | **Could not check for updates** · *The update server cannot be reached: check the network.* | Check the Wi-Fi, then tap **Try again**. |
 | **The update to v… failed** · *The download was damaged.* or *The new version could not be written.* | Tap **Try again**. If it fails again, contact support. |
 | The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |

@@ -187,7 +187,7 @@ marks = [[420, 280, 1], [92, 322, 2]]
 crop = [40, 180, 984, 420]
 frame = "card"
 
-# ---- Wall panel, software 0.10.13, from the simulator (sim_shots.py, neutral sample data) ----------------
+# ---- Wall panel, software 0.10.14, from the simulator (sim_shots.py, neutral sample data) ----------------
 # Callouts by on-screen text: ["Next", n, options] (annotate.py resolve_marks, layouts/<shot>.tsv).
 [[figure]]
 src = "lcd/sim-setup-welcome.png"
@@ -347,19 +347,19 @@ marks = [["Name", 1], ["Room", 2], ["Next", 3]]
 src = "lcd/sim-add-review.png"
 out = "panel-add-review.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["After Add, hold Boot", 1, "~text"], ["Check and add", 2], ["Add device", 3]]
+marks = [["After Add, open the cover", 1, "~text"], ["Check and add", 2], ["Add device", 3]]
 
 [[figure]]
 src = "lcd/sim-add-waiting.png"
 out = "panel-add-waiting.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Hold Boot on the sensor", 1, "~"]]
+marks = [["Open the cover and hold USR", 1, "~"]]
 
 [[figure]]
-src = "lcd/sim-add-waiting-meter.png"
-out = "panel-add-waiting-meter.png"
+src = "lcd/sim-add-waiting-valve.png"
+out = "panel-add-waiting-valve.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Hold USR on the meter", 1, "~"]]
+marks = [["A new valve joins", 1, "~"]]
 
 [[figure]]
 src = "lcd/sim-add-joined.png"
@@ -426,7 +426,7 @@ frame = "card"
 src = "lcd/sim-about-trial.png"
 out = "panel-about-trial.png"
 blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
-marks = [[304, 108, 1], ["Keep this version", 2], ["Earlier version", 3, "right"], ["Roll back to v0.10.12", 4]]
+marks = [[304, 108, 1], ["Keep this version", 2], ["Earlier version", 3, "right"], ["Roll back to v0.10.13", 4]]
 crop = [284, 86, 992, 545]
 frame = "card"
 
