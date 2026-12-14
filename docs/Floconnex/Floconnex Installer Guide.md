@@ -714,7 +714,7 @@ About 10 minutes, with the household.
 | Home shows **Battery almost empty** | A leak sensor or the valve is at 10 % or less. Replace the battery now. Meters never show this message. |
 | The valve stays on **Closing…** | Normal for up to 15 minutes. After 20 minutes the panel shows **Valve not changed**: check the valve has power. |
 
-**Contact Floconnex support** (details on the back of this guide). Give the **Panel ID** (**Settings › Installer access**), what you see, and a photo of the panel.
+**Contact your Floconnex contact person.** Give the **Panel ID** (**Settings › Installer access**), what you see, and a photo of the panel.
 
 # Appendix A: Battery levels
 
