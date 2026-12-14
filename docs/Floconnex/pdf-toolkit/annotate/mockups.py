@@ -123,7 +123,7 @@ def placement():
 
 def shot_list():
     shots = [("Kit contents", "All items on a white table, top view, labels readable", "TBC-01"),
-             ("Leak sensor: label + Boot", "45° view, Boot button circled, address label readable", "TBC-29"),
+             ("Leak sensor: cover open, USR", "45° view, USR button circled, address label readable", "TBC-29"),
              ("Water meter sensor: label + USR", "Same framing as the leak sensor", "TBC-29"),
              ("Energy meter sensor: label + USR", "Same framing; the LED window visible", "TBC-29"),
              ("Main water valve: OFF button", "Front view, the OFF button circled", "TBC-29"),
@@ -171,12 +171,12 @@ def device_lineup(img_dir):
         a = Image.open(img_dir / "art" / (art + ".png")).convert("RGBA").resize((210, 210), Image.LANCZOS)
         im.paste(a, (x + (cw - 210) // 2, 50), a)
         d.text((x + cw // 2, 300), name, font=f(34, "Bold"), fill=INK, anchor="mm")
-        chip = "Connect: hold %s 3 s" % button if button else "New: wait 1 minute"
+        chip = "Open cover · press USR" if button else "New: wait 1 minute"
         size = 26
         tw = d.textlength(chip, font=f(size, "Bold"))
         d.rounded_rectangle([x + cw // 2 - tw / 2 - 22, 345, x + cw // 2 + tw / 2 + 22, 405], 30, fill=NAVY)
         d.text((x + cw // 2, 375), chip, font=f(size, "Bold"), fill=WHITE, anchor="mm")
-        d.text((x + cw // 2, 440), "Press USR once: sends now" if button else "Used before: OFF (0 %), hold OFF 1 s twice", font=f(24, "SemiBold") if button else f(19, "SemiBold"), fill=NAVY, anchor="mm")
+        d.text((x + cw // 2, 440), "Close the cover when added" if button else "Used before: OFF (0 %), hold OFF 1 s twice", font=f(24, "SemiBold") if button else f(19, "SemiBold"), fill=NAVY, anchor="mm")
         if not button:
             d.text((x + cw // 2, 474), "Reports by itself:", font=f(24), fill=MUTED, anchor="mm")
         if button:
