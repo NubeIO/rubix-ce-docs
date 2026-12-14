@@ -160,13 +160,26 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 *Figure @settings: Settings.* 1 = **Account**. 2 = **System configuration**: your devices and their batteries. 3 = **About this panel**: version and updates. 4 = swipe up here.
 
-Further down are **Time & location**, **Wi-Fi** and **Installer access** (for your installer). The full map is in *Appendix B*.
+Further down are **Time & location**, **Wi-Fi**, **Remote support** (section 6.4) and **Installer access** (for your installer). The full map is in *Appendix B*.
 
 <div class="callout-danger">
 
 **Warning:** Do not use **Factory reset** unless support asks you to. It erases the Wi-Fi and every sensor and valve. Until they are added again, the panel raises no leak alert.
 
 </div>
+
+## 6.4 Remote support
+
+Floconnex support can look at your wall panel from afar to help you, but only when you allow it. Remote support is off until you turn it on.
+
+1. **Open Settings and swipe up to Remote support** (*Let Floconnex support see this screen, only with your OK*).
+2. **Turn the switch on and tap Get a code.** Read the code to support. A code works once and only for a short time; **New code** gets another one.
+3. **Answer on the panel.** When support connects, the panel shows **Support is asking**: *Let support see this screen?* (they only watch) or *Let support see and use this screen?* (they can also press buttons). Tap **Allow** or **Deny**. If you do not answer in time, the request is declined.
+4. **While support is connected**, a banner at the top of the screen shows who is connected and the time left, for example *Support · … · 14:52 left*. The session ends by itself when that time runs out. Tap **End** on the banner to stop it at any time.
+
+**What support can never do:** see or type a PIN or a password. While the lock PIN, a PIN pad or the Wi-Fi password is on the screen, support's view pauses (*paused while a password is on screen*) and their taps are refused; your own finger works as usual. Support also cannot close or open the main water valve, acknowledge a leak alarm or factory reset the panel.
+
+If the panel says *This panel has no support service. Ask your installer.*, ask your installer.
 
 # 7. When there is a leak
 

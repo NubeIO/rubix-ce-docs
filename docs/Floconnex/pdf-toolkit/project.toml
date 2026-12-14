@@ -43,6 +43,7 @@ image_pairs     = []
 # cropped app parts (card frame, not a phone): a small picture (~77 mm on A4), never a squat "phone"
 "inst-find-gateway" = "small"
 "inst-add-kind"     = "small"
+"inst-name-panel"   = "small"
 
 [[guides]]
 file        = "Floconnex Installer Guide.md"

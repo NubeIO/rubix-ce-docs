@@ -59,17 +59,20 @@ while the files are `.PNG` (commit 44fc750). Fix the case or the build stops on 
 - **Support contact:** PoC, so no email or phone (operator 12-14): the guides send households to their installer and
   installers to their Floconnex contact person. Add a support block in `pdf-toolkit/project.toml` `contact` before a
   production release. Every decision is approved and applied (`lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md`).
-- **Firmware wording:** the panel's add-device waiting hint for the valve still says "Hold USR on the valve"; the right
-  steps are OFF (0 %), hold OFF 1 s, twice. When the firmware text changes, re-shoot `sim-add-waiting-valve` and drop
-  the warning box in Installer §7.2 step 9.
+- **Leak sensor radio reset (Boot 10 s or USR 10 s?):** the troubleshooting row in Installer §6.2 / §7.2 keeps the
+  operator's "Boot" wording; open question, `lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md` item 10.
+- **Remote support pictures:** User §6.4 is text only. The simulator cannot draw the Settings row, the consent sheet or
+  the banner without a support relay; take them from a real 0.10.14 panel (`os shot`) in a support session.
+- **Raw shots are published too:** `sim_shots.py` blurs / masks every raw with its figure's `blurs` / `masks`
+  (figures.toml, coordinates only). A new figure with a QR, Panel ID or password needs coordinate blurs, not text ones.
 - **Photos:** the shot list (`img/fig/photo-shot-list.png`) for the kit, each device with its button, and the fitted
   sensors. Until then the guides use the device art from the apps.
-- **About this panel** pictures are simulator crops; a real 0.10.13 panel `os shot` can replace them.
+- **About this panel** pictures are simulator crops (0.10.14); a real panel `os shot` can replace them.
 - The repo is **public** (GitHub Pages deploys on a version tag from `master`). Merge and tag only when the PO approves.
 
 ## Sources of truth used
 
-Panel firmware `NubeIO/allianz-dashboard-lcd-firmware` (main 213247cc = 0.10.13 with the #517 customer wording, SDK 2306561f, simulator `lcd-os-sim`), Floconnex app
-`NubeIO/allianz-home-app` (main 7f6cbf1e), Floconnex Installer `NubeIO/allianz-installer-app` (main baa2ccf2), tester kit
+Panel firmware `NubeIO/allianz-dashboard-lcd-firmware` (1e4ca3b6 = 0.10.14, SDK 612c9353, simulator `lcd-os-sim`), Floconnex app
+`NubeIO/allianz-home-app` (main 7f6cbf1e), Floconnex Installer `NubeIO/allianz-installer-app` (main 07b13f9, pictures I01-I12 + I03b + I05c on the AVD with Demo data), tester kit
 v10.11 docs (first run, installer QR, OTA guide). Product wording bugs found while writing go to the product teams to be fixed
 first; the guides then follow the fixed wording.
