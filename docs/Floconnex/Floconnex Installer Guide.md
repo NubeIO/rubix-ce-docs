@@ -43,13 +43,13 @@ If something is missing, contact support before you start.
 
 The sensors and the valve talk to the panel by radio (LoRa). Each one has a **label with a QR code**. The **LoRa address** is printed under the QR code: 8 characters, digits 0 to 9 and letters A to F, such as `A1C0B2D3`. You type or scan it when you add the device.
 
-The sensors' buttons are **inside the cover**. To **connect** a sensor to the panel, open its cover, press **USR**, and close the cover again once the panel shows the sensor as added. After that, a sensor reports by itself; nobody needs to open it. The main water valve has its own steps (table).
+The sensors' buttons are **inside the cover**. To **connect** a sensor to the panel, open its cover and **hold USR for 3 seconds** (not a short press). The sensor then searches the radio channels until it finds the panel. Close the cover again once the panel shows the sensor as added. After that, a sensor reports by itself about every 2 minutes; nobody needs to open it. The main water valve has its own steps (table).
 
 | Device | Where it goes | To connect it | Reports by itself |
 |---|---|---|---|
-| **Leak sensor** | Flat on the floor, where water would collect. | Open the cover, press **USR**, close the cover. | About every 2 minutes, and at once when it gets wet or dry. |
-| **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Open the cover, press **USR**, close the cover. | About every 2 minutes. |
-| **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Open the cover, press **USR**, close the cover. | About every 2 minutes. |
+| **Leak sensor** | Flat on the floor, where water would collect. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes, and at once when it gets wet or dry. |
+| **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes. |
+| **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes. |
 | **Main water valve** | On the main water pipe. A licensed plumber fits it. | New valve: it wakes about every minute and connects by itself; just wait. Valve used on a panel before: set it to OFF (0 %), then hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
 
 ![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
@@ -317,7 +317,7 @@ About 2 minutes per device. Wake each device as you add it.
 A panel takes up to **12 devices**, of which **4 valves**. Add each device with the device in your hand, its battery in, close to the panel. Fit it in its place afterwards (section 9).
 
 1. **On the LoRa tab, tap Add** (Figure 22, 1).
-2. **Make the device answer** (section 1.1): on a sensor, open the cover and press **USR**; a new valve answers by itself within about a minute, a valve used before needs the **OFF** steps. **Then tap the device under Heard by the panel.** Not listed after a few seconds? Tap **Add device** and type the address.
+2. **Make the device answer** (section 1.1): on a sensor, open the cover and hold **USR** for 3 seconds; a new valve answers by itself within about a minute, a valve used before needs the **OFF** steps. **Then tap the device under Heard by the panel.** Not listed after a few seconds? Tap **Add device** and type the address.
 
 <img src={require("./img/fig/inst-add-which.png").default} width="240" alt="Which device?" />
 
@@ -341,7 +341,7 @@ A panel takes up to **12 devices**, of which **4 valves**. Add each device with 
 
 *Figure 27: Review and add.* 1 = address, kind and name. 2 = **Add to panel**.
 
-6. **Make the device answer again:** press **USR** again (cover open), or on a valve wait about a minute (a valve used before: repeat the **OFF** steps). You can tap **Continue in the background** and add the next device.
+6. **Make the device answer again:** hold **USR** for 3 seconds again (cover open), or on a valve wait about a minute (a valve used before: repeat the **OFF** steps). You can tap **Continue in the background** and add the next device.
 
 <img src={require("./img/fig/inst-add-waiting.png").default} width="240" alt="Waiting for the device." />
 
@@ -359,8 +359,8 @@ Repeat steps 1 to 7 for every device.
 
 | What you see | What to do |
 |---|---|
-| The device is not under **Heard by the panel** | Check the battery is in and the channel is set (section 6.1). Open the cover and press **USR**, close to the panel. Or type the address. |
-| The device never reports | Open the cover and press **USR** again. A sensor also reports by itself about every 2 minutes, a valve about every 15 minutes. |
+| The device is not under **Heard by the panel** | Check the battery is in and the channel is set (section 6.1). Open the cover and hold **USR** for 3 seconds, close to the panel. Or type the address. |
+| The device never reports | Open the cover and hold **USR** for 3 seconds again. A sensor also reports by itself about every 2 minutes, a valve about every 15 minutes. |
 | The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** open the cover, hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 | *Panel is full. Remove a device to add another.* | The panel has 12 devices. Remove one first (section 7.3). |
 | *N of 4 valves on this panel. Remove a valve to add another.* | The panel has 4 valves. Remove one first. |
@@ -457,7 +457,7 @@ The radio channel must be set first, with the Floconnex Installer app (section 6
 
 <div class="callout-warning">
 
-**Important:** Panel software 0.10.13 still shows older hints here (*Hold Boot* or *Hold USR … for 3 s*). Do this instead: on a **sensor**, open the cover and press **USR**. A **new main water valve** connects by itself within about a minute; a valve **used on a panel before**: set it to OFF (0 %), then touch and hold its **OFF** button for 1 second and let go, twice.
+**Important:** Panel software 0.10.13 still shows older hints here. On a **leak sensor** it says *Hold Boot*: hold **USR** for 3 seconds instead (cover open), as on the meters. A **new main water valve** connects by itself within about a minute; a valve **used on a panel before**: set it to OFF (0 %), then touch and hold its **OFF** button for 1 second and let go, twice.
 
 </div>
 
@@ -475,7 +475,7 @@ The panel asks what to do. The device is already saved.
 
 *Figure 43: No message yet.* 1 = *No message from … yet*. 2 = **Keep waiting**. 3 = **Remove**. 4 = **Keep in list**.
 
-- **Keep waiting:** press **USR** again (cover open), then wait.
+- **Keep waiting:** hold **USR** for 3 seconds again (cover open), then wait.
 - **Keep in list:** the device stays in the list and joins when its first message arrives. A sensor reports by itself about every 2 minutes, a valve about every 15 minutes.
 - **Remove:** cancels this device.
 
@@ -487,7 +487,7 @@ The panel asks what to do. The device is already saved.
 | *A device with this address is already added* | The device is already in the list. |
 | *Not a LoRa address of this gateway (xxC0xxxx)* | Check the address on the label. This device does not belong to this kind of panel: contact support. |
 | *Only 0-9 and A-F* | The address uses only the digits 0 to 9 and the letters A to F. |
-| *Waiting for its first message* in the list | The device was added but has not reported. Check its battery and distance, then open the cover and press **USR** again. |
+| *Waiting for its first message* in the list | The device was added but has not reported. Check its battery and distance, then open the cover and hold **USR** for 3 seconds again. |
 | The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** open the cover, hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 
 <img src={require("./img/fig/panel-add-failed.png").default} width="320" alt="The panel could not add it." />
