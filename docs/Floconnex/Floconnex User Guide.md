@@ -6,7 +6,7 @@ sidebar_position: 2
 
 Floconnex watches your home's water and energy and tells you at once when water escapes. This guide shows you how to set up the Floconnex app and use your kit every day. The numbers on each picture match the numbers in the steps.
 
-You need one app: **Floconnex**. Inside the app and on the wall panel it is called **Floconnex Home**. Your installer uses a different app, *Floconnex Installer*; you do not need it.
+You need one app: **Floconnex**. Its own screens call it **Floconnex Home**. Your installer uses a different app, *Floconnex Installer*; you do not need it.
 
 If your kit is not installed yet, start with the *Floconnex Installer Guide*.
 
@@ -123,7 +123,7 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 *Figure 9: Linked.* 1 = your home's name. 2 = **Open dashboard**.
 
-**If something goes wrong**
+#### If something goes wrong
 
 | What you see | What to do |
 |---|---|
@@ -133,11 +133,6 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 | *This panel already belongs to a home.* | Its owner must unlink it first. |
 | *Only the home owner can link a panel.* | Ask the owner to link it. |
 
-<div class="callout-info">
-
-**Note:** Software 0.10.11 only: **Settings** keeps showing *This panel is not linked yet* until the panel restarts. Version 0.10.12 fixes this and arrives by software update.
-
-</div>
 
 # 6. Use the wall panel
 
@@ -176,7 +171,7 @@ Further down are **Time & location**, **Wi-Fi** and **Installer access** (for yo
 
 # 7. When there is a leak
 
-Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless your installer turned on automatic closing.
+Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless your installer turned on **Close valve on leak**.
 
 1. **Close the valve.** In the app, hold **Hold to close water valve** for 1 second. On the panel, tap **View water**, then **Close valve**.
 
@@ -209,20 +204,26 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 ## 8.1 On the wall panel
 
-1. **Open Water and tap Close valve** (Figure 11, 3).
-2. **Tap Close valve** to confirm.
+1. **On Home, tap the Water tile.** The **Main water valve** card shows **Open** or **Closed**.
+2. **Tap Close valve** (Figure 11, 3). The panel asks to confirm.
 
 ![Confirm closing the valve.](img/fig/panel-valve-confirm.png)
 
-*Figure 16: Water valve.* 1 = the valve now. 2 = **Close valve**. 3 = **Cancel**.
+*Figure 16: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
-3. **Wait for Closed, then tap Done.** The valve confirms when it has closed.
+3. **Tap Close valve.** The card shows **Closing…** until the valve answers. This can take up to 15 minutes (see the note in section 8.2). You can leave the page meanwhile.
+
+![The valve is closing.](img/fig/panel-valve-closing.png)
+
+*Figure 17: Closing.* 1 = **Closing…**.
+
+4. **The card shows Closed** when the valve has closed.
 
 ![The valve is closed.](img/fig/panel-valve-closed.png)
 
-*Figure 17: Closed.* 1 = **Closed**. 2 = *Valve closed, confirmed by the valve*. 3 = **Done**.
+*Figure 18: Closed.* 1 = **Closed**. 2 = **Open valve**.
 
-To open it, tap **Open valve** on the same page.
+To open it again, tap **Open valve** and confirm.
 
 ## 8.2 In the app
 
@@ -230,13 +231,13 @@ To open it, tap **Open valve** on the same page.
 
 <img src={require("./img/fig/app-home.png").default} width="240" alt="The app's Home tab." />
 
-*Figure 18: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
+*Figure 19: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
 2. **Tap Close valve** to confirm. To open it again, tap **Open**.
 
 <img src={require("./img/fig/app-close-valve.png").default} width="240" alt="Confirm in the app." />
 
-*Figure 19: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
+*Figure 20: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
 
 | Who | Can close | Can open |
 |---|---|---|
@@ -261,41 +262,48 @@ Up to 10 people can share a home. Owners can open and close the valve; Members c
 
 <img src={require("./img/fig/app-invite.png").default} width="240" alt="Add to this home." />
 
-*Figure 20: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
+*Figure 21: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
 
 # 10. Update the panel software
 
-About 10 minutes. Keep the panel plugged in. [UPDATED-IN-0.10.13: the About card is being redesigned; wording below is 0.10.12.]
+About 10 minutes. Keep the panel plugged in. The panel can also update itself at night (**Automatic updates**).
 
 **In the app:** when a new version is ready, **Settings › Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
 
 <img src={require("./img/fig/app-update.png").default} width="240" alt="Update available in the app." />
 
-*Figure 21: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
+*Figure 22: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
 
 **On the panel:**
 
-1. **Open Settings › About this panel** (Figure 12, 3).
-2. **Tap Check for updates, then Download and install.** The panel shows **Updating software. Do not unplug.** and a countdown. Then the screen turns off.
-
-![The update notice.](img/fig/panel-updating.png)
-
-*Figure 22: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+1. **Open Settings › About this panel** (Figure 12, 3). The top card says **Up to date**, or **Update v… is available**.
+2. **Tap Download and install.** (No update shown? Tap **Check for updates** first.)
 
 ![About this panel with an update.](img/fig/panel-about-update.png)
 
-*Figure 23: About this panel.* 1 = **Update … is available**. 2 = **Download and install**. 3 = **Automatic updates**. 4 = **Roll back**.
+*Figure 23: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
 
-3. **Wait 3 to 10 minutes.** The screen stays dark while the update installs. This is normal. The panel restarts by itself and shows **Confirmed** after about a minute.
+3. **Wait.** The card shows **Installing v…**, then the panel shows **Updating software. Do not unplug.** and the screen turns off for 3 to 10 minutes. This is normal. The panel restarts by itself.
 
-**If something goes wrong**
+![The update notice.](img/fig/panel-updating.png)
+
+*Figure 24: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+
+4. **Check the card.** For about a minute it says the new version is **on trial**; the panel keeps it by itself. Then it shows **Up to date**.
+
+![Up to date.](img/fig/panel-about-uptodate.png)
+
+*Figure 25: Up to date.* 1 = **Up to date**. 2 = **Check for updates**. 3 = **Running**: the version on your panel. 4 = **Automatic updates**: installs at night when the panel is idle.
+
+#### If something goes wrong
 
 | What you see | What to do |
 |---|---|
-| **The update to v0.10.13 failed** and a reason, for example *The download stopped part way: check the network.* | Check the Wi-Fi, then tap **Try again**. Your panel keeps the version it had. |
+| **The update to v… failed** and a reason, for example *The download stopped part way: check the network.* | Check the Wi-Fi, then tap **Try again**. Your panel keeps the version it had. |
+| **Could not check for updates** | Check the Wi-Fi, then tap **Try again**. |
 | The power went off during the update | Nothing is lost. The panel starts on the old version. Update again. |
 
-**Roll back** in **About this panel** returns to the earlier version. Use it only if support asks you to.
+**Roll back to v…** in **About this panel** returns to the earlier version. Use it only if support asks you to.
 
 # 11. If the panel loses Wi-Fi
 
@@ -303,7 +311,7 @@ The panel keeps protecting your home without Wi-Fi: leak detection, the alert on
 
 ![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
 
-*Figure 24: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
+*Figure 26: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|
@@ -319,11 +327,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 ![A battery is low.](img/fig/panel-battery-low.png)
 
-*Figure 25: Battery low.* 1 = the device and its battery.
+*Figure 27: Battery low.* 1 = the device and its battery.
 
 ![A battery is almost empty.](img/fig/panel-battery-critical.png)
 
-*Figure 26: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+*Figure 28: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
 
 | Battery | What you see | What to do |
 |---|---|---|
@@ -331,6 +339,10 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 | 10 % or less, leak sensor or valve | **Battery almost empty** · *Replace it now*. | Replace it now. |
 
 The message goes away when the battery reports more than 20 % again. Every battery is listed in **Settings › System configuration**, under **All water devices**. The full table is in *Appendix A*.
+
+## 12.1 Devices in the app
+
+**Settings › Devices** in the app shows each sensor and the valve as **Online** or **Offline**, the same as the panel. Just added a device? Give it up to 5 minutes. If it still shows **Offline**, check the panel: **Settings › System configuration › Water › All water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
 
 # 13. Look after your kit
 
@@ -376,7 +388,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
-*Figure 27: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
+*Figure 29: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest.
 
 *Last reviewed 2026-12-12.*
 
@@ -385,7 +397,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Term | Meaning |
 |---|---|
 | Wall panel | The touch screen on the wall. It runs your home's protection. |
-| Floconnex app | Your phone app. Shown as *Floconnex Home* inside the app and on the panel. |
+| Floconnex app | Your phone app. Its own screens call it *Floconnex Home*. |
 | Home, household | Your home, and the people who share it in the app. |
 | Owner, Member | The owner set up the home. Members can see it and close the valve. |
 | Leak sensor | A disc on the floor that detects water. |

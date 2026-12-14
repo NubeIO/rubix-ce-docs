@@ -4,15 +4,21 @@ sim_shots.py: capture the wall-panel pictures of the Floconnex guides from the
 firmware simulator (allianz-dashboard-lcd-firmware, `lcd-os-sim`).
 
 The simulator draws the same generated screens as the panel and writes the
-frame (RGB565, 1024 x 600) with --shot. Each entry below is one picture:
-the screen, the simulator state (ALZ_SIM_STATE) and, where the control sits
-low on a scrolling page, the part to scroll into view (ALZ_SIM_SCROLL_TO).
+frame (RGB565, 1024 x 600) with --shot. Each entry below is one picture.
 
-Build the simulator first (firmware repo, see scripts/codegen-sim.py build()):
+Neutral data only: the simulator's sample names are replaced by
+sim-neutral-data.sh (next to this file; run it on the firmware checkout
+before building): the owner "Sample User", the device address A1C0B2D3, the
+Panel ID lcd-a0b1c2d3e4f5, "Main water valve", "Water meter". The Wi-Fi name is
+Home-WiFi (ALZ_SIM_SSID). Every shot is checked: its on-screen texts must hold
+only the sample data (leaks()).
+
+Build the simulator first (firmware repo, firmware/):
+    <this folder>/sim-neutral-data.sh $PWD
     cmake -S sdk/firmware/sim -B build-sim-alz -DLCD_PROJECT_DIR=$PWD \
           -DLCD_PRODUCT_DIR=$PWD/vendor/nube/allianz/product -DLCD_SIM_PRODUCT_CODEGEN=ON -DALZ_SIM_DEMO_DATA=1 \
           -DCMAKE_C_FLAGS="-DLV_USE_QRCODE=1 -DLV_USE_RLE=1 -DLV_BIN_DECODER_RAM_LOAD=1" (same CXX flags)
-    cmake --build build-sim-alz -j8
+    cmake --build build-sim-alz -j8 --target lcd-os-sim
 
 Usage:
     sim_shots.py SIM_BINARY OUT_DIR [name ...]
@@ -21,43 +27,123 @@ import os
 import struct
 import subprocess
 import sys
+import time
 
 from PIL import Image
 
 W, H = 1024, 600
+import re
 
-# name: (screen, state, scroll-to part, extra env)
+# Every shot's on-screen texts must hold only the neutral sample data. Rules, not a list of real names:
+# - a Panel ID other than the sample one, a device address other than the sample one;
+# - the simulator's own test names; an add flow stopped at the address step.
+FORBIDDEN = ("TestLeak", "BenchFake", "Sim water meter", "Valve Test", "MainValve", "Not a LoRa address")
+SAMPLE_PANEL = "lcd-a0b1c2d3e4f5"
+SAMPLE_ADDRESS = re.compile(r"A1C0B2D[0-9A-F]|B4C0D5E6")   # listed sample devices (+ row) | the one the add flow adds
+
+
+LAYOUT = re.compile(r"OS\|layout .* x=(?P<x>-?\d+) y=(?P<y>-?\d+) w=(?P<w>\d+) h=(?P<h>\d+) .* bw=(?P<bw>\d+) .* "
+                    r"bg=[0-9a-f]+/(?P<bga>\d+) .* paint=(?P<paint>[01]) .*txt='(?P<txt>.*)'$")
+
+
+def redact(boxes):
+    """The label under a "Password" label holds the value (a dev image shows its default): never keep it in a layout."""
+    out = list(boxes)
+    for i, b in enumerate(out):
+        if b.split("\t")[5] == "Password":
+            for j in range(i + 1, min(i + 4, len(out))):
+                f = out[j].split("\t")
+                if f[5] and f[5] not in ("Default", "Set by installer"):
+                    out[j] = "\t".join(f[:5] + ["[hidden]"])
+                    break
+    return out
+
+
+def leaks(texts):
+    bad = [w for w in FORBIDDEN if any(w in t for t in texts)]
+    for t in texts:
+        bad += [m for m in re.findall(r"lcd-[0-9a-f]{12}", t) if m != SAMPLE_PANEL]
+        bad += [m for m in re.findall(r"\b[0-9A-F]{2}C0[0-9A-F]{4}\b", t) if not SAMPLE_ADDRESS.fullmatch(m)]
+    return sorted(set(bad))
+
+BASE_ENV = {"ALZ_SIM_SSID": "Home-WiFi", "SIM_FIXED_EPOCH": "1796778000", "SDL_VIDEODRIVER": "offscreen",
+            "SDL_RENDER_DRIVER": "software"}
+
+
+def app(screen, state="", **env):
+    """A product page (alz_<screen>_gen) in a simulator state."""
+    return (["--open", "alz_%s_gen" % screen, "/"], dict(env, ALZ_SIM_STATE=state))
+
+
+def about(store, *args, **env):
+    """Settings > About this panel in a software-update state (SDK SimUpdateOps). Running v0.10.13, earlier v0.10.12;
+    the simulator always offers v0.11.0. The simulator draws the generic About page (its side menu is not the
+    Floconnex one): figures.toml crops the update card only."""
+    e = {"LCD_SIM_OTA_STORE": store, "LCD_SIM_OTA_VERSION": "0.10.13", "LCD_SIM_OTA_OTHER": "0.10.12"}
+    e.update(env)
+    return (["--open", "settings", "/about", "--settle", "2500"] + list(args), e)
+
+
+ADD = dict(ALZ_SIM_DEVICES="3")
 SHOTS = {
-    "sim-setup-welcome":     ("setup_welcome", "", "", {}),
-    "sim-setup-wifi-list":   ("setup_wifi", "wifi-list", "", {}),
-    "sim-setup-wifi-chosen": ("setup_wifi", "wifi-chosen", "", {}),
-    "sim-setup-wifi-joined": ("setup_wifi", "wifi-joined", "", {}),
-    "sim-setup-zone":        ("setup_zone", "", "", {}),
-    "sim-setup-zone-picker": ("setup_zone", "zone-picker", "", {}),
-    "sim-link-app":          ("link_app", "link-online", "", {}),
-    "sim-link-setup":        ("link_app", "link-online", "", {"ALZ_SIM_SETUP": "1"}),
-    "sim-linked":            ("linked", "linked-named", "", {}),
-    "sim-setup-ready-freq":  ("setup_ready", "ready-prov", "", {}),
-    "sim-setup-lock":        ("setup_lock", "boot-unprov", "", {}),
-    "sim-home":              ("home", "", "", {}),
-    "sim-home-battery-low":  ("home", "banner-battery-low", "", {}),
-    "sim-home-battery-crit": ("home", "banner-battery-critical", "", {}),
-    "sim-settings-top":      ("settings", "linked-named", "", {}),
-    "sim-settings-installer":("settings", "linked-named", "row_installer_qr", {}),
-    "sim-installer-qr":      ("installer_qr", "iqr-default", "", {}),
-    "sim-installer-qr-set":  ("installer_qr", "iqr-stored", "", {}),
-    "sim-installer-qr-setup":("installer_qr", "iqr-setup-default", "", {}),
-    "sim-systemconfig":      ("systemconfig", "", "", {}),
-    "sim-water-details":     ("systemconfig", "device-details-water", "", {"ALZ_SIM_DETAILS_LIVE": "1", "ALZ_SIM_VALVES": "1", "ALZ_SIM_DEVICES": "3"}),
-    "sim-water-devices":     ("systemconfig", "device-devices", "", {"ALZ_SIM_DEVICES": "3"}),
-    "sim-leak-protection":   ("systemconfig", "device-leak", "", {"ALZ_SIM_VALVES": "1", "ALZ_SIM_LEAK_PROT": "on"}),
-    "sim-add-kind":          ("systemconfig", "device-add-kind", "", {}),
-    "sim-add-address":       ("systemconfig", "device-add-address", "", {}),
-    "sim-add-key":           ("systemconfig", "device-add-key", "", {}),
-    "sim-add-name":          ("systemconfig", "device-add-name", "", {}),
-    "sim-add-review":        ("systemconfig", "device-add-review", "", {}),
-    "sim-water":             ("water", "", "", {}),
-    "sim-factory-reset":     ("factory_reset", "reset-ready", "", {}),
+    # first run
+    "sim-setup-welcome":      app("setup_welcome"),
+    "sim-setup-wifi-list":    app("setup_wifi", "wifi-list"),
+    "sim-setup-wifi-chosen":  app("setup_wifi", "wifi-chosen"),
+    "sim-setup-wifi-keys":    app("setup_wifi", "wifi-bench-keys"),
+    "sim-setup-wifi-joined":  app("setup_wifi", "wifi-joined"),
+    "sim-setup-zone":         app("setup_zone"),
+    "sim-setup-zone-picker":  app("setup_zone", "zone-picker"),
+    "sim-link-setup":         app("link_app", "link-online", ALZ_SIM_SETUP="1"),
+    "sim-link-app":           app("link_app", "link-online"),
+    "sim-linked":             app("linked", "linked-named"),
+    "sim-setup-ready":        app("setup_ready", "ready-prov"),
+    "sim-setup-ready-freq":   app("setup_ready", "ready-freq"),
+    "sim-setup-lock":         app("setup_lock", "boot-unprov"),
+    # every day
+    "sim-home":               app("home", "", ALZ_SIM_HEADER="linked"),
+    "sim-home-battery-low":   app("home", "banner-battery-low", ALZ_SIM_HEADER="linked"),
+    "sim-home-battery-crit":  app("home", "banner-battery-critical", ALZ_SIM_HEADER="linked"),
+    "sim-water":              app("water", "valves-1", ALZ_SIM_HEADER="linked"),
+    "sim-valve-confirm":      app("water", "valves-1", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_SHEET="confirm"),
+    "sim-valve-closing":      app("water", "valves-1-busy", ALZ_SIM_HEADER="linked"),
+    "sim-valve-closed":       app("water", "valves-1-closed", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_MAIN="closed"),
+    # settings
+    "sim-settings-top":       app("settings", "linked-named"),
+    "sim-settings-installer": app("settings", "linked-named", ALZ_SIM_SCROLL_TO="row_installer_qr"),
+    "sim-settings-unlinked":  app("settings", "unlinked-panel"),
+    "sim-installer-qr-set":   app("installer_qr", "iqr-stored"),
+    "sim-installer-qr-setup": app("installer_qr", "iqr-setup-default"),
+    "sim-factory-reset":      app("factory_reset", "reset-ready"),
+    # system configuration, water devices
+    "sim-systemconfig":       app("systemconfig", "", **ADD),
+    "sim-water-details":      app("systemconfig", "device-details-water", ALZ_SIM_DETAILS_LIVE="1", ALZ_SIM_VALVES="1", **ADD),
+    "sim-water-devices":      app("systemconfig", "device-devices", **ADD),
+    "sim-device-edit":        app("systemconfig", "device-edit", **ADD),
+    "sim-device-remove":      app("systemconfig", "device-remove", **ADD),
+    "sim-leak-protection":    app("systemconfig", "device-leak", ALZ_SIM_VALVES="1", ALZ_SIM_LEAK_PROT="on", **ADD),
+    # add a LoRa device on the panel
+    "sim-add-frequency":      app("systemconfig", "device-add-frequency", ALZ_SIM_CHANNEL="fresh"),
+    "sim-add-kind":           app("systemconfig", "device-add-kind"),
+    "sim-add-address":        app("systemconfig", "device-add-address"),
+    "sim-add-key":            app("systemconfig", "device-add-key"),
+    "sim-add-name":           app("systemconfig", "device-add-name"),
+    "sim-add-review":         app("systemconfig", "device-add-review"),
+    "sim-add-waiting":        app("systemconfig", "device-add-waiting"),
+    "sim-add-waiting-meter":  app("systemconfig", "device-add-waiting", ALZ_SIM_KIND="1", ALZ_SIM_ADD_NAME="Water meter"),
+    "sim-add-waiting-valve":  app("systemconfig", "device-add-waiting", ALZ_SIM_KIND="2", ALZ_SIM_ADD_NAME="Main water valve"),
+    "sim-add-joined":         app("systemconfig", "device-add-joined"),
+    "sim-add-failed":         app("systemconfig", "device-add-failed"),
+    "sim-add-timeout":        app("systemconfig", "device-add-timeout"),
+    "sim-add-late":           app("systemconfig", "device-add-late"),
+    # software update (About this panel)
+    "sim-about-uptodate":     about("uptodate"),
+    "sim-about-available":    about("available"),
+    "sim-about-installing":   about("installing"),
+    "sim-about-check-failed": about("failed"),
+    "sim-about-install-failed": about("installfailed"),
+    "sim-about-trial":        about("updated", LCD_SIM_OTA="trial"),
+    "sim-about-rollback":     about("uptodate", "--click", "update_rollback"),
 }
 
 
@@ -70,19 +156,35 @@ def raw_to_png(raw, png):
 
 
 def shoot(sim, out, name):
-    screen, state, scroll, extra = SHOTS[name]
+    args, extra = SHOTS[name]
     raw = os.path.join(out, name + ".raw")
-    env = dict(os.environ, ALZ_SIM_STATE=state, **extra)
-    if scroll:
-        env["ALZ_SIM_SCROLL_TO"] = scroll
-        env["ALZ_SIM_TEXTS"] = "1"   # the scroll runs where the texts are printed (ActiveProductSim printTexts)
-    r = subprocess.run([sim, "--shot", raw, "--light", "--open", "alz_%s_gen" % screen, "/"], capture_output=True, text=True,
-                       timeout=120, cwd=os.path.dirname(sim), env=env)
+    env = dict(os.environ, **BASE_ENV)
+    env.update({k: v for k, v in extra.items() if v != ""})
+    env["ALZ_SIM_TEXTS"] = "1"   # the on-screen texts, for the FORBIDDEN check (and ALZ_SIM_SCROLL_TO runs there)
+    r = subprocess.run([sim, "--shot", raw, "--light", "--layout"] + args, capture_output=True, text=True, timeout=120,
+                       cwd=os.path.dirname(sim), env=env)
     if r.returncode != 0 or not os.path.exists(raw):
         print("  FAIL", name, "rc=%d" % r.returncode, (r.stderr or r.stdout)[-300:].replace("\n", " | "))
         return False
+    texts = [ln.split(" text=", 1)[1] for ln in r.stdout.splitlines() if ln.startswith("SIM|alz_text") and " text=" in ln]
+    open(os.path.join(out, name + ".txt"), "w").write("\n".join(texts) + "\n")
+    # the painted objects' boxes, for figures.toml marks by text (annotate.py): x, y, w, h, filled (a background or a
+    # border: a button, a card), text (empty for a box without text)
+    boxes = []
+    for ln in r.stdout.splitlines():
+        m = LAYOUT.match(ln)
+        if m and m["paint"] == "1":
+            filled = "1" if (m["bga"] != "0" or m["bw"] != "0") else "0"
+            boxes.append("\t".join((m["x"], m["y"], m["w"], m["h"], filled, m["txt"])))
+    boxes = [b.replace("\tNubeiO", "\tHome-WiFi") for b in redact(boxes)]   # the simulator's status bar: a site's Wi-Fi name
+    open(os.path.join(out, name + ".tsv"), "w").write("\n".join(boxes) + "\n")
+    texts += [b.split("\t", 5)[5] for b in boxes if b.split("\t", 5)[5]]   # the settings pages print no SIM|alz_text: check their labels too
+    bad = leaks(texts)
     raw_to_png(raw, os.path.join(out, name + ".png"))
     os.remove(raw)
+    if bad:
+        print("  BAD ", name, "shows", ", ".join(bad))
+        return False
     print("  ok  ", name)
     return True
 

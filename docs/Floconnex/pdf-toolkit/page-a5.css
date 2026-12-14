@@ -129,3 +129,7 @@
   --back-line-gap:        1.5mm;
   --toc-pad-top:            3mm;
 }
+
+/* Floconnex: width of a panel screenshot (floconnex-skin.css) */
+:root { --fig-panel: 92%; }
+:root { --img-dialog: 64mm; }   /* Floconnex: a cropped panel dialog (floconnex-skin.css) */
