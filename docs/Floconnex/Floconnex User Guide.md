@@ -40,7 +40,7 @@ If your kit is not installed yet, start with the *Floconnex Installer Guide*.
 
 # 2. Install the Floconnex app
 
-1. **Install Floconnex** from Google Play or the App Store: search for *Floconnex* [TBC-04: links and QR codes].
+1. **Install Floconnex** from Google Play or the App Store: search for *Floconnex*.
 
 # 3. Create your account
 
@@ -133,7 +133,6 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 | *This panel already belongs to a home.* | Its owner must unlink it first. |
 | *Only the home owner can link a panel.* | Ask the owner to link it. |
 
-
 # 6. Use the wall panel
 
 ## 6.1 Home
@@ -181,7 +180,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
-*Figure 14: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one [TBC-27]. 3 = **It's a false alarm**.
+*Figure 14: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one. 3 = **It's a false alarm**.
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
@@ -340,7 +339,7 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 | Battery | What you see | What to do |
 |---|---|---|
-| 20 % or less | The bar on Home names the device, for example *Water meter battery low (15 %)*. | Leak sensor: fit a new battery of the same type (printed inside the cover). Meter sensors and the valve: call your installer [TBC-21]. |
+| 20 % or less | The bar on Home names the device, for example *Water meter battery low (15 %)*. | Leak sensor: fit a new battery of the same type (printed inside the cover). Meter sensors and the valve: call your installer. |
 | 10 % or less, leak sensor or valve | **Battery almost empty** · *Replace it now*. | Replace it now. |
 
 The message goes away when the battery reports more than 20 % again. Every battery is listed in **Settings › System configuration**, under **All water devices**. The full table is in *Appendix A*.
@@ -358,7 +357,6 @@ The message goes away when the battery reports more than 20 % again. Every batte
 **Contact your installer first.** Then Floconnex support (details on the back of this guide). Give your home's name, what happened and when, and a photo of the panel screen.
 
 # Appendix A: Battery levels
-
 
 Each sensor and the valve reports its battery voltage. The panel shows it as a percent. **Low** is 20 % or less; **critical** is 10 % or less.
 
@@ -389,7 +387,6 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 *Last reviewed 2026-12-12.*
 
 # Appendix B: Settings map
-
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 

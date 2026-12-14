@@ -37,8 +37,6 @@ You use two apps. The **Floconnex Installer** app is for you, the installer. The
 | Leak sensors | Raise an alert when they get wet. |
 | Main water valve | Closes the water supply when told to. |
 
-> [Photo of the full kit contents: TBC-01]
-
 If something is missing, contact support before you start.
 
 ## 1.1 Know your devices
@@ -57,8 +55,6 @@ Each device has a **button** that makes it answer the panel at once. On the sens
 ![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
 
 *Figure 1: Your devices.* The button to hold for 3 seconds, and how often each device reports by itself.
-
-> [Photo of each device with its label and its button marked: TBC-29]
 
 <div class="callout-info">
 
@@ -88,7 +84,7 @@ Each device has a **button** that makes it answer the panel at once. On the sens
 About 2 minutes.
 
 1. **Choose a spot.** Indoors, at about 1.5 m, near a power point, out of direct sun, where the household passes often and a phone shows at least two Wi-Fi bars on the 2.4 GHz network. Not on or inside a metal box, not inside a cupboard.
-2. **Mount the panel on the wall, or stand it on a shelf** [TBC-03: mounting kit].
+2. **Mount the panel on the wall, or stand it on a shelf**.
 
 ![Where to put the panel.](img/fig/panel-placement.png)
 
@@ -260,7 +256,7 @@ The card also shows the username, `installer`. Leave the panel on this screen wh
 
 ## 5.3 Log in from the app
 
-1. **Install and open Floconnex Installer** from Google Play, with the invitation link Floconnex sends to your company [TBC-04: link]. It needs Android 9 or later. Allow the camera when asked.
+1. **Install and open Floconnex Installer** from Google Play, with the invitation link Floconnex sends to your company. It needs Android 9 or later. Allow the camera when asked.
 2. **Find your panel and tap Connect.** **Find your panel** lists the panels found on your network.
 
 ![Find your panel.](img/fig/inst-find-gateway.png)
@@ -549,8 +545,6 @@ About 20 minutes. Add each device first (section 6 or 7), then fit it where it b
 4. **Main water valve:** a licensed plumber fits it to the main water pipe. Then set it to OFF (0 %) and touch and hold its **OFF** button for 1 second, twice, so it reports at once. For a demonstration, stand it near the panel, not connected to a pipe.
 5. **Back at the panel, check that each device still reports** in its new place (section 10.1). Each one should show a signal of **Good** or **Fair**. **Weak**: move it closer, or away from metal.
 
-> [Photos: leak sensor on the floor, water meter sensor on the meter, energy meter sensor on the LED: TBC-06, TBC-07, TBC-08]
-
 <div class="callout-danger">
 
 **Warning:** Do not open or touch anything inside the electricity meter. The sensor only sits on the outside of the cover.
@@ -711,7 +705,6 @@ About 10 minutes, with the household.
 5. **Tell the household** whether the valve closes by itself on a leak (section 8), and what a battery message means.
 6. **Log out of the panel** in the Floconnex Installer app.
 
-
 # 14. More help
 
 | What you see | What to do |
@@ -724,7 +717,6 @@ About 10 minutes, with the household.
 **Contact Floconnex support** (details on the back of this guide). Give the **Panel ID** (**Settings › Installer access**), what you see, and a photo of the panel.
 
 # Appendix A: Battery levels
-
 
 Each sensor and the valve reports its battery voltage. The panel shows it as a percent. **Low** is 20 % or less; **critical** is 10 % or less. Home shows **Battery almost empty** only for a leak sensor or the valve.
 
@@ -755,7 +747,6 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 *Last reviewed 2026-12-12.*
 
 # Appendix B: Settings map
-
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-installer.png)
 
