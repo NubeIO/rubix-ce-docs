@@ -56,12 +56,15 @@ while the files are `.PNG` (commit 44fc750). Fix the case or the build stops on 
 
 ## Open items
 
-- **Operator / PO answers** for the `[TBC-nn]` markers: `lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md`
-  (installer password source, emergency number, support contact, photos of the devices and their Boot / USR buttons,
-  Wi-Fi bands, mounting, valve switch-on, radio distance, store links, hand-over code, batteries, trademark).
-- **About this panel** pictures are simulator shots cropped to the update card (the simulator draws the generic About page:
-  its side menu is not the Floconnex one). Replace with a real 0.10.13 panel `os shot` when a board is free.
-- The repo is **public** (GitHub Pages deploys on a version tag from `master`). Merge and tag only when the PO approves the content.
+- **TBC-10:** the real support email and phone number (back page, `pdf-toolkit/project.toml` `contact`). Every other
+  decision is approved and applied (`lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md`).
+- **Firmware wording:** the panel's add-device waiting hint for the valve still says "Hold USR on the valve"; the right
+  steps are OFF (0 %), hold OFF 1 s, twice. When the firmware text changes, re-shoot `sim-add-waiting-valve` and drop
+  the warning box in Installer §7.2 step 9.
+- **Photos:** the shot list (`img/fig/photo-shot-list.png`) for the kit, each device with its button, and the fitted
+  sensors. Until then the guides use the device art from the apps.
+- **About this panel** pictures are simulator crops; a real 0.10.13 panel `os shot` can replace them.
+- The repo is **public** (GitHub Pages deploys on a version tag from `master`). Merge and tag only when the PO approves.
 
 ## Sources of truth used
 
