@@ -43,18 +43,18 @@ If something is missing, contact support before you start.
 
 The sensors and the valve talk to the panel by radio (LoRa). Each one has a **label with a QR code**. The **LoRa address** is printed under the QR code: 8 characters, digits 0 to 9 and letters A to F, such as `A1C0B2D3`. You type or scan it when you add the device.
 
-Each device has a **button** that makes it answer the panel at once. On the sensors you **hold** it: press it, keep it pressed for **3 seconds**, then let go. A short press is not enough. The main water valve has its own steps (table).
+Each sensor has buttons for two jobs. To **connect** it to the panel (when you add it), you **hold** a button: press it, keep it pressed for **3 seconds**, then let go; a short press is not enough. To make it **send a reading now** (to check it), press **USR** once and let go. The main water valve has its own steps (table).
 
-| Device | Where it goes | To make it answer at once | Reports by itself |
+| Device | Where it goes | Buttons | Reports by itself |
 |---|---|---|---|
-| **Leak sensor** | Flat on the floor, where water would collect. | Hold **Boot** for 3 seconds. | When it gets wet or dry. |
-| **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Hold **USR** for 3 seconds. | About every 2 minutes. |
-| **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Hold **USR** for 3 seconds. | About every 2 minutes. |
-| **Main water valve** | On the main water pipe. A licensed plumber fits it. | Set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. | About every 15 minutes. A command waits for its next report. |
+| **Leak sensor** | Flat on the floor, where water would collect. | Connect: hold **Boot** 3 s. Send now: press **USR** once. | About every 2 minutes, and at once when it gets wet or dry. |
+| **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Connect: hold **USR** 3 s. Send now: press **USR** once. | About every 2 minutes. |
+| **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Connect: hold **USR** 3 s. Send now: press **USR** once. | About every 2 minutes. |
+| **Main water valve** | On the main water pipe. A licensed plumber fits it. | Connect: set it to OFF (0 %), then hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
 
 ![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
 
-*Figure @device-lineup: Your devices.* The button to hold for 3 seconds, and how often each device reports by itself.
+*Figure @device-lineup: Your devices.* How to connect each one, and how often it reports by itself.
 
 <div class="callout-info">
 
@@ -365,7 +365,7 @@ Repeat steps 1 to 7 for every device.
 | What you see | What to do |
 |---|---|
 | The device is not under **Heard by the panel** | Check the battery is in and the channel is set (section 6.1). Hold the button for the full 3 seconds, close to the panel. Or type the address. |
-| The device never reports | Hold the button 3 seconds again. A meter also reports by itself within about 2 minutes, a valve within about 15 minutes. |
+| The device never reports | Hold the button 3 seconds again. A sensor also reports by itself about every 2 minutes (press **USR** once to make it send now), a valve about every 15 minutes. |
 | The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 | *Panel is full. Remove a device to add another.* | The panel has 12 devices. Remove one first (section 7.3). |
 | *N of 4 valves on this panel. Remove a valve to add another.* | The panel has 4 valves. Remove one first. |
@@ -481,7 +481,7 @@ The panel asks what to do. The device is already saved.
 *Figure @add-timeout: No message yet.* 1 = *No message from … yet*. 2 = **Keep waiting**. 3 = **Remove**. 4 = **Keep in list**.
 
 - **Keep waiting:** hold the button 3 seconds again, then wait.
-- **Keep in list:** the device stays in the list and joins when its first message arrives. A meter reports by itself within about 2 minutes, a valve within about 15 minutes.
+- **Keep in list:** the device stays in the list and joins when its first message arrives. A sensor reports by itself about every 2 minutes, a valve about every 15 minutes.
 - **Remove:** cancels this device.
 
 #### If something goes wrong
