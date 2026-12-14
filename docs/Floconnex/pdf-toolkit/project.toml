@@ -21,13 +21,13 @@ model  = ""
 heading    = "Copyright &amp; Trademarks"
 trademarks = [
   "Copyright © 2026 Nube iO. All rights reserved. Screens and steps may differ slightly from your kit as the software is updated.",
-  "Floconnex and the Floconnex logo are trademarks of Nube iO [TBC-22: confirm owner]. LoRa is a trademark of Semtech Corporation. Android and Google Play are trademarks of Google LLC. App Store is a service mark of Apple Inc. All other trademarks are the property of their respective owners.",
+  "Floconnex and the Floconnex logo are trademarks of Nube iO. LoRa is a trademark of Semtech Corporation. Android and Google Play are trademarks of Google LLC. App Store is a service mark of Apple Inc. All other trademarks are the property of their respective owners.",
 ]
 company    = "Nube iO"
 links      = [
   { text = "nube-io.com", href = "https://nube-io.com" },
 ]
-contact    = "Support: [TBC-10]"
+contact    = "Floconnex support · [email] · [phone] · Monday to Friday, 9:00 to 17:00 (AEST) [TBC-10]"
 
 [assets]
 image_dir       = "img"

@@ -10,15 +10,15 @@ marks = []
 blurs = [[360, 565, 664, 595]]
 
 [[figure]]
-src = "lcd/fx-link-to-app.png"
+src = "lcd/sim-link-app.png"
 out = "panel-link-code.png"
-marks = [[290, 275, 1], [690, 140, 2], [215, 352, 3]]
+marks = [["123 456", 1, "right"], [690, 140, 2], ["Code expires in", 3, "~right"]]
 blurs = [[700, 150, 915, 365]]
 
 [[figure]]
-src = "lcd/fx-leak-popup.png"
+src = "lcd/sim-leak-dialog.png"
 out = "panel-leak.png"
-marks = [[338, 355, 1], [275, 484, 2], [535, 484, 3]]
+marks = [[345, 354, 1], [262, 458, 2], [522, 458, 3]]
 
 [[figure]]
 src = "app/U01-welcome.png"
@@ -197,7 +197,7 @@ marks = [["Start", 1]]
 [[figure]]
 src = "lcd/sim-setup-wifi-list.png"
 out = "panel-wifi-list.png"
-marks = [["Home-WiFi", 1], ["Set up later", 2]]
+marks = [["Home-WiFi", 1, "text#2"], ["Set up later", 2]]
 
 [[figure]]
 src = "lcd/sim-setup-wifi-keys.png"
@@ -279,12 +279,13 @@ marks = [["Sensor 1 battery", 1, "~right"]]
 [[figure]]
 src = "lcd/sim-water.png"
 out = "panel-water.png"
-marks = [["186", 1], [100, 348, 2], [105, 536, 3], ["Leak sensors", 4]]
+marks = [[96, 150, 1], [100, 348, 2], [105, 536, 3], ["Leak sensors", 4]]
 
 [[figure]]
 src = "lcd/sim-valve-confirm.png"
 out = "panel-valve-confirm.png"
-marks = [["Main water valve", 1, "#3"], ["Close valve", 2, "#2"], ["Cancel", 3]]
+crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
+marks = [["Main water valve", 1, "text#3"], ["Close valve", 2, "#2"], ["Cancel", 3]]
 
 [[figure]]
 src = "lcd/sim-valve-closing.png"
@@ -305,13 +306,13 @@ marks = [["Water", 1], ["Electrical", 2]]
 src = "lcd/sim-water-details.png"
 out = "panel-water-details.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["All water devices", 1], ["Leak protection", 2], ["Close", 3]]
+marks = [["All water devices", 1, "right"], ["Leak protection", 2, "right"], ["Close", 3]]
 
 [[figure]]
 src = "lcd/sim-water-devices.png"
 out = "panel-water-devices.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Leak sensor", 1, "~"], ["Panel capacity", 2], ["Add device", 3]]
+marks = [[300, 183, 1], ["Panel capacity", 2], ["Add device", 3]]
 
 [[figure]]
 src = "lcd/sim-add-frequency.png"
@@ -322,7 +323,7 @@ marks = [[290, 263, 1], ["See setup steps", 2]]
 src = "lcd/sim-add-kind.png"
 out = "panel-add-kind.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Leak sensor", 1], ["Water meter", 2], ["Water valve", 3], ["Next", 4]]
+marks = [["Leak sensor", 1, "right"], ["Water meter", 2, "right"], ["Water valve", 3, "right"], ["Next", 4]]
 
 [[figure]]
 src = "lcd/sim-add-address.png"
@@ -334,7 +335,7 @@ marks = [["LoRa address", 1], ["8 hex characters", 2, "~text"], ["Next", 3]]
 src = "lcd/sim-add-key.png"
 out = "panel-add-key.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Gateway default key", 1], ["Own key", 2], ["Next", 3]]
+marks = [["Gateway default key", 1, "right"], ["Own key", 2, "right"], ["Next", 3]]
 
 [[figure]]
 src = "lcd/sim-add-name.png"
@@ -352,7 +353,7 @@ marks = [["After Add, hold Boot", 1, "~text"], ["Check and add", 2], ["Add devic
 src = "lcd/sim-add-waiting.png"
 out = "panel-add-waiting.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Hold Boot on the sensor", 1, "~"], [575, 460, 2]]
+marks = [["Hold Boot on the sensor", 1, "~"]]
 
 [[figure]]
 src = "lcd/sim-add-waiting-valve.png"
@@ -400,41 +401,52 @@ marks = [["Close valve on leak", 1], ["Main water valve", 2, "above"], ["Any new
 [[figure]]
 src = "lcd/sim-about-uptodate.png"
 out = "panel-about-uptodate.png"
-marks = [["Up to date", 1, "right"], ["Check for updates", 2], ["Running", 3, "right"], ["Automatic updates", 4, "right"]]
-crop = [284, 100, 992, 545]
+blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
+marks = [[304, 108, 1], ["Check for updates", 2], ["Running", 3, "right"], ["Automatic updates", 4, "right"]]
+crop = [284, 86, 992, 545]
 frame = "card"
 
 [[figure]]
 src = "lcd/sim-about-available.png"
 out = "panel-about-update.png"
-marks = [["Update v0.11.0 is available", 1, "~right"], ["Download and install", 2]]
-crop = [284, 100, 992, 545]
+blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
+marks = [[304, 108, 1], ["Download and install", 2]]
+crop = [284, 86, 992, 545]
 frame = "card"
 
 [[figure]]
 src = "lcd/sim-about-installing.png"
 out = "panel-about-installing.png"
-marks = [["Installing v0.11.0", 1, "~right"], ["State", 2, "right"]]
-crop = [284, 100, 992, 505]
+blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
+marks = [[304, 108, 1], ["State", 2, "right"]]
+crop = [284, 86, 992, 505]
 frame = "card"
 
 [[figure]]
 src = "lcd/sim-about-trial.png"
 out = "panel-about-trial.png"
-marks = [["v0.10.13 is on trial", 1, "right"], ["Keep this version", 2], ["Earlier version", 3, "right"], ["Roll back to v0.10.12", 4]]
-crop = [284, 100, 992, 545]
+blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
+marks = [[304, 108, 1], ["Keep this version", 2], ["Earlier version", 3, "right"], ["Roll back to v0.10.12", 4]]
+crop = [284, 86, 992, 545]
 frame = "card"
 
 [[figure]]
 src = "lcd/sim-about-install-failed.png"
 out = "panel-update-failed.png"
-marks = [["The update to v0.11.0 failed", 1, "~right"], ["Try again", 2]]
-crop = [284, 100, 992, 545]
+blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
+marks = [[304, 108, 1], ["Try again", 2]]
+crop = [284, 86, 992, 545]
 frame = "card"
 
 [[figure]]
 src = "lcd/sim-about-rollback.png"
 out = "panel-about-rollback.png"
-marks = [["Roll back to v0.10.12?", 1, "text"], ["Cancel", 2], ["Roll back now", 3]]
-crop = [284, 100, 992, 545]
+blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
+marks = [[306, 407, 1], ["Cancel", 2], ["Roll back now", 3]]
+crop = [284, 86, 992, 545]
 frame = "card"
+
+[[figure]]
+src = "lcd/sim-leak-stopped.png"
+out = "panel-leak-stopped.png"
+marks = [[345, 354, 1], [262, 458, 2], [522, 458, 3]]

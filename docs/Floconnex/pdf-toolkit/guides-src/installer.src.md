@@ -54,7 +54,11 @@ Each device also has a small **button**. To make the device answer the panel at 
 | **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | **USR** | About every 2 minutes. |
 | **Main water valve** | On the main water pipe. A licensed plumber fits it. | **USR** | About every 15 minutes. A command waits for its next report. |
 
-> [Photo of each device with its label and its button marked (Boot on the leak sensor, USR on the others): TBC-29]
+![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
+
+*Figure @device-lineup: Your devices.* The button to hold for 3 seconds, and how often each device reports by itself.
+
+> [Photo of each device with its label and its button marked: TBC-29]
 
 <div class="callout-info">
 
@@ -64,10 +68,14 @@ Each device also has a small **button**. To make the device answer the panel at 
 
 # 2. Before you start
 
-- The home's **Wi-Fi name and password** [TBC-02: supported Wi-Fi bands].
+- The home's **Wi-Fi name and password**. The panel uses **2.4 GHz** Wi-Fi only. Most routers offer a 2.4 GHz network; a network that is 5 GHz only does not work.
 - A **power point** near where the panel will go.
 - Access to the **water meter** and the **electricity meter**.
-- **Installer only:** a phone with the **Floconnex Installer** app, on the **same Wi-Fi network** as the panel, and the panel's installer password from your hand-over sheet [TBC-24].
+- **Installer only:** a phone with the **Floconnex Installer** app, on the **same Wi-Fi network** as the panel, and the panel's **Installer card** from the box. It holds the Panel ID and the panel's own installer password.
+
+![The Installer card.](img/fig/installer-card.png)
+
+*Figure @installer-card: The Installer card.* The QR code and the Panel ID; the installer password under the peel strip. Keep the card with your job records; do not leave it in the home.
 
 <div class="callout-danger">
 
@@ -79,8 +87,13 @@ Each device also has a small **button**. To make the device answer the panel at 
 
 About 2 minutes.
 
-1. **Choose a spot.** Indoors, near a power point, out of direct sun, where the household passes often and the phone shows at least two Wi-Fi bars [TBC-16: maximum distance to the sensors].
-2. **Mount or stand the panel** [TBC-03: wall mount or desk stand].
+1. **Choose a spot.** Indoors, at about 1.5 m, near a power point, out of direct sun, where the household passes often and a phone shows at least two Wi-Fi bars on the 2.4 GHz network. Not on or inside a metal box, not inside a cupboard.
+2. **Mount the panel on the wall, or stand it on a shelf** [TBC-03: mounting kit].
+
+![Where to put the panel.](img/fig/panel-placement.png)
+
+*Figure @placement: Where to put the panel.* The sensors and the valve can be up to about 30 m away indoors, through 2 to 3 walls. Section 10.1 checks the signal of each one.
+
 3. **Plug in the USB cable and switch on the power point.** The panel shows the Floconnex logo for a few seconds.
 
 ![The panel starting.](img/fig/panel-splash.png)
@@ -247,7 +260,7 @@ The card also shows the username, `installer`. Leave the panel on this screen wh
 
 ## 5.3 Log in from the app
 
-1. **Install and open Floconnex Installer** [TBC-04: store links]. It needs Android 9 or later. Allow the camera when asked.
+1. **Install and open Floconnex Installer** from Google Play, with the invitation link Floconnex sends to your company [TBC-04: link]. It needs Android 9 or later. Allow the camera when asked.
 2. **Find your panel and tap Connect.** **Find your panel** lists the panels found on your network.
 
 ![Find your panel.](img/fig/inst-find-gateway.png)
@@ -279,7 +292,7 @@ The app says *Enter the installer password of this panel. The app connects over 
 | What you see | What to do |
 |---|---|
 | The panel is not in the list, or *Panels are found on the site network: join the panel's Wi-Fi, or type its address.* | Join the panel's Wi-Fi (**Settings › Wi-Fi** on the panel), then tap **Scan label QR** and scan the panel's code again. Still missing: tap **Address**. |
-| *No installer password* · "This panel has no installer password yet, so the app cannot log in to it. Set one on the wall panel first." | The panel needs an installer password first [TBC-24]. Contact support with the Panel ID. |
+| *No installer password* · "This panel has no installer password yet, so the app cannot log in to it. Set one on the wall panel first." | Read the password on the panel's **Installer card**. Card missing: contact Floconnex support with the Panel ID. |
 | *The panel did not accept this password (n attempts left)* | Type the installer password again. After 5 wrong attempts the panel locks for 5 minutes. |
 | The app says the panel *is not set up by the factory yet (no certificate)* | Contact support with the Panel ID. |
 | *Session expired* | Tap **Log in again**. A session ends after 15 minutes without use. |
@@ -445,7 +458,7 @@ The radio channel must be set first, with the Floconnex Installer app (section 6
 
 <img src={require("./img/fig/panel-add-waiting.png").default} width="320" alt="Waiting for a leak sensor." />
 
-*Figure @panel-add-waiting: Waiting for a leak sensor.* 1 = *Hold Boot on the sensor for 3 s*. 2 = the time left.
+*Figure @panel-add-waiting: Waiting for a leak sensor.* 1 = *Hold Boot on the sensor for 3 s*, and under it the time left.
 
 <img src={require("./img/fig/panel-add-waiting-valve.png").default} width="320" alt="Waiting for the main water valve." />
 
@@ -524,11 +537,11 @@ The same switch is in the panel's Quick settings and in the Floconnex app.
 
 About 20 minutes. Add each device first (section 6 or 7), then fit it where it belongs.
 
-1. **Leak sensors:** place each one **flat on the floor** where water would collect first: under the sink, behind the washing machine, near the hot water system [TBC-08].
-2. **Water meter sensor:** clip it onto the water meter so it can count the meter's pulses, then close the meter box lid [TBC-06].
-3. **Energy meter sensor:** fit it over the **blinking light (LED)** on the electricity meter. Note the number printed next to the light (often *1000 imp/kWh*) [TBC-07].
-4. **Main water valve:** a licensed plumber fits it to the main water pipe [TBC-09]. For a demonstration, stand it near the panel, not connected to a pipe.
-5. **Back at the panel, check that each device still reports** in its new place (section 10.1). A device far from the panel, or behind metal, may need to move closer [TBC-16].
+1. **Leak sensors:** place each one **flat on the floor** where water would collect first: under the sink, behind the washing machine, near the hot water system 
+2. **Water meter sensor:** clip it onto the water meter so it can count the meter's pulses, then close the meter box lid.
+3. **Energy meter sensor:** fit it over the **blinking light (LED)** on the electricity meter. Note the number printed next to the light (often *1000 imp/kWh*).
+4. **Main water valve:** a licensed plumber fits it to the main water pipe. Then hold **USR** for 3 seconds so it reports at once. For a demonstration, stand it near the panel, not connected to a pipe.
+5. **Back at the panel, check that each device still reports** in its new place (section 10.1). Each one should show a signal of **Good** or **Fair**. **Weak**: move it closer, or away from metal.
 
 > [Photos: leak sensor on the floor, water meter sensor on the meter, energy meter sensor on the LED: TBC-06, TBC-07, TBC-08]
 
@@ -544,7 +557,7 @@ About 10 minutes. A device can take up to 15 minutes to show its first value.
 
 ## 10.1 Check every device and battery
 
-1. **Open Settings › System configuration › Water › All water devices** (Figures @systemconfig to @water-devices). Do the same for **Electrical**.
+1. **Open Settings › System configuration › Water › All water devices** (Figure @systemconfig to Figure @water-devices). Do the same for **Electrical**.
 2. **Check that each device shows a battery and a signal**, and that every battery is **above 20 %**. Fit a new battery in any device at 20 % or less. See *Appendix A*.
 3. **On Home, open Water.** The valve shows **Open** and each leak sensor shows **Dry**.
 
@@ -558,7 +571,7 @@ The valve must be fitted by a plumber, or standing in demonstration mode.
 
 1. **On the Water page, tap Close valve.** The panel asks to confirm.
 
-![Close the main water valve?](img/fig/panel-valve-confirm.png)
+<img src={require("./img/fig/panel-valve-confirm.png").default} width="320" alt="Close the main water valve?" />
 
 *Figure @valve-confirm: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
@@ -584,10 +597,15 @@ Do this with the household, so they know what an alert looks like.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure @leak: A leak on the panel.* 1 = where the leak is. 2 = **OK**. 3 = **View water**.
+*Figure @leak: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
 
 2. **Tap View water** to see which sensor is wet.
-3. **Dry the sensor.** The panel shows **Leak stopped**. Tap **Acknowledge**.
+3. **Dry the sensor.** The panel says the room *is dry again*. Tap **OK**.
+
+![The leak stopped.](img/fig/panel-leak-stopped.png)
+
+*Figure @leak-stopped: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
+
 4. **If the valve closed** (section 8), **open it again:** **Water › Open valve**.
 
 <div class="callout-info">
@@ -675,7 +693,7 @@ To check or change the network: **Settings › Wi-Fi** (Figure @settings-bottom,
 
 About 10 minutes, with the household.
 
-1. **Give the household the Floconnex User Guide.** They install the **Floconnex** app and create an account [TBC-20: hand-over code].
+1. **Give the household the Floconnex User Guide.** They install the **Floconnex** app and create an account.
 2. **Show the link code on the panel.** On Home, tap the bar *Not linked yet · Link to the app*, or open **Settings › Link this panel** (also **Settings › Home › Link to the app**).
 
 ![Link to the app, opened from Settings.](img/fig/panel-link-code.png)
@@ -697,7 +715,7 @@ About 10 minutes, with the household.
 | Home shows **Battery almost empty** | A leak sensor or the valve is at 10 % or less. Replace the battery now. Meters never show this message. |
 | The valve stays on **Closing…** | Normal for up to 15 minutes. After 20 minutes the panel shows **Valve not changed**: check the valve has power. |
 
-**Contact support** [TBC-10: name, email, phone and hours]. Give the **Panel ID** (**Settings › Installer access**), what you see, and a photo of the panel.
+**Contact Floconnex support** (details on the back of this guide). Give the **Panel ID** (**Settings › Installer access**), what you see, and a photo of the panel.
 
 # Appendix A: Battery levels
 

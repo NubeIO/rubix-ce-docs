@@ -66,8 +66,9 @@ def leaks(texts):
         bad += [m for m in re.findall(r"\b[0-9A-F]{2}C0[0-9A-F]{4}\b", t) if not SAMPLE_ADDRESS.fullmatch(m)]
     return sorted(set(bad))
 
+# ALZ_SIM_MOTION=0 is the panel's Motion off: rings and ripples stand still, so no picture catches an animation half way.
 BASE_ENV = {"ALZ_SIM_SSID": "Home-WiFi", "SIM_FIXED_EPOCH": "1796778000", "SDL_VIDEODRIVER": "offscreen",
-            "SDL_RENDER_DRIVER": "software"}
+            "SDL_RENDER_DRIVER": "software", "ALZ_SIM_MOTION": "0"}
 
 
 def app(screen, state="", **env):
@@ -105,7 +106,7 @@ SHOTS = {
     "sim-home-battery-low":   app("home", "banner-battery-low", ALZ_SIM_HEADER="linked"),
     "sim-home-battery-crit":  app("home", "banner-battery-critical", ALZ_SIM_HEADER="linked"),
     "sim-water":              app("water", "valves-1", ALZ_SIM_HEADER="linked"),
-    "sim-valve-confirm":      app("water", "valves-1", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_SHEET="confirm"),
+    "sim-valve-confirm":      app("water", "valves-1", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_SHEET="confirm", ALZ_SIM_SHEET_ON_PAGE="1"),
     "sim-valve-closing":      app("water", "valves-1-busy", ALZ_SIM_HEADER="linked"),
     "sim-valve-closed":       app("water", "valves-1-closed", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_MAIN="closed"),
     # settings
@@ -155,7 +156,77 @@ def raw_to_png(raw, png):
     img.save(png)
 
 
+# Leak alert pictures: the panel's own leak alert (AllianzLeakAlert, the v4 dialog) run through the simulator console with
+# ALZ_SIM_LEAK_FLOW (store steps written to a file), then `os shot`. name: (steps, extra env)
+CONSOLE_SHOTS = {
+    "sim-leak-dialog":  (["wet0", "wet"], {"ALZ_SIM_LEAK_VALVE": "open", "ALZ_SIM_HEADER": "linked"}),
+    "sim-leak-stopped": (["wet0", "wet", "dry"], {"ALZ_SIM_LEAK_VALVE": "open", "ALZ_SIM_HEADER": "linked",
+                         "ALZ_SIM_LEAK_RAISED_AGO_MIN": "25"}),
+}
+
+
+def console_shot(sim, out, name):
+    import queue
+    import threading
+    steps, extra = CONSOLE_SHOTS[name]
+    raw, flow = os.path.join(out, name + ".raw"), os.path.join(out, name + ".flow")
+    open(flow, "w").write("")
+    env = dict(os.environ, **BASE_ENV, **extra, ALZ_SIM_LEAK_FLOW=flow)
+    p = subprocess.Popen([sim, "--console", "--light"], cwd=os.path.dirname(sim), env=env, stdin=subprocess.PIPE,
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
+    q = queue.Queue()
+    threading.Thread(target=lambda: [q.put(ln) for ln in p.stdout], daemon=True).start()
+    texts = []
+
+    def wait_for(pred, secs=40):
+        end = time.time() + secs
+        while time.time() < end:
+            try:
+                ln = q.get(timeout=0.5)
+            except queue.Empty:
+                continue
+            if " text=" in ln and ln.startswith("SIM|"):
+                texts.append(ln.split(" text=", 1)[1].strip().strip('"'))
+            if pred(ln):
+                return ln
+        raise RuntimeError("no answer from the simulator")
+
+    def cmd(c):
+        p.stdin.write(c + "\n")
+        p.stdin.flush()
+        wait_for(lambda ln: ln.startswith("SIM|console done"))
+
+    try:
+        wait_for(lambda ln: ln.startswith("SIM|console ready"))
+        cmd("wait 3000")
+        cmd("open alz_home_gen /")
+        cmd("wait 1500")
+        for i, s in enumerate(steps, 1):
+            open(flow, "w").write("%d-%s\n" % (i, s))
+            wait_for(lambda ln: "leak_flow step=" + s + " " in ln)
+            cmd("wait 1500")
+        cmd("wait 1500")
+        cmd("os shot save " + raw)
+        cmd("quit")
+    except RuntimeError as e:
+        p.kill()
+        print("  FAIL", name, e)
+        return False
+    finally:
+        os.remove(flow)
+    raw_to_png(raw, os.path.join(out, name + ".png"))
+    os.remove(raw)
+    bad = leaks(texts)
+    if bad:
+        print("  BAD ", name, "shows", ", ".join(bad))
+        return False
+    print("  ok  ", name)
+    return True
+
+
 def shoot(sim, out, name):
+    if name in CONSOLE_SHOTS:
+        return console_shot(sim, out, name)
     args, extra = SHOTS[name]
     raw = os.path.join(out, name + ".raw")
     env = dict(os.environ, **BASE_ENV)
@@ -192,7 +263,7 @@ def shoot(sim, out, name):
 def main():
     sim, out = os.path.abspath(sys.argv[1]), sys.argv[2]
     os.makedirs(out, exist_ok=True)
-    names = sys.argv[3:] or list(SHOTS)
+    names = sys.argv[3:] or list(SHOTS) + list(CONSOLE_SHOTS)
     bad = [n for n in names if not shoot(sim, out, n)]
     sys.exit(1 if bad else 0)
 
