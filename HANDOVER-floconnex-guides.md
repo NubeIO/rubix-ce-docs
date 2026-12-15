@@ -59,8 +59,6 @@ while the files are `.PNG` (commit 44fc750). Fix the case or the build stops on 
 - **Support contact:** PoC, so no email or phone (operator 12-14): the guides send households to their installer and
   installers to their Floconnex contact person. Add a support block in `pdf-toolkit/project.toml` `contact` before a
   production release. Every decision is approved and applied (`lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md`).
-- **Leak sensor radio reset (Boot 10 s or USR 10 s?):** the troubleshooting row in Installer §6.2 / §7.2 keeps the
-  operator's "Boot" wording; open question, `lvglpro-coord/OPERATOR-DECISIONS-2026-12-14-floconnex-guides.md` item 10.
 - **Remote support pictures:** User §6.4 is text only. The simulator cannot draw the Settings row, the consent sheet or
   the banner without a support relay; take them from a real 0.10.14 panel (`os shot`) in a support session.
 - **Raw shots are published too:** `sim_shots.py` blurs / masks every raw with its figure's `blurs` / `masks`

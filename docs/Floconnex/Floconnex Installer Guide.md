@@ -373,7 +373,7 @@ Repeat steps 1 to 7 for every device.
 |---|---|
 | The device is not under **Heard by the panel** | Check the battery is in and the channel is set (section 6.1). Open the cover and hold **USR** for 3 seconds, close to the panel. Or type the address. |
 | The device never reports | Open the cover and hold **USR** for 3 seconds again. A sensor also reports by itself about every 2 minutes, a valve about every 15 minutes. |
-| The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** open the cover, hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
+| The device still does not connect (for example, it was on another panel or channel before) | Connect it again, close to the panel. **Sensor:** open the cover and hold **USR** for 3 seconds. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 | *Panel is full. Remove a device to add another.* | The panel has 12 devices. Remove one first (section 7.3). |
 | *N of 4 valves on this panel. Remove a valve to add another.* | The panel has 4 valves. Remove one first. |
 | The device is already on another panel | Remove it from that panel first. |
@@ -496,7 +496,7 @@ The panel asks what to do. The device is already saved.
 | *Not a LoRa address of this gateway (xxC0xxxx)* | Check the address on the label. This device does not belong to this kind of panel: contact support. |
 | *Only 0-9 and A-F* | The address uses only the digits 0 to 9 and the letters A to F. |
 | *Waiting for its first message* in the list | The device was added but has not reported. Check its battery and distance, then open the cover and hold **USR** for 3 seconds again. |
-| The device still does not connect (for example, it was on another panel or channel before) | Reset its radio, then connect it again. **Leak sensor:** open the cover, hold the **Boot** button for 10 seconds and let go. Then hold it again for 3 seconds to connect. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
+| The device still does not connect (for example, it was on another panel or channel before) | Connect it again, close to the panel. **Sensor:** open the cover and hold **USR** for 3 seconds. **Main water valve:** first set the valve to OFF (0 %). Then touch and hold its **OFF** button for 1 second and let go. Do this twice. |
 
 <img src={require("./img/fig/panel-add-failed.png").default} width="320" alt="The panel could not add it." />
 
