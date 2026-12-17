@@ -387,3 +387,61 @@ marks = [[440, 118, 1]]
 src = "lcd/sim-place-offline.png"
 out = "panel-place-offline.png"
 marks = [[385, 118, 1], [790, 150, 2]]
+
+# ---------- v10.18 shots (Pixel 6a, app dd194e2c, demo data; panel 0.10.18) ----------
+[[figure]]
+src = "app/V18-lora-channel.png"
+out = "app-lora-channel.png"
+marks = [[760, 573, 1], [700, 744, 2], [900, 1443, 3]]
+
+[[figure]]
+src = "app/V18-add-choose.png"
+out = "app-add-choose.png"
+marks = [[45, 568, 1], [1037, 899, 2], [240, 1806, 3]]
+
+[[figure]]
+src = "app/V18-devices-waiting.png"
+out = "app-devices-waiting.png"
+crop = [0, 100, 1080, 1780]
+marks = [[656, 1630, 1]]
+
+[[figure]]
+src = "app/V18-device-settings.png"
+out = "app-device-settings.png"
+marks = [[1037, 811, 1], [350, 1075, 2], [300, 1283, 3], [500, 1453, 4]]
+
+[[figure]]
+src = "app/V18-panel-sheet.png"
+out = "app-panel-sheet.png"
+marks = [[910, 1035, 1], [900, 1480, 2], [900, 1696, 3]]
+
+[[figure]]
+src = "app/V18-home-location.png"
+out = "app-home-location.png"
+marks = [[1037, 556, 1], [520, 664, 2], [1045, 800, 3]]
+
+[[figure]]
+src = "app/V18-rates.png"
+out = "app-rates.png"
+marks = [[365, 640, 1], [95, 1075, 2], [95, 1664, 3], [95, 1955, 4]]
+
+[[figure]]
+src = "app/V18-currency-sheet.png"
+out = "app-currency-sheet.png"
+marks = [[1040, 600, 1], [700, 939, 2], [700, 1883, 3]]
+
+[[figure]]
+src = "app/V18-currency-confirm.png"
+out = "app-currency-confirm.png"
+marks = [[930, 939, 1], [930, 1565, 2], [700, 1720, 3]]
+
+[[figure]]
+src = "app/V18-rooms-empty.png"
+out = "app-rooms-empty.png"
+marks = [[709, 1045, 1], [780, 827, 2]]
+
+[[figure]]
+src = "lcd/V18-settings-display.png"
+out = "panel-settings-display.png"
+marks = [[983, 540, 1], [983, 492, 2], [665, 448, 3]]
+blurs = [[296, 234, 352, 264], [90, 146, 200, 176], [222, 200, 350, 224]]
