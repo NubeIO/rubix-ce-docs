@@ -75,6 +75,6 @@ Panel firmware `NubeIO/allianz-dashboard-lcd-firmware` (1e4ca3b6 = 0.10.14, SDK 
 v10.11 docs (first run, installer QR, OTA guide). Product wording bugs found while writing go to the product teams to be fixed
 first; the guides then follow the fixed wording.
 
-## Placeholders (2026-12-17)
+## Pictures (2026-12-17)
 
-Pictures marked `[PLACEHOLDER: ...]` use `docs/Floconnex/img/placeholder-picture.png`. Replace each with a real shot (raw into `img/orig/`, entry in `figures.toml`) and delete the marker: LoRa channel page, Add a device, Waiting to join, Device settings, Home location, Currency, Rates & billing, Wall panel sheet (app); Settings > Display (panel).
+No placeholders left. The v10.18 shots (Pixel 6a, app dd194e2c; panel 0.10.18 Settings > Display) are `img/orig/app/V18-*.png` and `img/orig/lcd/V18-settings-display.png` (names and panel ID blurred in the raw too), entries at the end of `figures.toml`. `img/placeholder-picture.png` is kept for any future placeholder.

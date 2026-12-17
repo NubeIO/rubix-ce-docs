@@ -143,9 +143,9 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 2. **Pick a channel marked Free.** Five channels (CH1 to CH5) exist. The app marks one **Recommended**, picked for you. A channel used by another panel of your building says *Used by* and that panel's name.
 3. **Tap Set CH…** (for example **Set CH3**). A message confirms *Panel on CH3*, with its frequency in MHz.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="LoRa channel page. Picture to be added." />
+<img src={require("./img/fig/app-lora-channel.png").default} width="240" alt="LoRa channel." />
 
-*Figure @channel: LoRa channel.* **[PLACEHOLDER: picture to be taken.]** 1 = a **Free** channel. 2 = **Recommended**. 3 = **Set CH…**.
+*Figure @channel: LoRa channel.* 1 = a **Free** channel. 2 = **Current**: the channel the panel uses now. 3 = **Set CH…**. The app marks one free channel **Recommended**.
 
 <div class="callout-info">
 
@@ -176,13 +176,13 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 5. **Make the device join.** Follow the table in section 7.2 for your device. The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
 6. **Name it and choose its room**, so an alert says where to look. Tap **Save device**, then **Done**, or **Add another device**.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Add a device. Picture to be added." />
+<img src={require("./img/fig/app-add-choose.png").default} width="240" alt="Add a device." />
 
-*Figure @add-device: Add a device.* **[PLACEHOLDER: picture to be taken.]** 1 = **Scan the device label**. 2 = the type and the 8-character ID. 3 = the small link **No label? Find it by its button**.
+*Figure @add-device: Add a device.* 1 = **Scan the device label**. 2 = the device types: tap one to type its ID. 3 = the small link **No label? Find it by its button**.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Waiting to join. Picture to be added." />
+<img src={require("./img/fig/app-devices-waiting.png").default} width="240" alt="A device waiting to join." />
 
-*Figure @add-join: Waiting to join.* **[PLACEHOLDER: picture to be taken.]** 1 = the steps for the device. 2 = **Listening on CH…** and the time left. 3 = **Keep waiting in the background**.
+*Figure @add-join: Waiting to join.* 1 = **Waiting to join**: the new device in **Settings › Devices** until the panel hears it. (The other rows show **Online** or **Offline**.)
 
 ## 7.2 Know your devices and connect them
 
@@ -225,13 +225,17 @@ To **connect** a sensor to the panel, hold its button for **3 seconds** (not a s
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
 2. **Change its Name or Room, then tap Save.** Or tap **Remove device** and confirm **Remove**: the panel stops listening to it; its history stays in the app.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Device settings. Picture to be added." />
+<img src={require("./img/fig/app-device-settings.png").default} width="240" alt="Device settings." />
 
-*Figure @device-settings: Device settings.* **[PLACEHOLDER: picture to be taken.]** 1 = **Name** and **Room**. 2 = **Save**. 3 = **Remove device**.
+*Figure @device-settings: Device settings.* 1 = **Name**. 2 = **Room**. 3 = **Save**. 4 = **Remove device**.
 
 ## 7.4 Rooms
 
 **Settings › Rooms** lists your rooms (for example Kitchen, Bathroom), each with its colour icon. Tap **Add a room**, or use the pen (rename) and bin (delete) buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
+
+<img src={require("./img/fig/app-rooms-empty.png").default} width="240" alt="No rooms yet." />
+
+*Figure @rooms-empty: No rooms yet.* 1 = **Add a room**. 2 = the empty list: *No rooms yet*.
 
 # 8. Use the wall panel
 
@@ -306,9 +310,9 @@ Your home has its own temperature unit, place, time zone, currency and rates. So
 
 The unit changes the temperature on the **Weather** tile and page, the forecast and the standby weather. Water and energy always show in litres and kilowatt-hours. The app's **Settings › Units** row shows **L · kWh · °C** and is only a label: you cannot change it, so the app always shows degrees Celsius.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Settings, Display card. Picture to be added." />
+![Settings, with Rates and Display.](img/fig/panel-settings-display.png)
 
-*Figure @settings-display: Display.* **[PLACEHOLDER: panel picture to be taken.]** 1 = **Temperature**. 2 = **Theme**. 3 = **Font size**.
+*Figure @settings-display: Settings.* 1 = **Temperature** (**°C** or **°F**). 2 = **Theme**. 3 = **Rates**. Swipe up for **Font size**.
 
 <div class="callout-info">
 
@@ -388,9 +392,9 @@ Without internet the list shows the main cities only; pick one and set your subu
 
 **In the app**, **Settings › Home location** shows the same place and state, for example *Manly, NSW*, with the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Home location in the app. Picture to be added." />
+<img src={require("./img/fig/app-home-location.png").default} width="240" alt="Home location." />
 
-*Figure @home-location: Home location.* **[PLACEHOLDER: picture to be taken.]** 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
+*Figure @home-location: Home location.* 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
 
 <div class="callout-info">
 
@@ -421,9 +425,13 @@ Your home has one currency. It starts as the Australian dollar (**AUD**). Only t
 4. **Tap Change to ….** A message says *Currency changed to …. Enter your electricity and water rates in ….*
 5. **Enter your rates again** (section 9.5).
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Home currency. Picture to be added." />
+<img src={require("./img/fig/app-currency-sheet.png").default} width="240" alt="Home currency." />
 
-*Figure @currency: Home currency.* **[PLACEHOLDER: picture to be taken.]** 1 = **Currency**. 2 = **Search currency or code**. 3 = **Change to …**.
+*Figure @currency: Home currency.* 1 = **Search currency or code**. 2 = **Suggested for your home**: the current currency, ticked. 3 = a currency to choose.
+
+<img src={require("./img/fig/app-currency-confirm.png").default} width="240" alt="Change currency." />
+
+*Figure @currency-confirm: Change currency.* 1 = the warning: rates and money budgets are not converted. 2 = **Change to …**. 3 = **Cancel**.
 
 <div class="callout-warning">
 
@@ -450,9 +458,9 @@ The app uses your rates to estimate costs. Estimates only: your retailer's bill 
 
 The wall panel shows the same rates under **Settings › Rates** (**Electricity**, **Water**, **Billing cycle**), in your currency. On a linked panel they are read-only: tapping one says *Rates come from your home. Change them in the Floconnex app.* A rate the home has not set shows **--**. A panel that is not linked offers a short list of its own rates instead.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Rates and billing. Picture to be added." />
+<img src={require("./img/fig/app-rates.png").default} width="240" alt="Rates and billing." />
 
-*Figure @rates: Rates & billing.* **[PLACEHOLDER: picture to be taken.]** 1 = **Home currency**. 2 = **Electricity**: usage rate and supply charge. 3 = **Water**. 4 = **Billing cycle**.
+*Figure @rates: Rates & billing.* 1 = **Currency**. 2 = the electricity **Usage rate** (with **Tariff** and **Supply charge**). 3 = the water **Usage rate**. 4 = **Billing cycle**.
 
 Members see the rates but cannot change them (*Only the home owner can change rates.*).
 
@@ -633,9 +641,9 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 2. **To rename:** edit **Panel name** (1 to 40 characters) and tap **Rename**.
 3. **To unlink:** tap **Unlink this panel** (*Stop sending data to this home*) and confirm **Unlink**. The panel stops sending data to your home. History stays in the app.
 
-<img src={require("./img/placeholder-picture.png").default} width="240" alt="Wall panel sheet. Picture to be added." />
+<img src={require("./img/fig/app-panel-sheet.png").default} width="240" alt="Wall panel sheet." />
 
-*Figure @panel-sheet: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name** and **Rename**. 2 = **Factory reset panel**. 3 = **Unlink this panel**.
+*Figure @panel-sheet: Wall panel.* 1 = **Panel name**. 2 = **Factory reset panel**. 3 = **Unlink this panel**. **Rename** saves a new name.
 
 ## 15.2 Factory reset
 
