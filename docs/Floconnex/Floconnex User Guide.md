@@ -173,7 +173,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 2. **Choose the device.** Either **scan the label** (the QR code on the device or its box), or **type the 8-character ID** printed on the label after you choose the type: **Water leak sensor**, **Water valve**, **Water meter sensor** or **Energy meter sensor**. The ID looks like `05C06DD6`, with **C0** as the 3rd and 4th characters.
 3. **No label?** Under the choices, one small line says **Find it by its button**. Use it only when you cannot scan or type the ID. Hold the device's button for 3 seconds (valve: just wait); your panel listens and shows the device that just sent. Check its ending against the device, then tap **This is the one**. **Nothing shows?** Hold the button 3 seconds again, close to the panel, and keep waiting.
 4. **Meters only: type the two numbers** printed on your meter (**Pulses per kWh** for energy; **Litres per pulse** for water) and the reading now, then tap **Add to panel**.
-5. **Make the device join.** Follow the table in section 7.2 for your device (the steps in the app may be worded differently; the buttons and times in the table are the ones to use). The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
+5. **Make the device join.** Follow the table in section 7.2 for your device. The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
 6. **Name it and choose its room**, so an alert says where to look. Tap **Save device**, then **Done**, or **Add another device**.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Add a device. Picture to be added." />
