@@ -121,11 +121,11 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 *Figure @link-panel: Link your wall panel.* 1 = the code boxes. 2 = **Scan QR code**. 3 = **Link panel**. 4 = **Link later**.
 
 4. **Name your panel** (for example *Kitchen* or *Hallway*), or keep the name *Wall panel*, then tap **Continue**. You can **Invite your household** now or later (section 12).
-5. **Check the panel.** It shows **Linked** with your home's name, then opens Home by itself.
+5. **Check the panel.** It shows a green tick and **Linked to** your home's name, with the owner and place on one line, then opens Home by itself: the **Go to Home** button fills over 5 seconds and Home opens. Tap **Go to Home** to open it sooner.
 
 ![The panel is linked.](img/fig/panel-linked.png)
 
-*Figure @linked: Linked.* 1 = your home's name. 2 = **Open dashboard**.
+*Figure @linked: Linked.* 1 = **Linked to** your home's name, with the owner and place underneath. 2 = **Go to Home**: the button fills, then Home opens.
 
 #### If something goes wrong
 
@@ -271,6 +271,14 @@ When you make a device join, the app shows its steps and the time left (**Listen
 ![The Water page.](img/fig/panel-water.png)
 
 *Figure @water: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
+
+To see every water device the panel knows, open **Settings › System configuration › Water › All water devices**.
+
+![The All water devices list.](img/fig/panel-water-devices.png)
+
+*Figure @water-devices: All water devices.* 1 = the device picture: a leak sensor, a water meter or a valve. 2 = the status pill. 3 = the battery and signal. 4 = **Add device**.
+
+The pill says how the panel hears the device: **Online** (green) means it reported recently, **Late** (amber) means it has been quiet longer than usual, **Offline** means the panel has not heard it for a long time, and **Waiting** (grey) means a new device that has not sent its first message yet.
 
 ## 8.3 Settings
 
