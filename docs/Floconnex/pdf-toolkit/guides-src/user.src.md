@@ -171,14 +171,14 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 1. **Open Settings › Add a device.** (No panel yet? The app says *Link a wall panel first*: section 5.)
 2. **Choose the device.** Either **scan the label** (the QR code on the device or its box), or **type the 8-character ID** printed on the label after you choose the type: **Water leak sensor**, **Water valve**, **Water meter sensor** or **Energy meter sensor**. The ID looks like `05C06DD6`, with **C0** as the 3rd and 4th characters.
-3. **No label?** Under the choices, one small line says **Find it by its button**. Use it only when you cannot scan or type the ID. Hold the device's button for 3 seconds (valve: just wait); your panel listens and shows the device that just sent. Check its ending against the device, then tap **This is the one**. **Nothing shows?** Hold the button 3 seconds again, close to the panel, and keep waiting.
+3. **No label?** Below the choices, one small link says **No label? Find it by its button**. Use it only when you cannot scan or type the ID. Hold the device's button for 3 seconds (valve: just wait); your panel listens and shows the device that just sent. Check its ending against the device, then tap **This is the one**. **Nothing shows?** Hold the button 3 seconds again, close to the panel, and keep waiting.
 4. **Meters only: type the two numbers** printed on your meter (**Pulses per kWh** for energy; **Litres per pulse** for water) and the reading now, then tap **Add to panel**.
 5. **Make the device join.** Follow the table in section 7.2 for your device. The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
 6. **Name it and choose its room**, so an alert says where to look. Tap **Save device**, then **Done**, or **Add another device**.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Add a device. Picture to be added." />
 
-*Figure @add-device: Add a device.* **[PLACEHOLDER: picture to be taken.]** 1 = **Scan the device label**. 2 = **Find it by its button**. 3 = the type and the 8-character ID.
+*Figure @add-device: Add a device.* **[PLACEHOLDER: picture to be taken.]** 1 = **Scan the device label**. 2 = the type and the 8-character ID. 3 = the small link **No label? Find it by its button**.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Waiting to join. Picture to be added." />
 
@@ -293,7 +293,7 @@ Your home has its own temperature unit, place, time zone, currency and rates. So
 |---|---|---|---|
 | **Temperature unit** (°C or °F) | Panel: **Settings › Display › Temperature** | Anyone at the panel | The app always shows **L · kWh · °C**. It cannot be changed. |
 | **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. |
-| **Home location** | Panel: **Settings › Time & location › Location** (or **Home › Address**) | Anyone at the panel | The app shows it, read-only: **Set on your wall panel**. |
+| **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and state, read-only: **Set on your wall panel**. |
 | **Currency** | App: **Settings › Rates & billing › Home currency** | Owner | The panel shows rates in that currency. |
 | **Electricity and water rates, billing cycle** | App: **Settings › Rates & billing** | Owner | The panel shows them, read-only. |
 | **Monthly budget** | App: **Settings › Monthly budget** | Owner | Everyone in the home sees the progress. |
@@ -321,20 +321,28 @@ The unit changes the temperature on the **Weather** tile and page, the forecast 
 Your panel needs the right time zone for its clock, the standby screen and the times on the Weather page. Daylight saving changes by itself: for example a Sydney panel shows **AEST** in winter and **AEDT** in summer, with no action from you. The time itself comes from the network.
 
 1. **On Home, tap Settings and swipe up to Time & location.** **Set time automatically** says *Uses network time*; it is always on.
-2. **Tap Time zone.** The **Time zone** list opens, one row for each city, for example *Sydney · Australia*. The city now in force is marked.
-3. **Tap your city.** The panel sets the zone **and** the place together, and the weather follows. The card shows the zone with its abbreviation, for example *Sydney (AEDT)*.
+2. **Tap Time zone.** The **Time zone** sheet opens with a **Search suburb** field and a keyboard. With the field empty it lists the main cities (27 quick picks), for example *Sydney · Australia*. The city now in force is ticked.
+3. **Type your suburb, or tap a city.** From 3 letters the list shows suburbs (section 9.3). Tap one: the place, the time zone **and** the weather location change together. The **Time & location** card shows the **Location**, for example *Richmond, VIC*, and the zone with its abbreviation, for example *Melbourne (AEDT)*.
+
+![The time zone sheet with the main cities.](img/fig/panel-place-quick-picks.png)
+
+*Figure @place-quick-picks: Time zone sheet, empty field.* 1 = **Search suburb**. 2 = a city (quick pick). 3 = the privacy line.
+
+![Settings after you pick a suburb.](img/fig/panel-place-after-pick.png)
+
+*Figure @place-after-pick: After you pick a suburb.* 1 = **Home › Address** shows *Richmond, VIC*.
 
 ![The time zone on a new panel.](img/fig/panel-setup-zone.png)
 
 *Figure @zone: Time zone, first-run setup.* 1 = **Confirm**. 2 = **Change**.
 
-The first-run setup asks the same on its **Time zone** step: tap **Confirm** if it is right (or if it shows **Not set**), or **Change**, pick your city and tap **Confirm**. The step says *Your home uses this zone once you link the app.*
+The first-run setup asks the same on its **Time zone** step: tap **Confirm** if it is right (or if it shows **Not set**), or **Change**, pick your city and tap **Confirm**. The step says *Your home uses this zone once you link the app.* This step shows the city list only. The time zone step sets the city; set the suburb in **Settings › Home › Address** once the panel is online (section 9.3).
 
 **Date & time** (next row down) opens the system screen where you can also choose the **24-hour clock**.
 
 <div class="callout-info">
 
-**Note:** The list covers cities in Australia, Vietnam, Tokyo, Auckland and Singapore. The panel itself knows every time zone in the world, so a place outside the list still gets the right clock when its zone is applied. Searching for any suburb on the panel comes in a later update.
+**Note:** The quick-pick list covers cities in Australia, Vietnam, Tokyo, Auckland and Singapore. A suburb you search for brings its own time zone, so the clock is right wherever the place is.
 
 </div>
 
@@ -343,17 +351,42 @@ The first-run setup asks the same on its **Time zone** step: tap **Confirm** if 
 | What you see | What to do |
 |---|---|
 | The clock shows **--:--** or the date shows **Not set** | The panel has no network time yet. Check its Wi-Fi (section 14); the clock sets itself when it is back. |
-| The clock is an hour out after daylight saving | Check the city under **Time zone**: pick the city that follows daylight saving in your area. |
+| The clock is an hour out after daylight saving | Check the place under **Time zone**: pick your suburb or the city that follows daylight saving in your area. |
+| **No internet. Pick a city below.** | The panel is offline, so it cannot search. Pick a city from the list and set your suburb later (section 9.3). |
 
 ## 9.3 Set your home's location
 
 The home's place decides where the weather is read and what the Weather page names (for example *Manly, NSW*: suburb, then state).
 
-1. **On Home, tap Settings and swipe up to Time & location.**
-2. **Tap Location.** (**Home › Address** opens the same list.) The list is headed **Location**.
-3. **Tap your city.** The **Location** row, **Home › Address** and the Weather page show the place, for example *Sydney, NSW*.
+1. **On Home, tap Settings, then tap Address** in the **Home** card. (**Time & location › Time zone** opens the same search.) The sheet is headed **Location**.
+2. **Type your suburb.** Tap the **Search suburb** field and type 3 or more letters. Each row shows the suburb and state, for example **Richmond, VIC**, with the area underneath (*Yarra, Victoria*) so you can tell suburbs with the same name apart.
+3. **Tap your suburb.** Tap it in the list, for example **Richmond, VIC**. Only the suburb is stored, never a street address. The weather, the Settings row and the app all show it.
 
-**In the app**, **Settings › Home location** shows the **Place** and the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
+![The Location sheet with results for Richmond.](img/fig/panel-place-address.png)
+
+*Figure @place-address: Location sheet.* 1 = the sheet heading. 2 = **Search suburb**. 3 = a result: suburb and state, area underneath.
+
+![Search results on the Time zone sheet.](img/fig/panel-place-results.png)
+
+*Figure @place-results: Results for Richmond.* 1 = **Search suburb**. 2 = a result row. 3 = the privacy line.
+
+The Weather page now names the place in its header.
+
+![The Weather page names your suburb.](img/fig/panel-place-weather.png)
+
+*Figure @place-weather: Weather page.* 1 = the place, *Richmond, VIC*.
+
+Without internet the list shows the main cities only; pick one and set your suburb later. The panel says **No internet. Pick a city below.** and sends nothing. If nothing matches, it says **No suburb found. Check the spelling.** While you type, the sheet says **Type at least 3 letters**, then **Searching...**. If the weather service is busy it says **The weather service is busy. Retrying...**; if it does not answer, **No answer. Type again to retry.**; if search is not available it says **Search is not available. Pick a city below.** The search is by suburb name; you cannot search by postcode.
+
+![No suburb found.](img/fig/panel-place-no-hits.png)
+
+*Figure @place-no-hits: No suburb found.* 1 = the message.
+
+![No internet: the main cities.](img/fig/panel-place-offline.png)
+
+*Figure @place-offline: No internet.* 1 = the message. 2 = the main cities.
+
+**In the app**, **Settings › Home location** shows the same place and state, for example *Manly, NSW*, with the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Home location in the app. Picture to be added." />
 
@@ -361,7 +394,7 @@ The home's place decides where the weather is read and what the Weather page nam
 
 <div class="callout-info">
 
-**Note about privacy:** The weather is read for this place, **rounded to about 1 km**. The app never reads your phone's location, and the panel has no location sensor. A search for your suburb, with quick picks, comes in a later update; until then you choose from the city list.
+**Note about privacy:** The weather is read for this place, **rounded to about 1 km**. The app never reads your phone's location, and the panel has no location sensor. Only the suburb is stored and sent, never a street address.
 
 </div>
 
@@ -369,7 +402,12 @@ The home's place decides where the weather is read and what the Weather page nam
 
 | What you see | What to do |
 |---|---|
-| **Place not found** on the Weather page | Pick a city from the list again. |
+| **No suburb found. Check the spelling.** | Check the spelling, or type more of the name. Search by suburb, not by postcode. |
+| **No internet. Pick a city below.** | The panel is offline. Pick a city now and set your suburb under **Home › Address** when it is online (section 14). |
+| **No answer. Type again to retry.** or **The weather service is busy. Retrying...** | Wait a moment, then type again. |
+| **Search is not available. Pick a city below.** | Pick a city now and set your suburb later under **Home › Address**. |
+| **This place cannot be set. Pick another.** | Pick another result. |
+| **Place not found** on the Weather page | Pick your suburb or a city from the list again. |
 | **No Wi-Fi** or **Cannot get weather** on the Weather page | Check the panel's Wi-Fi (section 14). The weather comes back by itself. |
 | The app says *Not set yet* | Link the panel (section 5), then pick the place on the panel. |
 
@@ -678,8 +716,8 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Setting | Panel | App |
 |---|---|---|
 | Temperature unit | **Settings › Display › Temperature** | Fixed: **Settings › Units** reads **L · kWh · °C** |
-| Time zone | **Settings › Time & location › Time zone**, **Date & time** | Not set in the app |
-| Home location | **Settings › Time & location › Location**, **Home › Address** | **Settings › Home location** (read-only) |
+| Time zone | **Settings › Time & location › Time zone** (search a suburb or pick a city), **Date & time** | Not set in the app |
+| Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *Set on your wall panel*) |
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
 | Electricity and water rates, billing cycle | **Settings › Rates** (read-only when linked) | **Settings › Rates & billing** (owner) |
 | Monthly budget | none | **Settings › Monthly budget** (owner) |
