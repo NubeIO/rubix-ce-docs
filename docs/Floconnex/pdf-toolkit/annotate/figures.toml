@@ -351,3 +351,39 @@ frame = "card"
 src = "lcd/sim-leak-stopped.png"
 out = "panel-leak-stopped.png"
 marks = [[345, 354, 1], [262, 458, 2], [522, 458, 3]]
+
+# Suburb search sheet (next panel software after 0.10.17, Allianz row 373 part B). Simulator frames, sample owner Tom.
+[[figure]]
+src = "lcd/sim-place-quick-picks.png"
+out = "panel-place-quick-picks.png"
+marks = [[848, 80, 1], [790, 150, 2], [520, 118, 3]]
+
+[[figure]]
+src = "lcd/sim-place-results.png"
+out = "panel-place-results.png"
+marks = [[848, 80, 1], [848, 160, 2], [520, 118, 3]]
+
+[[figure]]
+src = "lcd/sim-place-address.png"
+out = "panel-place-address.png"
+marks = [[275, 38, 1], [848, 80, 2], [848, 160, 3]]
+
+[[figure]]
+src = "lcd/sim-place-after-pick.png"
+out = "panel-place-after-pick.png"
+marks = [[978, 246, 1]]
+
+[[figure]]
+src = "lcd/sim-place-weather.png"
+out = "panel-place-weather.png"
+marks = [[480, 60, 1]]
+
+[[figure]]
+src = "lcd/sim-place-no-hits.png"
+out = "panel-place-no-hits.png"
+marks = [[440, 118, 1]]
+
+[[figure]]
+src = "lcd/sim-place-offline.png"
+out = "panel-place-offline.png"
+marks = [[385, 118, 1], [790, 150, 2]]

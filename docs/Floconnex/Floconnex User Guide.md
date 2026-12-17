@@ -284,7 +284,7 @@ Your home has its own temperature unit, place, time zone, currency and rates. So
 |---|---|---|---|
 | **Temperature unit** (°C or °F) | Panel: **Settings › Display › Temperature** | Anyone at the panel | The app always shows **L · kWh · °C**. It cannot be changed. |
 | **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. |
-| **Home location** | Panel: **Settings › Time & location › Location** (or **Home › Address**) | Anyone at the panel | The app shows it, read-only: **Set on your wall panel**. |
+| **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and state, read-only: **Set on your wall panel**. |
 | **Currency** | App: **Settings › Rates & billing › Home currency** | Owner | The panel shows rates in that currency. |
 | **Electricity and water rates, billing cycle** | App: **Settings › Rates & billing** | Owner | The panel shows them, read-only. |
 | **Monthly budget** | App: **Settings › Monthly budget** | Owner | Everyone in the home sees the progress. |
@@ -312,20 +312,28 @@ The unit changes the temperature on the **Weather** tile and page, the forecast 
 Your panel needs the right time zone for its clock, the standby screen and the times on the Weather page. Daylight saving changes by itself: for example a Sydney panel shows **AEST** in winter and **AEDT** in summer, with no action from you. The time itself comes from the network.
 
 1. **On Home, tap Settings and swipe up to Time & location.** **Set time automatically** says *Uses network time*; it is always on.
-2. **Tap Time zone.** The **Time zone** list opens, one row for each city, for example *Sydney · Australia*. The city now in force is marked.
-3. **Tap your city.** The panel sets the zone **and** the place together, and the weather follows. The card shows the zone with its abbreviation, for example *Sydney (AEDT)*.
+2. **Tap Time zone.** The **Time zone** sheet opens with a **Search suburb** field and a keyboard. With the field empty it lists the main cities (27 quick picks), for example *Sydney · Australia*. The city now in force is ticked.
+3. **Type your suburb, or tap a city.** From 3 letters the list shows suburbs (section 9.3). Tap one: the place, the time zone **and** the weather location change together. The **Time & location** card shows the **Location**, for example *Richmond, VIC*, and the zone with its abbreviation, for example *Melbourne (AEDT)*.
+
+![The time zone sheet with the main cities.](img/fig/panel-place-quick-picks.png)
+
+*Figure 19: Time zone sheet, empty field.* 1 = **Search suburb**. 2 = a city (quick pick). 3 = the privacy line.
+
+![Settings after you pick a suburb.](img/fig/panel-place-after-pick.png)
+
+*Figure 20: After you pick a suburb.* 1 = **Home › Address** shows *Richmond, VIC*.
 
 ![The time zone on a new panel.](img/fig/panel-setup-zone.png)
 
-*Figure 19: Time zone, first-run setup.* 1 = **Confirm**. 2 = **Change**.
+*Figure 21: Time zone, first-run setup.* 1 = **Confirm**. 2 = **Change**.
 
-The first-run setup asks the same on its **Time zone** step: tap **Confirm** if it is right (or if it shows **Not set**), or **Change**, pick your city and tap **Confirm**. The step says *Your home uses this zone once you link the app.*
+The first-run setup asks the same on its **Time zone** step: tap **Confirm** if it is right (or if it shows **Not set**), or **Change**, pick your city and tap **Confirm**. The step says *Your home uses this zone once you link the app.* This step shows the city list only. The time zone step sets the city; set the suburb in **Settings › Home › Address** once the panel is online (section 9.3).
 
 **Date & time** (next row down) opens the system screen where you can also choose the **24-hour clock**.
 
 <div class="callout-info">
 
-**Note:** The list covers cities in Australia, Vietnam, Tokyo, Auckland and Singapore. The panel itself knows every time zone in the world, so a place outside the list still gets the right clock when its zone is applied. Searching for any suburb on the panel comes in a later update.
+**Note:** The quick-pick list covers cities in Australia, Vietnam, Tokyo, Auckland and Singapore. A suburb you search for brings its own time zone, so the clock is right wherever the place is.
 
 </div>
 
@@ -334,25 +342,50 @@ The first-run setup asks the same on its **Time zone** step: tap **Confirm** if 
 | What you see | What to do |
 |---|---|
 | The clock shows **--:--** or the date shows **Not set** | The panel has no network time yet. Check its Wi-Fi (section 14); the clock sets itself when it is back. |
-| The clock is an hour out after daylight saving | Check the city under **Time zone**: pick the city that follows daylight saving in your area. |
+| The clock is an hour out after daylight saving | Check the place under **Time zone**: pick your suburb or the city that follows daylight saving in your area. |
+| **No internet. Pick a city below.** | The panel is offline, so it cannot search. Pick a city from the list and set your suburb later (section 9.3). |
 
 ## 9.3 Set your home's location
 
 The home's place decides where the weather is read and what the Weather page names (for example *Manly, NSW*: suburb, then state).
 
-1. **On Home, tap Settings and swipe up to Time & location.**
-2. **Tap Location.** (**Home › Address** opens the same list.) The list is headed **Location**.
-3. **Tap your city.** The **Location** row, **Home › Address** and the Weather page show the place, for example *Sydney, NSW*.
+1. **On Home, tap Settings, then tap Address** in the **Home** card. (**Time & location › Time zone** opens the same search.) The sheet is headed **Location**.
+2. **Type your suburb.** Tap the **Search suburb** field and type 3 or more letters. Each row shows the suburb and state, for example **Richmond, VIC**, with the area underneath (*Yarra, Victoria*) so you can tell suburbs with the same name apart.
+3. **Tap your suburb.** Tap it in the list, for example **Richmond, VIC**. Only the suburb is stored, never a street address. The weather, the Settings row and the app all show it.
 
-**In the app**, **Settings › Home location** shows the **Place** and the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
+![The Location sheet with results for Richmond.](img/fig/panel-place-address.png)
+
+*Figure 22: Location sheet.* 1 = the sheet heading. 2 = **Search suburb**. 3 = a result: suburb and state, area underneath.
+
+![Search results on the Time zone sheet.](img/fig/panel-place-results.png)
+
+*Figure 23: Results for Richmond.* 1 = **Search suburb**. 2 = a result row. 3 = the privacy line.
+
+The Weather page now names the place in its header.
+
+![The Weather page names your suburb.](img/fig/panel-place-weather.png)
+
+*Figure 24: Weather page.* 1 = the place, *Richmond, VIC*.
+
+Without internet the list shows the main cities only; pick one and set your suburb later. The panel says **No internet. Pick a city below.** and sends nothing. If nothing matches, it says **No suburb found. Check the spelling.** If the search is busy or does not answer, a short message asks you to try again. The search is by suburb name; you cannot search by postcode.
+
+![No suburb found.](img/fig/panel-place-no-hits.png)
+
+*Figure 25: No suburb found.* 1 = the message.
+
+![No internet: the main cities.](img/fig/panel-place-offline.png)
+
+*Figure 26: No internet.* 1 = the message. 2 = the main cities.
+
+**In the app**, **Settings › Home location** shows the same place and state, for example *Manly, NSW*, with the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Home location in the app. Picture to be added." />
 
-*Figure 20: Home location.* **[PLACEHOLDER: picture to be taken.]** 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
+*Figure 27: Home location.* **[PLACEHOLDER: picture to be taken.]** 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
 
 <div class="callout-info">
 
-**Note about privacy:** The weather is read for this place, **rounded to about 1 km**. The app never reads your phone's location, and the panel has no location sensor. A search for your suburb, with quick picks, comes in a later update; until then you choose from the city list.
+**Note about privacy:** The weather is read for this place, **rounded to about 1 km**. The app never reads your phone's location, and the panel has no location sensor. Only the suburb is stored and sent, never a street address.
 
 </div>
 
@@ -360,7 +393,10 @@ The home's place decides where the weather is read and what the Weather page nam
 
 | What you see | What to do |
 |---|---|
-| **Place not found** on the Weather page | Pick a city from the list again. |
+| **No suburb found. Check the spelling.** | Check the spelling, or type more of the name. Search by suburb, not by postcode. |
+| **No internet. Pick a city below.** | The panel is offline. Pick a city now and set your suburb under **Home › Address** when it is online (section 14). |
+| A search says to try again | The search was busy or did not answer. Wait a moment and type again. |
+| **Place not found** on the Weather page | Pick your suburb or a city from the list again. |
 | **No Wi-Fi** or **Cannot get weather** on the Weather page | Check the panel's Wi-Fi (section 14). The weather comes back by itself. |
 | The app says *Not set yet* | Link the panel (section 5), then pick the place on the panel. |
 
@@ -376,7 +412,7 @@ Your home has one currency. It starts as the Australian dollar (**AUD**). Only t
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Home currency. Picture to be added." />
 
-*Figure 21: Home currency.* **[PLACEHOLDER: picture to be taken.]** 1 = **Currency**. 2 = **Search currency or code**. 3 = **Change to …**.
+*Figure 28: Home currency.* **[PLACEHOLDER: picture to be taken.]** 1 = **Currency**. 2 = **Search currency or code**. 3 = **Change to …**.
 
 <div class="callout-warning">
 
@@ -405,7 +441,7 @@ The wall panel shows the same rates under **Settings › Rates** (**Electricity*
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Rates and billing. Picture to be added." />
 
-*Figure 22: Rates & billing.* **[PLACEHOLDER: picture to be taken.]** 1 = **Home currency**. 2 = **Electricity**: usage rate and supply charge. 3 = **Water**. 4 = **Billing cycle**.
+*Figure 29: Rates & billing.* **[PLACEHOLDER: picture to be taken.]** 1 = **Home currency**. 2 = **Electricity**: usage rate and supply charge. 3 = **Water**. 4 = **Billing cycle**.
 
 Members see the rates but cannot change them (*Only the home owner can change rates.*).
 
@@ -429,11 +465,11 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure 23: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
+*Figure 30: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
-*Figure 24: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one. 3 = **It's a false alarm**.
+*Figure 31: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one. 3 = **It's a false alarm**.
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
@@ -441,13 +477,13 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 <img src={require("./img/fig/app-false-alarm.png").default} width="240" alt="Is this a false alarm?" />
 
-*Figure 25: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
+*Figure 32: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 
 5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.**
 
 ![The leak stopped.](img/fig/panel-leak-stopped.png)
 
-*Figure 26: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
+*Figure 33: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
 
 6. **Open the valve again** (section 11). It never reopens by itself.
 
@@ -466,19 +502,19 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 <img src={require("./img/fig/panel-valve-confirm.png").default} width="320" alt="Confirm closing the valve." />
 
-*Figure 27: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
+*Figure 34: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
 3. **Tap Close valve.** The card shows **Closing…** until the valve answers. This can take up to 15 minutes (see the note in section 11.2). You can leave the page meanwhile.
 
 ![The valve is closing.](img/fig/panel-valve-closing.png)
 
-*Figure 28: Closing.* 1 = **Closing…**.
+*Figure 35: Closing.* 1 = **Closing…**.
 
 4. **The card shows Closed** when the valve has closed.
 
 ![The valve is closed.](img/fig/panel-valve-closed.png)
 
-*Figure 29: Closed.* 1 = **Closed**. 2 = **Open valve**.
+*Figure 36: Closed.* 1 = **Closed**. 2 = **Open valve**.
 
 To open it again, tap **Open valve** and confirm.
 
@@ -488,13 +524,13 @@ To open it again, tap **Open valve** and confirm.
 
 <img src={require("./img/fig/app-home.png").default} width="240" alt="The app's Home tab." />
 
-*Figure 30: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
+*Figure 37: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
 2. **Tap Close valve** to confirm. To open it again, tap **Open**.
 
 <img src={require("./img/fig/app-close-valve.png").default} width="240" alt="Confirm in the app." />
 
-*Figure 31: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
+*Figure 38: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
 
 | Who | Can close | Can open |
 |---|---|---|
@@ -519,7 +555,7 @@ Up to 10 people can share a home. Owners can open and close the valve; Members c
 
 <img src={require("./img/fig/app-invite.png").default} width="240" alt="Add to this home." />
 
-*Figure 32: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
+*Figure 39: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
 
 # 13. Update the panel software
 
@@ -529,7 +565,7 @@ About 10 minutes. Keep the panel plugged in. The panel can also update itself at
 
 <img src={require("./img/fig/app-update.png").default} width="240" alt="Update available in the app." />
 
-*Figure 33: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
+*Figure 40: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
 
 **On the panel:**
 
@@ -538,19 +574,19 @@ About 10 minutes. Keep the panel plugged in. The panel can also update itself at
 
 ![About this panel with an update.](img/fig/panel-about-update.png)
 
-*Figure 34: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
+*Figure 41: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
 
 3. **Wait.** The card shows **Installing v…**, then the panel shows **Updating software. Do not unplug.** and the screen turns off for 3 to 10 minutes. This is normal. The panel restarts by itself.
 
 ![The update notice.](img/fig/panel-updating.png)
 
-*Figure 35: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+*Figure 42: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
 
 4. **Check the card.** For about a minute it says the new version is **on trial**; the panel keeps it by itself. Then it shows **Up to date**.
 
 ![Up to date.](img/fig/panel-about-uptodate.png)
 
-*Figure 36: Up to date.* 1 = **Up to date**. 2 = **Check for updates**. 3 = **Running**: the version on your panel. 4 = **Automatic updates**: installs at night when the panel is idle.
+*Figure 43: Up to date.* 1 = **Up to date**. 2 = **Check for updates**. 3 = **Running**: the version on your panel. 4 = **Automatic updates**: installs at night when the panel is idle.
 
 #### If something goes wrong
 
@@ -568,7 +604,7 @@ The panel keeps protecting your home without Wi-Fi: leak detection, the alert on
 
 ![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
 
-*Figure 37: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
+*Figure 44: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|
@@ -588,7 +624,7 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Wall panel sheet. Picture to be added." />
 
-*Figure 38: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name**. 2 = **Unlink this panel**. 3 = **Factory reset panel**.
+*Figure 45: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name**. 2 = **Unlink this panel**. 3 = **Factory reset panel**.
 
 ## 15.2 Factory reset
 
@@ -604,11 +640,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 ![A battery is low.](img/fig/panel-battery-low.png)
 
-*Figure 39: Battery low.* 1 = the device and its battery.
+*Figure 46: Battery low.* 1 = the device and its battery.
 
 ![A battery is almost empty.](img/fig/panel-battery-critical.png)
 
-*Figure 40: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+*Figure 47: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
 
 | Battery | What you see | What to do |
 |---|---|---|
@@ -664,13 +700,13 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
-*Figure 41: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
+*Figure 48: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
 
 | Setting | Panel | App |
 |---|---|---|
 | Temperature unit | **Settings › Display › Temperature** | Fixed: **Settings › Units** reads **L · kWh · °C** |
-| Time zone | **Settings › Time & location › Time zone**, **Date & time** | Not set in the app |
-| Home location | **Settings › Time & location › Location**, **Home › Address** | **Settings › Home location** (read-only) |
+| Time zone | **Settings › Time & location › Time zone** (search a suburb or pick a city), **Date & time** | Not set in the app |
+| Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *Set on your wall panel*) |
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
 | Electricity and water rates, billing cycle | **Settings › Rates** (read-only when linked) | **Settings › Rates & billing** (owner) |
 | Monthly budget | none | **Settings › Monthly budget** (owner) |
