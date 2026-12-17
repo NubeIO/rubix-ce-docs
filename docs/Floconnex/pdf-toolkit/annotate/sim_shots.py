@@ -87,6 +87,8 @@ def about(store, *args, **env):
 
 ADD = dict(ALZ_SIM_DEVICES="3")
 SHOTS = {
+    # Location sheet with the suburb search (0.10.18): the Home Address row, "Richmond" typed
+    "sim-place-address":      app("settings", "place-search", ALZ_SIM_PICK_FOR="place", ALZ_SIM_SEARCH_TYPE="Richmond"),
     # first run
     "sim-setup-welcome":      app("setup_welcome"),
     "sim-setup-wifi-list":    app("setup_wifi", "wifi-list"),
@@ -120,6 +122,8 @@ SHOTS = {
     "sim-systemconfig":       app("systemconfig", "", **ADD),
     "sim-water-details":      app("systemconfig", "device-details-water", ALZ_SIM_DETAILS_LIVE="1", ALZ_SIM_VALVES="1", **ADD),
     "sim-water-devices":      app("systemconfig", "device-devices", **ADD),
+    # 0.10.18 (#565): every look of the list: sensor art, Online / Offline / Late / Waiting pills (ALZ_SIM_DEVICE_MIX)
+    "sim-water-devices-pills": app("systemconfig", "device-devices", ALZ_SIM_DEVICES="6", ALZ_SIM_DEVICE_MIX="1"),
     "sim-device-edit":        app("systemconfig", "device-edit", **ADD),
     "sim-device-remove":      app("systemconfig", "device-remove", **ADD),
     "sim-leak-protection":    app("systemconfig", "device-leak", ALZ_SIM_VALVES="1", ALZ_SIM_LEAK_PROT="on", **ADD),
