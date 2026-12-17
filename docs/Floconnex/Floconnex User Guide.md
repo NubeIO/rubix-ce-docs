@@ -85,7 +85,7 @@ About 3 minutes. Stand next to the wall panel. The panel must be on your Wi-Fi.
 
 The panel shows a 6-digit code at the end of its first-run setup (Wi-Fi, time zone). Tapped **Set up later** in the setup? The panel then shows **Finish setting up this panel**, with what is still to do. Not on the screen any more? On Home, tap the bar *Not linked yet · Link to the app*, or follow these steps:
 
-1. **On the panel's Home, tap Settings** (Figure 14, 4).
+1. **On the panel's Home, tap Settings** (Figure 15, 4).
 2. **Tap Link this panel.**
 
 ![Settings on a panel that is not linked.](img/fig/panel-settings-unlinked.png)
@@ -149,7 +149,7 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 <div class="callout-info">
 
-**Note:** A panel keeps its channel while it has devices. To move a panel to another channel, pick it and confirm **Move to CH…?**: the devices stop reporting until you press each one again so it finds the new channel. Only do this if you must.
+**Note:** A panel keeps its channel while it has devices. To move a panel to another channel, pick it and confirm **Move to CH…?**: the devices stop reporting until you hold each one's button for 3 seconds again so it finds the new channel. Only do this if you must.
 
 </div>
 
@@ -159,7 +159,7 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 |---|---|
 | *All five channels are used by other panels in this building.* | Ask the owner of another panel to change theirs. |
 | *Another panel of this home already uses that channel. Pick a free one.* | Choose a channel marked **Free**. |
-| *This panel keeps its channel while it has devices.* | Confirm **Move to CH…?** only if you accept pressing each device again. |
+| *This panel keeps its channel while it has devices.* | Confirm **Move to CH…?** only if you accept holding each device's button again. |
 | *The panel is offline, so nothing was changed.* | Check the panel's Wi-Fi, then try again. |
 | *The panel software is too old for this. Update the panel first.* | Update the panel (section 13). |
 
@@ -171,9 +171,9 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 1. **Open Settings › Add a device.** (No panel yet? The app says *Link a wall panel first*: section 5.)
 2. **Choose the device.** Either **scan the label** (the QR code on the device or its box), or **type the 8-character ID** printed on the label after you choose the type: **Water leak sensor**, **Water valve**, **Water meter sensor** or **Energy meter sensor**. The ID looks like `05C06DD6`, with **C0** as the 3rd and 4th characters.
-3. **No label?** Tap **Find it by its button** and press the device's button; your panel listens (the app shows a listening animation) and shows the device that just sent. The app lists its ending: check it against the label, then tap **This is the one**. Press: leak sensor, hold **SET**; meter, **Tap RST**; a new valve, just wait. **Nothing shows?** Press the device again and keep waiting.
+3. **No label?** Under the choices, one small line says **Find it by its button**. Use it only when you cannot scan or type the ID. Hold the device's button for 3 seconds (valve: just wait); your panel listens and shows the device that just sent. Check its ending against the device, then tap **This is the one**. **Nothing shows?** Hold the button 3 seconds again, close to the panel, and keep waiting.
 4. **Meters only: type the two numbers** printed on your meter (**Pulses per kWh** for energy; **Litres per pulse** for water) and the reading now, then tap **Add to panel**.
-5. **Make the device join.** The app shows the steps for your device (section 7.2). The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
+5. **Make the device join.** Follow the table in section 7.2 for your device (the steps in the app may be worded differently; the buttons and times in the table are the ones to use). The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
 6. **Name it and choose its room**, so an alert says where to look. Tap **Save device**, then **Done**, or **Add another device**.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Add a device. Picture to be added." />
@@ -184,14 +184,22 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 *Figure 12: Waiting to join.* **[PLACEHOLDER: picture to be taken.]** 1 = the steps for the device. 2 = **Listening on CH…** and the time left. 3 = **Keep waiting in the background**.
 
-## 7.2 What to do on each device
+## 7.2 Know your devices and connect them
 
-| Device | Make it join |
-|---|---|
-| **Water leak sensor** | Open the cover (undo the 4 screws) and turn it over. **Hold SET** (the round button in the middle of the bottom) **until the light stays blue**: a blinking blue light means it is looking for your panel. **Wait for 3 green flashes**: it is connected. The app shows **Hold 3 s** on SET. Do not hold SET for 10 seconds: that switches it off. |
-| **Water meter sensor** and **energy meter sensor** | Open the cover. A **new meter**: **Tap RST** (press it once); the light flashes, then the meter sends to your panel. A meter **used before**: **hold USR for 3 seconds until the light blinks fast** (USR is next to the light, on the board), then let go. Its light then flashes each time it sends. |
-| **Water valve**, new | **Just wait.** A new valve looks for your panel every minute and its light blinks once a second. **A long light means connected**; it can take up to a minute. |
-| **Water valve**, used before | **Make sure the valve is closed** (0 percent). **Touch OFF twice within 5 seconds** (the app shows **Tap twice**: touch and hold, let go, then once more). **Wait for the long light.** Three quick blinks mean it did not work: try again. |
+The sensors and the valve talk to the panel by radio (LoRa). Each one has a **label with a QR code**; the **8-character ID** is printed under it, such as `A1C0B2D3`.
+
+To **connect** a sensor to the panel, hold its button for **3 seconds** (not a short press). On the **leak sensor** the button is **SET**, in the middle of its base: turn the sensor over, no cover to open. On the **water meter** and **energy meter sensors** the button is **USR**, inside the cover (4 screws). The sensor then searches the radio channels until it finds the panel, and its blue light blinks when it sends. Close a meter's cover again once the app shows it as added. After that, a sensor reports by itself about every 2 minutes; you never need to open it. The main water valve has its own steps (table).
+
+| Device | Where it goes | To connect it | Reports by itself |
+|---|---|---|---|
+| **Leak sensor** | Flat on the floor, where water would collect. | Turn it over, hold **SET** (middle of the base) for 3 s. | About every 2 minutes, and at once when it gets wet or dry. |
+| **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes. |
+| **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes. |
+| **Main water valve** | On the main water pipe. A licensed plumber fits it. | New valve: it wakes about every minute and connects by itself; just wait. Valve used on a panel before: set it to OFF (0 %), then hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
+
+![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
+
+*Figure 13: Your devices.* How to connect each one, and how often it reports by itself.
 
 <div class="callout-warning">
 
@@ -203,7 +211,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 | What you see | What to do |
 |---|---|
-| **Your panel has not heard it yet** | Press its button again, then **Keep waiting**. Bring the device near the panel and check its battery. |
+| **Your panel has not heard it yet** | Hold the button for 3 seconds again (a valve: wait up to a minute, or repeat the OFF steps), close to the panel, then **Keep waiting**. Check the battery. |
 | *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
 | **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 7.3). |
 | *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 7.3), then add it again. |
@@ -219,7 +227,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Device settings. Picture to be added." />
 
-*Figure 13: Device settings.* **[PLACEHOLDER: picture to be taken.]** 1 = **Name** and **Room**. 2 = **Save**. 3 = **Remove device**.
+*Figure 14: Device settings.* **[PLACEHOLDER: picture to be taken.]** 1 = **Name** and **Room**. 2 = **Save**. 3 = **Remove device**.
 
 ## 7.4 Rooms
 
@@ -231,7 +239,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 ![The panel's Home screen.](img/fig/panel-home.png)
 
-*Figure 14: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Analysis**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
+*Figure 15: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Analysis**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
 
 - **Tap a tile** to open its page. Tap the back arrow to return.
 - **The bar at the bottom** reads *Your home is protected* when all is well.
@@ -242,21 +250,21 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 ![The Water page.](img/fig/panel-water.png)
 
-*Figure 15: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
+*Figure 16: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
 
 ## 8.3 Settings
 
-1. **On Home, tap Settings** (Figure 14, 4). **Swipe up** on the right-hand column to see more.
+1. **On Home, tap Settings** (Figure 15, 4). **Swipe up** on the right-hand column to see more.
 
 ![Settings.](img/fig/panel-settings-top.png)
 
-*Figure 16: Settings.* 1 = **Account**. 2 = **System configuration**: your devices and their batteries. 3 = **About this panel**: version and updates. 4 = swipe up here.
+*Figure 17: Settings.* 1 = **Account**. 2 = **System configuration**: your devices and their batteries. 3 = **About this panel**: version and updates. 4 = swipe up here.
 
 Further down are **Rates**, **Display**, **Time & location**, **Wi-Fi** and **Remote support** (section 8.4). The full map is in *Appendix B*. Your own choices are in section 9.
 
 ![Settings, scrolled down.](img/fig/panel-settings-bottom.png)
 
-*Figure 17: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**: not needed for owners.
+*Figure 18: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**: not needed for owners.
 
 <div class="callout-danger">
 
@@ -300,7 +308,7 @@ The unit changes the temperature on the **Weather** tile and page, the forecast 
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Settings, Display card. Picture to be added." />
 
-*Figure 18: Display.* **[PLACEHOLDER: panel picture to be taken.]** 1 = **Temperature**. 2 = **Theme**. 3 = **Font size**.
+*Figure 19: Display.* **[PLACEHOLDER: panel picture to be taken.]** 1 = **Temperature**. 2 = **Theme**. 3 = **Font size**.
 
 <div class="callout-info">
 
@@ -318,7 +326,7 @@ Your panel needs the right time zone for its clock, the standby screen and the t
 
 ![The time zone on a new panel.](img/fig/panel-setup-zone.png)
 
-*Figure 19: Time zone, first-run setup.* 1 = **Confirm**. 2 = **Change**.
+*Figure 20: Time zone, first-run setup.* 1 = **Confirm**. 2 = **Change**.
 
 The first-run setup asks the same on its **Time zone** step: tap **Confirm** if it is right (or if it shows **Not set**), or **Change**, pick your city and tap **Confirm**. The step says *Your home uses this zone once you link the app.*
 
@@ -349,7 +357,7 @@ The home's place decides where the weather is read and what the Weather page nam
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Home location in the app. Picture to be added." />
 
-*Figure 20: Home location.* **[PLACEHOLDER: picture to be taken.]** 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
+*Figure 21: Home location.* **[PLACEHOLDER: picture to be taken.]** 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
 
 <div class="callout-info">
 
@@ -377,7 +385,7 @@ Your home has one currency. It starts as the Australian dollar (**AUD**). Only t
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Home currency. Picture to be added." />
 
-*Figure 21: Home currency.* **[PLACEHOLDER: picture to be taken.]** 1 = **Currency**. 2 = **Search currency or code**. 3 = **Change to …**.
+*Figure 22: Home currency.* **[PLACEHOLDER: picture to be taken.]** 1 = **Currency**. 2 = **Search currency or code**. 3 = **Change to …**.
 
 <div class="callout-warning">
 
@@ -406,7 +414,7 @@ The wall panel shows the same rates under **Settings › Rates** (**Electricity*
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Rates and billing. Picture to be added." />
 
-*Figure 22: Rates & billing.* **[PLACEHOLDER: picture to be taken.]** 1 = **Home currency**. 2 = **Electricity**: usage rate and supply charge. 3 = **Water**. 4 = **Billing cycle**.
+*Figure 23: Rates & billing.* **[PLACEHOLDER: picture to be taken.]** 1 = **Home currency**. 2 = **Electricity**: usage rate and supply charge. 3 = **Water**. 4 = **Billing cycle**.
 
 Members see the rates but cannot change them (*Only the home owner can change rates.*).
 
@@ -430,11 +438,11 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure 23: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
+*Figure 24: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
-*Figure 24: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one. 3 = **It's a false alarm**.
+*Figure 25: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one. 3 = **It's a false alarm**.
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
@@ -442,13 +450,13 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 <img src={require("./img/fig/app-false-alarm.png").default} width="240" alt="Is this a false alarm?" />
 
-*Figure 25: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
+*Figure 26: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 
 5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.**
 
 ![The leak stopped.](img/fig/panel-leak-stopped.png)
 
-*Figure 26: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
+*Figure 27: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
 
 6. **Open the valve again** (section 11). It never reopens by itself.
 
@@ -463,23 +471,23 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 ## 11.1 On the wall panel
 
 1. **On Home, tap the Water tile.** The **Main water valve** card shows **Open** or **Closed**.
-2. **Tap Close valve** (Figure 15, 3). The panel asks to confirm.
+2. **Tap Close valve** (Figure 16, 3). The panel asks to confirm.
 
 <img src={require("./img/fig/panel-valve-confirm.png").default} width="320" alt="Confirm closing the valve." />
 
-*Figure 27: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
+*Figure 28: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
 3. **Tap Close valve.** The card shows **Closing…** until the valve answers. This can take up to 15 minutes (see the note in section 11.2). You can leave the page meanwhile.
 
 ![The valve is closing.](img/fig/panel-valve-closing.png)
 
-*Figure 28: Closing.* 1 = **Closing…**.
+*Figure 29: Closing.* 1 = **Closing…**.
 
 4. **The card shows Closed** when the valve has closed.
 
 ![The valve is closed.](img/fig/panel-valve-closed.png)
 
-*Figure 29: Closed.* 1 = **Closed**. 2 = **Open valve**.
+*Figure 30: Closed.* 1 = **Closed**. 2 = **Open valve**.
 
 To open it again, tap **Open valve** and confirm.
 
@@ -489,13 +497,13 @@ To open it again, tap **Open valve** and confirm.
 
 <img src={require("./img/fig/app-home.png").default} width="240" alt="The app's Home tab." />
 
-*Figure 30: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
+*Figure 31: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
 2. **Tap Close valve** to confirm. To open it again, tap **Open**.
 
 <img src={require("./img/fig/app-close-valve.png").default} width="240" alt="Confirm in the app." />
 
-*Figure 31: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
+*Figure 32: Close the main water valve?* 1 = **Close valve**. 2 = **Cancel**.
 
 | Who | Can close | Can open |
 |---|---|---|
@@ -520,7 +528,7 @@ Up to 10 people can share a home. Owners can open and close the valve; Members c
 
 <img src={require("./img/fig/app-invite.png").default} width="240" alt="Add to this home." />
 
-*Figure 32: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
+*Figure 33: Add to this home.* 1 = **Username**. 2 = **Find**. 3 = **Cancel**.
 
 # 13. Update the panel software
 
@@ -530,28 +538,28 @@ About 10 minutes. Keep the panel plugged in. The panel can also update itself at
 
 <img src={require("./img/fig/app-update.png").default} width="240" alt="Update available in the app." />
 
-*Figure 33: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
+*Figure 34: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
 
 **On the panel:**
 
-1. **Open Settings › About this panel** (Figure 16, 3). The top card says **Up to date**, or **Update v… is available**.
+1. **Open Settings › About this panel** (Figure 17, 3). The top card says **Up to date**, or **Update v… is available**.
 2. **Tap Download and install.** (No update shown? Tap **Check for updates** first.)
 
 ![About this panel with an update.](img/fig/panel-about-update.png)
 
-*Figure 34: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
+*Figure 35: An update is available.* 1 = **Update v0.11.0 is available** (the number is the new version). 2 = **Download and install**.
 
 3. **Wait.** The card shows **Installing v…**, then the panel shows **Updating software. Do not unplug.** and the screen turns off for 3 to 10 minutes. This is normal. The panel restarts by itself.
 
 ![The update notice.](img/fig/panel-updating.png)
 
-*Figure 35: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
+*Figure 36: Updating software.* 1 = **Updating software. Do not unplug.** 2 = the countdown before the screen turns off.
 
 4. **Check the card.** For about a minute it says the new version is **on trial**; the panel keeps it by itself. Then it shows **Up to date**.
 
 ![Up to date.](img/fig/panel-about-uptodate.png)
 
-*Figure 36: Up to date.* 1 = **Up to date**. 2 = **Check for updates**. 3 = **Running**: the version on your panel. 4 = **Automatic updates**: installs at night when the panel is idle.
+*Figure 37: Up to date.* 1 = **Up to date**. 2 = **Check for updates**. 3 = **Running**: the version on your panel. 4 = **Automatic updates**: installs at night when the panel is idle.
 
 #### If something goes wrong
 
@@ -569,7 +577,7 @@ The panel keeps protecting your home without Wi-Fi: leak detection, the alert on
 
 ![The panel lost its Wi-Fi.](img/fig/panel-offline.png)
 
-*Figure 37: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
+*Figure 38: No Wi-Fi connection.* 1 = the notice: the panel reconnects by itself.
 
 | What you see | What it means |
 |---|---|
@@ -589,7 +597,7 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Wall panel sheet. Picture to be added." />
 
-*Figure 38: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name** and **Rename**. 2 = **Factory reset panel**. 3 = **Unlink this panel**.
+*Figure 39: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name** and **Rename**. 2 = **Factory reset panel**. 3 = **Unlink this panel**.
 
 ## 15.2 Factory reset
 
@@ -605,11 +613,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 ![A battery is low.](img/fig/panel-battery-low.png)
 
-*Figure 39: Battery low.* 1 = the device and its battery.
+*Figure 40: Battery low.* 1 = the device and its battery.
 
 ![A battery is almost empty.](img/fig/panel-battery-critical.png)
 
-*Figure 40: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+*Figure 41: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
 
 | Battery | What you see | What to do |
 |---|---|---|
@@ -665,7 +673,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
-*Figure 41: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
+*Figure 42: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
 
 | Setting | Panel | App |
 |---|---|---|
