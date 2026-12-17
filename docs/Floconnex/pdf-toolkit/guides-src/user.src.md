@@ -276,9 +276,9 @@ To see every water device the panel knows, open **Settings › System configurat
 
 ![The All water devices list.](img/fig/panel-water-devices.png)
 
-*Figure @water-devices: All water devices.* 1 = the device picture: a leak sensor, a water meter or a valve. 2 = the status pill. 3 = the battery and signal. 4 = **Add device**.
+*Figure @water-devices: All water devices.* 1 = the device picture: a leak sensor, a water meter or a valve. 2 = the status pill (second line). 3 = the battery and signal. 4 = **Add device**.
 
-The pill says how the panel hears the device: **Online** (green) means it reported recently, **Late** (amber) means it has been quiet longer than usual, **Offline** means the panel has not heard it for a long time, and **Waiting** (grey) means a new device that has not sent its first message yet.
+Each row has two lines. Under each name, a coloured dot and word show **Online** (green), **Late** (amber), **Offline** (red) or **Waiting** (grey), then when it last reported. **Online** means it reported recently, **Late** means it has been quiet longer than usual, **Offline** means the panel has not heard it for a long time, and **Waiting** means a new device that has not sent its first message yet.
 
 ## 8.3 Settings
 
