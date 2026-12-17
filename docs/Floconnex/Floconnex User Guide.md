@@ -81,6 +81,8 @@ Your username has 3 to 32 letters, numbers, dots, dashes or underscores. Your pa
 
 About 3 minutes. Stand next to the wall panel. The panel must be on your Wi-Fi.
 
+**One panel per home.** Your account can have several homes (for example your house and a holiday flat), but each home links to **one** wall panel. A second panel needs its own home: on Settings, tap your home name (**Switch home**), then **Add a home**. A panel belongs to one home only. More panels in one home may come later.
+
 ## 5.1 Find the code on the panel
 
 The panel shows a 6-digit code at the end of its first-run setup (Wi-Fi, time zone). Tapped **Set up later** in the setup? The panel then shows **Finish setting up this panel**, with what is still to do. Not on the screen any more? On Home, tap the bar *Not linked yet · Link to the app*, or follow these steps:
@@ -661,11 +663,11 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 15.2 Factory reset
 
-**Factory reset panel** is at the bottom of the same sheet. Use it only if support asks you to. The app first says it erases the panel's Wi-Fi, settings, LoRa devices and the link to this home; your account, the home's history and other panels stay, and you add the LoRa devices again afterwards. It cannot be undone. The panel must be online; the app then says *Panel is resetting*. The same reset is in the panel's own **Settings** (**Factory reset**).
+**Factory reset panel** is at the bottom of the same sheet. Use it only if support asks you to. The app first says it erases the panel's Wi-Fi, settings, LoRa devices and the link to this home; your account and the home's history stay, and you add the LoRa devices again afterwards. It cannot be undone. The panel must be online; the app then says *Panel is resetting*. The same reset is in the panel's own **Settings** (**Factory reset**).
 
 ## 15.3 Delete the home
 
-**Settings › Delete home** removes the home for everyone in it, with its devices and history, and unlinks the panels. Only the owner can do this, and you type the home name to confirm. **It cannot be undone.**
+**Settings › Delete home** removes the home for everyone in it, with its devices and history, and unlinks its panel. Only the owner can do this, and you type the home name to confirm. **It cannot be undone.**
 
 # 16. Batteries
 
