@@ -388,57 +388,74 @@ src = "lcd/sim-place-offline.png"
 out = "panel-place-offline.png"
 marks = [[385, 118, 1], [790, 150, 2]]
 
-# ---------- v10.18 shots (Pixel 6a, app dd194e2c, demo data; panel 0.10.18) ----------
+# ---------- v10.18 shots, LIGHT theme (Pixel 6a, app main 0d53d150, demo home; panel 0.10.18) ----------
+# Light mode throughout (operator 2026-12-17). Raws: img/orig/app/L-*.png. Nothing private shows in them (no email,
+# Panel ID or IP; panel "Hallway panel", suburb "Manly, NSW", demo device names). L-join-* are the app's light
+# goldens (ST-APP-LORA-006 / 008), upscaled 786 -> 1080 wide.
 [[figure]]
-src = "app/V18-lora-channel.png"
+src = "app/L-lora-channel.png"
 out = "app-lora-channel.png"
-marks = [[760, 573, 1], [700, 744, 2], [900, 1443, 3]]
+marks = [[1010, 432, 1], [650, 1024, 2], [1015, 1135, 3]]
 
 [[figure]]
-src = "app/V18-add-choose.png"
+src = "app/L-add-choose.png"
 out = "app-add-choose.png"
-marks = [[45, 568, 1], [1037, 899, 2], [240, 1806, 3]]
+marks = [[45, 568, 1], [1037, 899, 2], [250, 1808, 3]]
 
 [[figure]]
-src = "app/V18-devices-waiting.png"
-out = "app-devices-waiting.png"
-crop = [0, 100, 1080, 1780]
-marks = [[656, 1630, 1]]
+src = "app/L-already-in-home.png"
+out = "app-already-in-home.png"
+marks = [[950, 1180, 1], [900, 1392, 2], [640, 1612, 3]]
 
 [[figure]]
-src = "app/V18-device-settings.png"
+src = "app/L-join-leak.png"
+out = "app-join-leak.png"
+marks = [[1030, 460, 1], [830, 1436, 2], [1030, 1893, 3]]
+
+[[figure]]
+src = "app/L-join-valve-used.png"
+out = "app-join-valve.png"
+marks = [[1030, 368, 1], [960, 1392, 2], [1030, 1893, 3]]
+
+[[figure]]
+src = "app/L-device-settings.png"
 out = "app-device-settings.png"
-marks = [[1037, 811, 1], [350, 1075, 2], [300, 1283, 3], [500, 1453, 4]]
+marks = [[1037, 1056, 1], [1037, 1614, 2], [1037, 2158, 3]]
 
 [[figure]]
-src = "app/V18-panel-sheet.png"
+src = "app/L-room-sheet.png"
+out = "app-room-sheet.png"
+marks = [[1037, 1234, 1], [1037, 1926, 2], [1037, 2102, 3]]
+
+[[figure]]
+src = "app/L-panel-sheet.png"
 out = "app-panel-sheet.png"
-marks = [[910, 1035, 1], [900, 1480, 2], [900, 1696, 3]]
+marks = [[900, 1036, 1], [900, 1372, 2], [900, 1596, 3]]
 
 [[figure]]
-src = "app/V18-home-location.png"
+src = "app/L-home-location.png"
 out = "app-home-location.png"
-marks = [[1037, 556, 1], [520, 664, 2], [1045, 800, 3]]
+marks = [[1037, 526, 1], [800, 664, 2], [1045, 780, 3]]
 
 [[figure]]
-src = "app/V18-rates.png"
+src = "app/L-rates.png"
 out = "app-rates.png"
-marks = [[365, 640, 1], [95, 1075, 2], [95, 1664, 3], [95, 1955, 4]]
+marks = [[30, 640, 1], [30, 1115, 2], [30, 1700, 3], [30, 1995, 4]]
 
 [[figure]]
-src = "app/V18-currency-sheet.png"
+src = "app/L-currency-sheet.png"
 out = "app-currency-sheet.png"
-marks = [[1040, 600, 1], [700, 939, 2], [700, 1883, 3]]
+marks = [[1037, 586, 1], [700, 930, 2], [700, 1850, 3]]
 
 [[figure]]
-src = "app/V18-currency-confirm.png"
+src = "app/L-currency-confirm.png"
 out = "app-currency-confirm.png"
-marks = [[930, 939, 1], [930, 1565, 2], [700, 1720, 3]]
+marks = [[940, 1040, 1], [900, 1500, 2], [700, 1720, 3]]
 
 [[figure]]
-src = "app/V18-rooms-empty.png"
-out = "app-rooms-empty.png"
-marks = [[709, 1045, 1], [780, 827, 2]]
+src = "app/L-rooms.png"
+out = "app-rooms.png"
+marks = [[1037, 402, 1], [808, 556, 2], [932, 556, 3], [541, 1172, 4]]
 
 [[figure]]
 src = "lcd/V18-settings-display.png"
