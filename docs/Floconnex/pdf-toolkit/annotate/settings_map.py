@@ -8,7 +8,7 @@ setting lives ("First screen" and "Swipe up"), with the path in grey after
 the item and a coloured tag where it matters. Drawn at 2x for print.
 
 Usage:
-    settings_map.py IMG_DIR installer|user OUT_NAME
+    settings_map.py IMG_DIR user OUT_NAME
 """
 import sys
 from pathlib import Path
@@ -33,32 +33,19 @@ def f(weight, size):
 
 # (item, path after it, tag or None)
 FIRST = {
-    "installer": [
-        ("Account", "Link this panel, when it is not linked yet", None),
-        ("System configuration", "› Water › All water devices › Add device", None),
-        ("", "› Water › Leak protection", None),
-        ("", "› Electrical › All electrical devices › Add device", None),
-        ("Home", "› About this panel › Check for updates", None),
-        ("Notifications · Rates · Display", "", None),
-    ],
     "user": [
         ("Account", "your name, this panel, help", None),
         ("System configuration", "your devices and their batteries", None),
         ("Home", "› About this panel › Check for updates", None),
-        ("Notifications · Rates · Display", "", None),
+        ("Rates", "from your home; set in the app", None),
+        ("Display", "› Temperature, Theme, Font size", None),
     ],
 }
 SECOND = {
-    "installer": [
-        ("Time & location", "", None),
-        ("Wi-Fi", "network, Change network", None),
-        ("Installer access", "QR code for the Floconnex Installer app", ("Installer", TAG_BLUE)),
-        ("Factory reset", "", ("Only if support asks", TAG_RED)),
-    ],
     "user": [
-        ("Time & location", "your home's location", None),
+        ("Time & location", "time zone, location", None),
         ("Wi-Fi", "network, Change network", None),
-        ("Installer access", "for your installer", ("Installer", TAG_BLUE)),
+        ("Remote support", "only with your OK", None),
         ("Factory reset", "", ("Only if support asks", TAG_RED)),
     ],
 }
