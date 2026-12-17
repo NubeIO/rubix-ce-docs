@@ -1,4 +1,4 @@
-# Handover: Floconnex Installer Guide and User Guide
+# Handover: Floconnex User Guide
 
 Branch `docs/floconnex-guides-baseline` (from `Product-Release-2026`). State on 2026-12-12: both guides written to the
 style brief, two review rounds applied, pictures mostly from the shipped apps and the 0.10.12 panel simulator.
@@ -7,8 +7,8 @@ style brief, two review rounds applied, pictures mostly from the shipped apps an
 
 | Path | What |
 |---|---|
-| `docs/Floconnex/pdf-toolkit/guides-src/installer.src.md`, `user.src.md` | **The sources. Edit these.** Figures are referenced by name (`Figure @name`); numbers are generated. |
-| `docs/Floconnex/Floconnex Installer Guide.md`, `Floconnex User Guide.md` | Generated website pages (Docusaurus). Do not edit by hand. |
+| `docs/Floconnex/pdf-toolkit/guides-src/user.src.md` | **The source. Edit this.** Figures are referenced by name (`Figure @name`); numbers are generated. The Installer Guide was removed on 2026-12-17: the Installer app is retired and the home owner links the panel, sets the radio channel and adds devices in the Floconnex app. |
+| `docs/Floconnex/Floconnex User Guide.md` | Generated website page (Docusaurus). Do not edit by hand. |
 | `docs/Floconnex/pdfs/` | PDF, A4 and A5 (customer hand-out). |
 | `docs/Floconnex/docx/` | DOCX, A4 and A5. |
 | `docs/Floconnex/img/orig/` | Raw screenshots (`lcd/` panel 1024x600, `app/` phone 1080x2400). |
@@ -74,3 +74,7 @@ Panel firmware `NubeIO/allianz-dashboard-lcd-firmware` (1e4ca3b6 = 0.10.14, SDK 
 `NubeIO/allianz-home-app` (main 7f6cbf1e), Floconnex Installer `NubeIO/allianz-installer-app` (main 07b13f9, pictures I01-I12 + I03b + I05c on the AVD with Demo data), tester kit
 v10.11 docs (first run, installer QR, OTA guide). Product wording bugs found while writing go to the product teams to be fixed
 first; the guides then follow the fixed wording.
+
+## Placeholders (2026-12-17)
+
+Pictures marked `[PLACEHOLDER: ...]` use `docs/Floconnex/img/placeholder-picture.png`. Replace each with a real shot (raw into `img/orig/`, entry in `figures.toml`) and delete the marker: LoRa channel page, Add a device, Waiting to join, Device settings, Home location, Currency, Rates & billing, Wall panel sheet (app); Settings > Display (panel).

@@ -188,11 +188,10 @@ def device_lineup(img_dir):
 def main():
     out = Path(sys.argv[1]) / "fig"
     out.mkdir(exist_ok=True)
-    installer_card().save(out / "installer-card.png", optimize=True)
     placement().save(out / "panel-placement.png", optimize=True)
     shot_list().save(out / "photo-shot-list.png", optimize=True)
     device_lineup(Path(sys.argv[1])).save(out / "device-lineup.png", optimize=True)
-    print("  mockups: installer-card, panel-placement, photo-shot-list")
+    print("  mockups: panel-placement, photo-shot-list")
 
 
 if __name__ == "__main__":
