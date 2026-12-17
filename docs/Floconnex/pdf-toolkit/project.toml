@@ -1,5 +1,5 @@
 # ============================================================
-# project.toml — Floconnex Installer Guide and User Guide.
+# project.toml — Floconnex User Guide.
 # The only product-specific file in the toolkit (see the Zoneconnex
 # toolkit's INSTRUCTIONS.md for the pipeline). Paths are relative to
 # pdf-toolkit/; guide `file` paths are relative to docs/Floconnex/.
@@ -27,7 +27,7 @@ company    = "Nube iO"
 links      = [
   { text = "nube-io.com", href = "https://nube-io.com" },
 ]
-contact    = "Questions: your installer, or your Floconnex contact person."
+contact    = "Questions: your Floconnex contact person."
 
 [assets]
 image_dir       = "img"
@@ -40,23 +40,11 @@ vector_dir      = "img/orig/lcd"
 image_pairs     = []
 
 [assets.tier_overrides]
-# cropped app parts (card frame, not a phone): a small picture (~77 mm on A4), never a squat "phone"
-"inst-find-gateway" = "small"
-"inst-add-kind"     = "small"
-"inst-name-panel"   = "small"
-
-[[guides]]
-file        = "Floconnex Installer Guide.md"
-title       = "Floconnex<br>Installer Guide"
-subtitle    = "Version 1.0 · panel software 0.10.14 · December 2026"
-cover_sub   = "INSTALLER GUIDE"
-cover_image = "assets/images/cover-panel.png"
-toc         = true
 
 [[guides]]
 file        = "Floconnex User Guide.md"
 title       = "Floconnex<br>User Guide"
-subtitle    = "Version 1.0 · panel software 0.10.14 · December 2026"
+subtitle    = "Version 1.1 · panel software 0.10.17 · December 2026"
 cover_sub   = "USER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true
