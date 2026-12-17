@@ -13,25 +13,23 @@
 35	34	24	24	0	
 86	21	75	31	0	Linked
 86	54	168	17	0	This panel is part of a home
-439	96	146	154	1	
-450	108	124	130	1	
-482	143	60	60	0	
-386	260	252	32	0	Linked to Family home
-440	302	45	22	0	owner
-489	302	94	21	0	Sample User
-378	334	132	26	1	
-390	339	108	16	0	Living room panel
-518	334	128	26	1	
-530	339	104	16	0	Australia/Sydney
-351	370	322	108	1	
-370	381	92	20	0	What\'s next
-370	403	217	20	0	Your devices appear on Home
-370	425	263	20	0	Leak alerts reach the Floconnex app
-370	447	284	20	0	Manage this home any time in Settings
-362	488	300	56	1	
-448	505	127	21	0	Open dashboard
-449	554	125	18	0	Opens by itself in 4 s
-867	28	133	36	0	
+232	119	560	431	1	
+459	144	106	112	1	
+536	226	29	30	1	
+543	233	15	16	0	
+493	180	38	40	0	
+386	268	252	32	0	Linked to Family home
+412	312	199	21	0	Sample User \u00B7 Sydney, NSW
+354	357	38	40	1	
+363	367	19	20	0	
+406	367	217	20	0	Your devices appear on Home
+354	405	38	40	1	
+365	417	15	16	0	
+406	415	263	20	0	Leak alerts reach the Floconnex app
+362	469	300	56	1	
+362	469	60	56	1	
+468	486	87	21	0	Go to Home
+865	28	133	36	0	
 0	0	1024	600	1	
 442	108	140	140	0	
 447	113	130	130	0	
@@ -41,7 +39,7 @@
 407	270	210	92	0	
 442	372	140	17	0	Your room, one touch.
 392	425	240	6	1	
-392	425	230	6	1	
+392	425	231	6	1	
 393	508	15	17	0	by
 420	471	210	92	0	
 420	471	210	92	0	

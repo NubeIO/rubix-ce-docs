@@ -143,7 +143,7 @@ blurs = [[700, 150, 915, 365]]
 [[figure]]
 src = "lcd/sim-linked.png"
 out = "panel-linked.png"
-marks = [["Linked to Family home", 1, "~"], ["Open dashboard", 2]]
+marks = [["Linked to Family home", 1, "~"], ["Go to Home", 2]]
 
 [[figure]]
 src = "lcd/sim-home.png"
@@ -210,10 +210,10 @@ crop = "dialog"   # the step's dialog only: legible in print, shown beside its l
 marks = [["All water devices", 1, "right"], ["Leak protection", 2, "right"], ["Close", 3]]
 
 [[figure]]
-src = "lcd/sim-water-devices.png"
+src = "lcd/sim-water-devices-pills.png"   # 0.10.18: sensor art and a status pill on every row (ALZ_SIM_DEVICE_MIX)
 out = "panel-water-devices.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [[300, 183, 1], ["Panel capacity", 2], ["Add device", 3]]
+marks = [[308, 130, 1], [507, 286, 2], [598, 96, 3], ["Add device", 4, "right"]]
 
 [[figure]]
 src = "lcd/sim-add-frequency.png"
