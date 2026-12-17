@@ -213,7 +213,7 @@ marks = [["All water devices", 1, "right"], ["Leak protection", 2, "right"], ["C
 src = "lcd/sim-water-devices-pills.png"   # 0.10.18: sensor art; line 2 = a status pill with a coloured dot, then when it last reported (ALZ_SIM_DEVICE_MIX)
 out = "panel-water-devices.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [[308, 112, 1, 331, 126], [308, 154, 2, 392, 138], ["87%", 3, "above"], ["Add device", 4, "right"]]
+marks = [[308, 130, 1], [540, 302, 2], [598, 96, 3], ["Add device", 4, "right"]]
 
 [[figure]]
 src = "lcd/sim-add-frequency.png"
