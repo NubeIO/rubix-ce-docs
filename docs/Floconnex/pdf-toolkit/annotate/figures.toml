@@ -58,106 +58,12 @@ marks = [[70, 2056, 1], [370, 2214, 2]]
 
 # ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
 [[figure]]
-src = "lcd/fx-home-setup-not-finished.png"
-out = "panel-home-setup-not-finished.png"
-marks = [[535, 550, 1]]
-
-[[figure]]
 src = "lcd/fx-settings-unlinked.png"
 out = "panel-settings-unlinked.png"
 marks = [[30, 161, 1], [110, 287, 2]]
 
 # ---------- Floconnex Installer app 07b13f9, emulator (debug build, Demo data), 1080 x 2400 ----------
 # a clean demo status bar (9:41); the app header ends near y 240. Blurs: Panel IDs, addresses, IPs (demo values)
-[[figure]]
-src = "app/I01-find-gateway.png"
-out = "inst-find-gateway.png"
-marks = [[55, 1560, 1], [775, 1600, 2], [60, 2234, 3], [440, 2234, 4]]
-blurs = [[250, 1600, 780, 1735]]
-crop = [0, 1420, 1080, 2400]
-frame = "card"   # a cropped part, never inside a device bezel (it reads as a squashed phone / panel)
-
-[[figure]]
-src = "app/I02-login.png"
-out = "inst-login.png"
-marks = [[165, 1100, 1], [165, 1300, 2], [165, 1500, 3], [930, 1690, 4]]
-blurs = [[160, 770, 920, 910]]
-
-[[figure]]
-src = "app/I03-verified.png"
-out = "inst-verified.png"
-marks = [[1000, 290, 1], [90, 2234, 2]]
-blurs = [[150, 100, 600, 160], [620, 405, 960, 460], [210, 805, 800, 910], [500, 1330, 1000, 1395], [500, 1450, 820, 1510]]
-
-[[figure]]
-src = "app/I03b-name-panel.png"
-out = "inst-name-panel.png"
-marks = [[60, 1440, 1], [60, 1770, 2], [600, 2200, 3], [790, 2140, 4]]
-crop = [0, 1000, 1080, 2340]
-frame = "card"
-
-[[figure]]
-src = "app/I04-lora-tab.png"
-out = "inst-lora-tab.png"
-marks = [[320, 690, 1], [1000, 690, 2], [1000, 930, 3], [95, 1350, 4]]
-blurs = [[150, 165, 600, 215]]
-
-[[figure]]
-src = "app/I05-channel.png"
-out = "inst-channel.png"
-marks = [[60, 930, 1], [330, 1236, 2], [60, 1850, 3], [725, 2135, 4]]
-blurs = [[150, 165, 600, 215]]
-
-[[figure]]
-src = "app/I05c-channel-changed.png"
-out = "inst-channel-changed.png"
-marks = [[850, 380, 1], [760, 672, 2], [400, 866, 3], [785, 2050, 4]]
-crop = [0, 206, 1080, 2340]
-frame = "card"
-
-[[figure]]
-src = "app/I06-add-which.png"
-out = "inst-add-which.png"
-marks = [[60, 1230, 1], [620, 890, 2]]
-blurs = [[445, 165, 750, 215], [270, 1270, 500, 1325], [270, 1590, 500, 1650], [270, 1910, 500, 1970]]
-
-[[figure]]
-src = "app/I07-add-address.png"
-out = "inst-add-address.png"
-marks = [[45, 1050, 1], [330, 1300, 2], [45, 1470, 3], [90, 2234, 4]]
-blurs = [[445, 165, 750, 215]]
-
-[[figure]]
-src = "app/I08-add-kind.png"
-out = "inst-add-kind.png"
-marks = [[60, 1740, 1], [570, 1740, 2], [60, 1350, 3], [570, 1350, 4]]
-crop = [0, 1310, 1080, 2150]
-frame = "card"   # a cropped part, never inside a device bezel (it reads as a squashed phone / panel)
-
-[[figure]]
-src = "app/I09-add-review.png"
-out = "inst-add-review.png"
-marks = [[50, 1100, 1], [370, 2234, 2]]
-blurs = [[445, 165, 750, 215]]
-
-[[figure]]
-src = "app/I10-add-waiting.png"
-out = "inst-add-waiting.png"
-marks = [[60, 1370, 1], [60, 1650, 2], [370, 2234, 3]]
-blurs = [[445, 165, 750, 215]]
-
-[[figure]]
-src = "app/I11-add-done.png"
-out = "inst-add-done.png"
-marks = [[60, 1750, 1], [60, 1600, 2], [90, 2234, 3]]
-blurs = [[445, 165, 750, 215]]
-
-[[figure]]
-src = "app/I12-manage.png"
-out = "inst-manage.png"
-marks = [[80, 630, 1], [555, 630, 2], [80, 1140, 3], [80, 1740, 4]]
-blurs = [[150, 165, 460, 215]]
-
 [[figure]]
 src = "app/U04-no-home.png"
 out = "app-no-home.png"
@@ -238,25 +144,6 @@ blurs = [[700, 150, 915, 365]]
 src = "lcd/sim-linked.png"
 out = "panel-linked.png"
 marks = [["Linked to Family home", 1, "~"], ["Open dashboard", 2]]
-
-[[figure]]
-src = "lcd/sim-installer-qr-setup.png"
-out = "panel-installer-qr-setup.png"
-blurs = [[140, 185, 372, 412], [578, 232, 742, 260]]
-masks = [[579, 347, 701, 373]]   # the default password (a dev image shows it): never show a password
-marks = [[115, 158, 1], ["Waiting for the installer", 2], ["Skip for now", 3]]
-
-[[figure]]
-src = "lcd/sim-installer-qr-set.png"
-out = "panel-installer-qr.png"
-blurs = [[140, 185, 372, 412], [578, 232, 742, 260]]
-marks = [[115, 158, 1], [760, 246, 2], ["Set by installer", 3, "right"], ["Close", 4]]
-
-[[figure]]
-src = "lcd/sim-setup-ready.png"
-out = "panel-setup-ready.png"
-blurs = [[40, 462, 216, 492]]
-marks = [["Show what the installer needs", 1], ["Continue to Home", 2], [232, 477, 3], ["Setup steps", 4]]
 
 [[figure]]
 src = "lcd/sim-home.png"
@@ -464,3 +351,97 @@ frame = "card"
 src = "lcd/sim-leak-stopped.png"
 out = "panel-leak-stopped.png"
 marks = [[345, 354, 1], [262, 458, 2], [522, 458, 3]]
+
+# Suburb search sheet (next panel software after 0.10.17, Allianz row 373 part B). Simulator frames, sample owner Tom.
+[[figure]]
+src = "lcd/sim-place-quick-picks.png"
+out = "panel-place-quick-picks.png"
+marks = [[848, 80, 1], [790, 150, 2], [520, 118, 3]]
+
+[[figure]]
+src = "lcd/sim-place-results.png"
+out = "panel-place-results.png"
+marks = [[848, 80, 1], [848, 160, 2], [520, 118, 3]]
+
+[[figure]]
+src = "lcd/sim-place-address.png"
+out = "panel-place-address.png"
+marks = [[275, 38, 1], [848, 80, 2], [848, 160, 3]]
+
+[[figure]]
+src = "lcd/sim-place-after-pick.png"
+out = "panel-place-after-pick.png"
+marks = [[978, 246, 1]]
+
+[[figure]]
+src = "lcd/sim-place-weather.png"
+out = "panel-place-weather.png"
+marks = [[480, 60, 1]]
+
+[[figure]]
+src = "lcd/sim-place-no-hits.png"
+out = "panel-place-no-hits.png"
+marks = [[440, 118, 1]]
+
+[[figure]]
+src = "lcd/sim-place-offline.png"
+out = "panel-place-offline.png"
+marks = [[385, 118, 1], [790, 150, 2]]
+
+# ---------- v10.18 shots (Pixel 6a, app dd194e2c, demo data; panel 0.10.18) ----------
+[[figure]]
+src = "app/V18-lora-channel.png"
+out = "app-lora-channel.png"
+marks = [[760, 573, 1], [700, 744, 2], [900, 1443, 3]]
+
+[[figure]]
+src = "app/V18-add-choose.png"
+out = "app-add-choose.png"
+marks = [[45, 568, 1], [1037, 899, 2], [240, 1806, 3]]
+
+[[figure]]
+src = "app/V18-devices-waiting.png"
+out = "app-devices-waiting.png"
+crop = [0, 100, 1080, 1780]
+marks = [[656, 1630, 1]]
+
+[[figure]]
+src = "app/V18-device-settings.png"
+out = "app-device-settings.png"
+marks = [[1037, 811, 1], [350, 1075, 2], [300, 1283, 3], [500, 1453, 4]]
+
+[[figure]]
+src = "app/V18-panel-sheet.png"
+out = "app-panel-sheet.png"
+marks = [[910, 1035, 1], [900, 1480, 2], [900, 1696, 3]]
+
+[[figure]]
+src = "app/V18-home-location.png"
+out = "app-home-location.png"
+marks = [[1037, 556, 1], [520, 664, 2], [1045, 800, 3]]
+
+[[figure]]
+src = "app/V18-rates.png"
+out = "app-rates.png"
+marks = [[365, 640, 1], [95, 1075, 2], [95, 1664, 3], [95, 1955, 4]]
+
+[[figure]]
+src = "app/V18-currency-sheet.png"
+out = "app-currency-sheet.png"
+marks = [[1040, 600, 1], [700, 939, 2], [700, 1883, 3]]
+
+[[figure]]
+src = "app/V18-currency-confirm.png"
+out = "app-currency-confirm.png"
+marks = [[930, 939, 1], [930, 1565, 2], [700, 1720, 3]]
+
+[[figure]]
+src = "app/V18-rooms-empty.png"
+out = "app-rooms-empty.png"
+marks = [[709, 1045, 1], [780, 827, 2]]
+
+[[figure]]
+src = "lcd/V18-settings-display.png"
+out = "panel-settings-display.png"
+marks = [[983, 540, 1], [983, 492, 2], [665, 448, 3]]
+blurs = [[296, 234, 352, 264], [90, 146, 200, 176], [222, 200, 350, 224]]
