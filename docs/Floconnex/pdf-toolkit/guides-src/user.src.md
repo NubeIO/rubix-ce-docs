@@ -145,7 +145,7 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 <img src={require("./img/fig/app-lora-channel.png").default} width="240" alt="LoRa channel." />
 
-*Figure @channel: LoRa channel.* 1 = a **Free** channel. 2 = **Current**: the channel the panel uses now. 3 = **Set CH…**. The app marks one free channel **Recommended**.
+*Figure @channel: LoRa channel.* 1 = the panel's own card: its channel and frequency, and how many devices talk on it. 2 = **Current**: the channel the panel uses now, ticked. 3 = a channel marked **Free**.
 
 <div class="callout-info">
 
@@ -178,11 +178,11 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 <img src={require("./img/fig/app-add-choose.png").default} width="240" alt="Add a device." />
 
-*Figure @add-device: Add a device.* 1 = **Scan the device label**. 2 = the device types: tap one to type its ID. 3 = the small link **No label? Find it by its button**.
+*Figure @add-device: Add a device.* 1 = **Scan the device label**. 2 = the device types: tap one to type its ID. 3 = the quiet line **No label? Find it by its button**.
 
-<img src={require("./img/fig/app-devices-waiting.png").default} width="240" alt="A device waiting to join." />
+<img src={require("./img/fig/app-already-in-home.png").default} width="240" alt="Already in your home." />
 
-*Figure @add-join: Waiting to join.* 1 = **Waiting to join**: the new device in **Settings › Devices** until the panel hears it. (The other rows show **Online** or **Offline**.)
+*Figure @already-in-home: Already in your home.* 1 = the message: which device it is and where it is connected. 2 = **Open device**. 3 = **OK**. The popup also appears when a device found by its button is already in your home.
 
 ## 7.2 Know your devices and connect them
 
@@ -200,6 +200,16 @@ To **connect** a sensor to the panel, hold its button for **3 seconds** (not a s
 ![The four devices, the button to hold and how often they report.](img/fig/device-lineup.png)
 
 *Figure @device-lineup: Your devices.* How to connect each one, and how often it reports by itself.
+
+When you make a device join, the app shows its steps and the time left (**Listening on CH…**). The two pictures below are the leak sensor and a valve that was used on a panel before.
+
+<img src={require("./img/fig/app-join-leak.png").default} width="240" alt="Connect the water leak sensor." />
+
+*Figure @join-leak: Connect the water leak sensor.* 1 = the sensor and the button to hold (**Hold 3 s**). 2 = the steps: turn the sensor over, hold **SET** for 3 seconds, wait while it joins. 3 = **Listening on CH…** with the time left.
+
+<img src={require("./img/fig/app-join-valve.png").default} width="240" alt="Connect the water valve, used before." />
+
+*Figure @join-valve: Connect the water valve (used before).* 1 = **New valve** or **Used before**. 2 = the steps for a used valve: set it to OFF (0 percent), hold **OFF** for 1 second, twice. 3 = **Listening on CH…**.
 
 <div class="callout-warning">
 
@@ -223,19 +233,23 @@ To **connect** a sensor to the panel, hold its button for **3 seconds** (not a s
 ## 7.3 Change or remove a device
 
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
-2. **Change its Name or Room, then tap Save.** Or tap **Remove device** and confirm **Remove**: the panel stops listening to it; its history stays in the app.
+2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app.
 
 <img src={require("./img/fig/app-device-settings.png").default} width="240" alt="Device settings." />
 
-*Figure @device-settings: Device settings.* 1 = **Name**. 2 = **Room**. 3 = **Save**. 4 = **Remove device**.
+*Figure @device-settings: Device settings.* 1 = the **Details** card: **Name**, **Room** and **Panel** (the panel and its channel). 2 = **Remove device**: *The panel forgets it. You can add it again later.* 3 = **Save**.
+
+<img src={require("./img/fig/app-room-sheet.png").default} width="240" alt="Room sheet." />
+
+*Figure @room-sheet: Room.* 1 = **No room**. 2 = a room: the tick marks the current one. 3 = **New room**.
 
 ## 7.4 Rooms
 
 **Settings › Rooms** lists your rooms (for example Kitchen, Bathroom), each with its colour icon. Tap **Add a room**, or use the pen (rename) and bin (delete) buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
 
-<img src={require("./img/fig/app-rooms-empty.png").default} width="240" alt="No rooms yet." />
+<img src={require("./img/fig/app-rooms.png").default} width="240" alt="Rooms." />
 
-*Figure @rooms-empty: No rooms yet.* 1 = **Add a room**. 2 = the empty list: *No rooms yet*.
+*Figure @rooms: Rooms.* 1 = the rooms, each with its colour icon and how many devices it holds (*No devices* or *2 devices*). 2 = the pen: rename. 3 = the bin: delete. 4 = **Add a room**.
 
 # 8. Use the wall panel
 
@@ -460,7 +474,7 @@ The wall panel shows the same rates under **Settings › Rates** (**Electricity*
 
 <img src={require("./img/fig/app-rates.png").default} width="240" alt="Rates and billing." />
 
-*Figure @rates: Rates & billing.* 1 = **Currency**. 2 = the electricity **Usage rate** (with **Tariff** and **Supply charge**). 3 = the water **Usage rate**. 4 = **Billing cycle**.
+*Figure @rates: Rates & billing.* 1 = **Currency**. 2 = the electricity **Usage rate** (with **Tariff**, **Supply charge** and **Solar feed-in**). 3 = the water **Usage rate**. 4 = **Billing cycle**.
 
 Members see the rates but cannot change them (*Only the home owner can change rates.*).
 
