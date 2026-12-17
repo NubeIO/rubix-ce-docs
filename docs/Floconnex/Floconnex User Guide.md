@@ -83,7 +83,7 @@ About 3 minutes. Stand next to the wall panel. The panel must be on your Wi-Fi.
 
 ## 5.1 Find the code on the panel
 
-The panel shows a 6-digit code at the end of its first-run setup (Wi-Fi, time zone). Not on the screen any more? On Home, tap the bar *Not linked yet · Link to the app*, or follow these steps:
+The panel shows a 6-digit code at the end of its first-run setup (Wi-Fi, time zone). Tapped **Set up later** in the setup? The panel then shows **Finish setting up this panel**, with what is still to do. Not on the screen any more? On Home, tap the bar *Not linked yet · Link to the app*, or follow these steps:
 
 1. **On the panel's Home, tap Settings** (Figure 14, 4).
 2. **Tap Link this panel.**
@@ -137,7 +137,7 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 # 6. Set the radio channel
 
-About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each panel in a building needs its own channel, so two panels do not hear each other's devices. Set it **before you add your first device**. Only the home owner can do this.
+About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each panel in a building needs its own channel, so two panels do not hear each other's devices. Set it **before you add your first device**. Only the home owner can do this. If the panel itself says *Set the LoRa channel in the Floconnex app*, this is the step it means.
 
 1. **Open Settings › Panels** and tap your panel. The page shows **LoRa channel** and *Pick this panel's channel.*
 2. **Pick a channel marked Free.** Five channels (CH1 to CH5) exist. The app marks one **Recommended**, picked for you. A channel used by another panel of your building says *Used by* and that panel's name.
@@ -171,7 +171,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 1. **Open Settings › Add a device.** (No panel yet? The app says *Link a wall panel first*: section 5.)
 2. **Choose the device.** Either **scan the label** (the QR code on the device or its box), or **type the 8-character ID** printed on the label after you choose the type: **Water leak sensor**, **Water valve**, **Water meter sensor** or **Energy meter sensor**. The ID looks like `05C06DD6`, with **C0** as the 3rd and 4th characters.
-3. **No label?** Tap **Find it by its button** and press the device's button; your panel listens and shows the device that just sent. The app lists its ending: check it against the label, then tap **This is the one**. Press: leak sensor, hold **SET**; meter, press **RST**; a new valve, just wait.
+3. **No label?** Tap **Find it by its button** and press the device's button; your panel listens (the app shows a listening animation) and shows the device that just sent. The app lists its ending: check it against the label, then tap **This is the one**. Press: leak sensor, hold **SET**; meter, **Tap RST**; a new valve, just wait. **Nothing shows?** Press the device again and keep waiting.
 4. **Meters only: type the two numbers** printed on your meter (**Pulses per kWh** for energy; **Litres per pulse** for water) and the reading now, then tap **Add to panel**.
 5. **Make the device join.** The app shows the steps for your device (section 7.2). The app says **Waiting to join** (**Listening on CH…**, about 3 minutes) until the panel hears it, then **Your panel heard it**.
 6. **Name it and choose its room**, so an alert says where to look. Tap **Save device**, then **Done**, or **Add another device**.
@@ -188,14 +188,14 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 | Device | Make it join |
 |---|---|
-| **Water leak sensor** | Open the cover (undo the 4 screws) and turn it over. **Hold SET** (the round button in the middle of the bottom) **until the light stays blue**: a blinking blue light means it is looking for your panel. **Wait for 3 green flashes**: it is connected. Do not hold SET for 10 seconds: that switches it off. |
-| **Water meter sensor** and **energy meter sensor** | Open the cover. A **new meter**: press **RST** once; it looks for your panel by itself. A meter **used before**: **hold USR until the light blinks fast** (USR is next to the light, on the board). Its light then flashes each time it sends to your panel. |
+| **Water leak sensor** | Open the cover (undo the 4 screws) and turn it over. **Hold SET** (the round button in the middle of the bottom) **until the light stays blue**: a blinking blue light means it is looking for your panel. **Wait for 3 green flashes**: it is connected. The app shows **Hold 3 s** on SET. Do not hold SET for 10 seconds: that switches it off. |
+| **Water meter sensor** and **energy meter sensor** | Open the cover. A **new meter**: **Tap RST** (press it once); the light flashes, then the meter sends to your panel. A meter **used before**: **hold USR for 3 seconds until the light blinks fast** (USR is next to the light, on the board), then let go. Its light then flashes each time it sends. |
 | **Water valve**, new | **Just wait.** A new valve looks for your panel every minute and its light blinks once a second. **A long light means connected**; it can take up to a minute. |
-| **Water valve**, used before | **Make sure the valve is closed** (0 percent). **Touch OFF twice within 5 seconds** (touch and hold, let go, then once more). **Wait for the long light.** Three quick blinks mean it did not work: try again. |
+| **Water valve**, used before | **Make sure the valve is closed** (0 percent). **Touch OFF twice within 5 seconds** (the app shows **Tap twice**: touch and hold, let go, then once more). **Wait for the long light.** Three quick blinks mean it did not work: try again. |
 
 <div class="callout-warning">
 
-**Important:** A device that was on another panel before must be removed there first (section 7.3). The panel answers only devices that were added in the app.
+**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 7.3). A device you removed can be added again. The panel answers only devices that were added in the app.
 
 </div>
 
@@ -205,6 +205,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 |---|---|
 | **Your panel has not heard it yet** | Press its button again, then **Keep waiting**. Bring the device near the panel and check its battery. |
 | *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
+| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 7.3). |
 | *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 7.3), then add it again. |
 | *This panel already has 12 devices.* | Choose another panel, or remove a device first. |
 | *The scanner is not available on this phone.* | Type the ID instead. |
@@ -222,7 +223,7 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 ## 7.4 Rooms
 
-**Settings › Rooms** lists your rooms (for example Kitchen, Bathroom). Tap **Add a room**, or use the rename and delete buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
+**Settings › Rooms** lists your rooms (for example Kitchen, Bathroom), each with its colour icon. Tap **Add a room**, or use the pen (rename) and bin (delete) buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
 
 # 8. Use the wall panel
 
@@ -255,7 +256,7 @@ Further down are **Rates**, **Display**, **Time & location**, **Wi-Fi** and **Re
 
 ![Settings, scrolled down.](img/fig/panel-settings-bottom.png)
 
-*Figure 17: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**: you do not need it.
+*Figure 17: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**: not needed for owners.
 
 <div class="callout-danger">
 
@@ -582,17 +583,17 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 15.1 Rename or unlink a panel
 
-1. **In the app, open Settings › Devices** and tap the **Wall panel** row. The panel sheet opens.
-2. **To rename:** edit **Panel name** (1 to 40 characters).
-3. **To unlink:** tap **Unlink this panel** and confirm **Unlink**. The panel shows a new code and stops sending data to your home. History and devices stay in the app.
+1. **In the app, open Settings › Devices** and tap the **Wall panel** row. The panel sheet opens with the panel's picture, **Online** or **Offline**, and its firmware version.
+2. **To rename:** edit **Panel name** (1 to 40 characters) and tap **Rename**.
+3. **To unlink:** tap **Unlink this panel** (*Stop sending data to this home*) and confirm **Unlink**. The panel stops sending data to your home. History stays in the app.
 
 <img src={require("./img/placeholder-picture.png").default} width="240" alt="Wall panel sheet. Picture to be added." />
 
-*Figure 38: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name**. 2 = **Unlink this panel**. 3 = **Factory reset panel**.
+*Figure 38: Wall panel.* **[PLACEHOLDER: picture to be taken.]** 1 = **Panel name** and **Rename**. 2 = **Factory reset panel**. 3 = **Unlink this panel**.
 
 ## 15.2 Factory reset
 
-**Factory reset panel** is at the bottom of the same sheet. Use it only if support asks you to. It erases the Wi-Fi and every sensor and valve (see the warning in section 8.3). The panel must be online; the app says *Panel is resetting*. The same reset is in the panel's own **Settings** (**Factory reset**).
+**Factory reset panel** is at the bottom of the same sheet. Use it only if support asks you to. The app first says it erases the panel's Wi-Fi, settings, LoRa devices and the link to this home; your account, the home's history and other panels stay, and you add the LoRa devices again afterwards. It cannot be undone. The panel must be online; the app then says *Panel is resetting*. The same reset is in the panel's own **Settings** (**Factory reset**).
 
 ## 15.3 Delete the home
 
