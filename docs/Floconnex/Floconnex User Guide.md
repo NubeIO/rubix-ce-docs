@@ -755,7 +755,49 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 16.2 Factory reset
 
-**Factory reset panel** is at the bottom of the same sheet. Use it only if support asks you to. The app first says it erases the panel's Wi-Fi, settings, LoRa devices and the link to this home; your account and the home's history stay, and you add the LoRa devices again afterwards. It cannot be undone. The panel must be online; the app then says *Panel is resetting*. The same reset is in the panel's own **Settings** (**Factory reset**).
+A factory reset wipes what this home put on the panel and starts it again from its first-run screens. About 10 minutes to set up again, plus about 3 minutes for each device.
+
+<div class="callout-warning">
+
+**It cannot be undone.** Use it only if support asks you to. Until each device is added again, the panel raises no leak alert.
+
+</div>
+
+**What is erased, and what stays**
+
+![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
+
+*Figure 63: Erased and stays.* The panel says it stays in your home until you remove it in the app (section 16.1, **Unlink this panel**).
+
+**A. In the app** (home owner; the panel must be online). The numbers match the pictures.
+
+![Factory reset in the app.](img/fig/reset-app-steps.png)
+
+*Figure 64: Factory reset in the app.* 1 = **Settings › Devices › Wall panel › Factory reset panel**. 2 = the warning. 3 = type the panel's name, then tap **Reset panel**. 4 = **Panel is resetting**.
+
+**B. On the panel.** No app needed.
+
+![Factory reset on the panel.](img/fig/reset-panel-steps.png)
+
+*Figure 65: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. The panel then counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts.
+
+**After the reset: next actions**
+
+![The five next actions.](img/fig/reset-next-steps.png)
+
+*Figure 66: The five next actions, in this order.*
+
+1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
+2. **Link it to the home again** with the new code (chapter 6). If the old panel still shows in the app, unlink it first (section 16.1).
+3. **Set the radio channel** (chapter 7).
+4. **Add each device again** and hold its button (section 8.1 and its card in 8.2).
+5. **Check Home** shows every device (section 9.1).
+
+<div class="callout-info tip">
+
+**Devices stop reporting** until you add them again. The channel is erased too, so a device that heard the old channel needs its button held again.
+
+</div>
 
 ## 16.3 Delete the home
 
@@ -767,11 +809,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 ![A battery is low.](img/fig/panel-battery-low.png)
 
-*Figure 63: Battery low.* 1 = the device and its battery.
+*Figure 67: Battery low.* 1 = the device and its battery.
 
 ![A battery is almost empty.](img/fig/panel-battery-critical.png)
 
-*Figure 64: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+*Figure 68: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
 
 | Battery | What you see | What to do |
 |---|---|---|
@@ -827,7 +869,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
-*Figure 65: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
+*Figure 69: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
 
 | Setting | Panel | App |
 |---|---|---|
