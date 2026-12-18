@@ -89,11 +89,16 @@ ADD = dict(ALZ_SIM_DEVICES="3")
 SHOTS = {
     # Location sheet with the suburb search (0.10.18): the Home Address row, "Richmond" typed
     "sim-place-address":      app("settings", "place-search", ALZ_SIM_PICK_FOR="place", ALZ_SIM_SEARCH_TYPE="Richmond"),
+    # Time zone sheet with the suburb search (0.10.18): the main cities, then "Ric" typed (Richmond, VIC among the results)
+    "sim-place-quick-picks":  app("settings", "place-search", ALZ_SIM_PICK_FOR="zone"),
+    "sim-place-results":      app("settings", "place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_SEARCH_TYPE="Ric"),
     # first run
     "sim-setup-welcome":      app("setup_welcome"),
     "sim-setup-wifi-list":    app("setup_wifi", "wifi-list"),
     "sim-setup-wifi-chosen":  app("setup_wifi", "wifi-chosen"),
     "sim-setup-wifi-keys":    app("setup_wifi", "wifi-bench-keys"),
+    # the password field tapped: the on-screen keyboard opens (a scripted LVGL finger, as test_setup_wifi_page.py)
+    "sim-setup-wifi-typing":  (["--settle", "3000", "--hold", "8000", "--open", "alz_setup_wifi_gen", "/", "--lv-tap", "700", "290"], dict(ALZ_SIM_STATE="wifi-bench-keys")),
     "sim-setup-wifi-joined":  app("setup_wifi", "wifi-joined"),
     "sim-setup-zone":         app("setup_zone"),
     "sim-setup-zone-picker":  app("setup_zone", "zone-picker"),
