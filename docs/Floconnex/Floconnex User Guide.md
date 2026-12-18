@@ -236,7 +236,7 @@ Set the radio channel first (section 7).
 2. **Tap the device type**, or **scan the label**: **Water leak sensor**, **Water valve**, **Water meter sensor** or **Energy meter sensor**.
 3. **Type the ID** on the label. It has **C0** as the 3rd and 4th characters, like `05C06DD6`.
 4. **Meters only: type the two numbers** on your meter (**Pulses per kWh** for energy; **Litres per pulse** for water) and the reading now. Tap **Add to panel**.
-5. **Make the device join** (its card in section 8.2). The app shows **Listening on CH…** for about 3 minutes, then **Your panel heard it**.
+5. **Make the device join** (its card in section 8.2). The app shows **Listening on CH2** (the number is the channel you set) for about 3 minutes, then **Your panel heard it**.
 6. **Name it and tap its room**, so an alert says where to look. Tap **Save device**.
 7. **Tap Done**, or **Add another device**.
 
