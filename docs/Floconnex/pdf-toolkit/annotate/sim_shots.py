@@ -123,6 +123,9 @@ SHOTS = {
     "sim-installer-qr-set":   app("installer_qr", "iqr-stored"),
     "sim-installer-qr-setup": app("installer_qr", "iqr-setup-default"),
     "sim-factory-reset":      app("factory_reset", "reset-ready"),
+    "sim-factory-reset-holding":   app("factory_reset", "reset-holding"),
+    "sim-factory-reset-resetting": app("factory_reset", "reset-resetting"),
+    "sim-settings-factory-row":    app("settings", "linked-named", ALZ_SIM_HEADER="linked", ALZ_SIM_SCROLL_TO="row_factory_reset"),
     # system configuration, water devices
     "sim-systemconfig":       app("systemconfig", "", **ADD),
     "sim-water-details":      app("systemconfig", "device-details-water", ALZ_SIM_DETAILS_LIVE="1", ALZ_SIM_VALVES="1", **ADD),
