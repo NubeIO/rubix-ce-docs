@@ -222,9 +222,9 @@ def step_strip(img_dir, cells):
     return out
 
 
-def step_grid(img_dir, cells, per_row=4):
+def step_grid(img_dir, cells, per_row=4, cw=560):
     """The Add a device steps as picture cards, per_row to a row (the last row centred), a bold action under each."""
-    cw, gap, cap_h = 560, 40, 100
+    gap, cap_h = 40, 100
     phones = []
     for name, _ in cells:
         im = Image.open(img_dir / "fig" / name).convert("RGB")
@@ -242,6 +242,49 @@ def step_grid(img_dir, cells, per_row=4):
             out.paste(phones[i], (x, y))
             for k, line in enumerate(wrap(d, cells[i][1], f(36, "Bold"), cw)):
                 d.text((x + cw // 2, y + ph + 12 + k * 46), line, font=f(36, "Bold"), fill=INK, anchor="mt")
+    return out
+
+
+def thumb_row(img_dir, cells, box=(440, 520)):
+    """A row of thumbnails fitted into equal boxes, a bold caption under each (the after-reset checklist)."""
+    gap, cap_h = 30, 170
+    out = Image.new("RGB", (len(cells) * box[0] + (len(cells) + 1) * gap, box[1] + cap_h), WHITE)
+    d = ImageDraw.Draw(out)
+    for i, (name, cap) in enumerate(cells):
+        x = gap + i * (box[0] + gap)
+        d.rounded_rectangle([x, 0, x + box[0], box[1]], 28, fill=BG, outline=LINE, width=3)
+        im = Image.open(img_dir / "fig" / name).convert("RGBA")
+        im.thumbnail((box[0] - 30, box[1] - 30), Image.LANCZOS)
+        out.paste(im, (x + (box[0] - im.width) // 2, (box[1] - im.height) // 2), im)
+        for k, line in enumerate(wrap(d, cap, f(32, "Bold"), box[0])):
+            d.text((x + box[0] // 2, box[1] + 16 + k * 42), line, font=f(32, "Bold"), fill=INK, anchor="mt")
+    return out
+
+
+def erased_kept():
+    """What a factory reset erases and what stays: two cards with a red cross / green check on each line. The lines are
+    the panel's own Factory reset page and the app's dialog."""
+    erased = ["Wi-Fi network and password", "Settings, theme and wallpaper", "Rooms and schedules",
+              "LoRa devices, their keys and the channel", "Meter and event history on the panel", "The link to this home"]
+    kept = ["Your account and your other homes", "The home's history in the app", "This panel's identity and certificates",
+            "Installer login and console password", "PINs", "The installed software"]
+    w, h, gap = 1150, 640, 40
+    out = Image.new("RGB", (2 * w + 3 * gap, h + 2 * gap), WHITE)
+    d = ImageDraw.Draw(out)
+    for c, (title, lines, col, mark) in enumerate([("Erased", erased, (178, 38, 30), "x"), ("Stays", kept, (28, 130, 80), "ok")]):
+        x0 = gap + c * (w + gap)
+        d.rounded_rectangle([x0, gap, x0 + w, gap + h], 36, fill=BG, outline=LINE, width=4)
+        d.text((x0 + 50, gap + 36), title, font=f(52, "Bold"), fill=col)
+        for i, text in enumerate(lines):
+            cy = gap + 150 + i * 80
+            cx = x0 + 78
+            d.ellipse([cx - 28, cy - 28, cx + 28, cy + 28], fill=col)
+            if mark == "x":
+                d.line([cx - 11, cy - 11, cx + 11, cy + 11], fill=WHITE, width=7)
+                d.line([cx - 11, cy + 11, cx + 11, cy - 11], fill=WHITE, width=7)
+            else:
+                d.line([cx - 13, cy + 1, cx - 4, cy + 11, cx + 14, cy - 11], fill=WHITE, width=7, joint="curve")
+            d.text((x0 + 130, cy), text, font=f(38, "SemiBold"), fill=INK, anchor="lm")
     return out
 
 
@@ -294,6 +337,15 @@ def main():
                     ("app-step-meter.png", "Meters: type two numbers"), ("app-step-join.png", "Hold its button 3 s"),
                     ("app-step-heard.png", "Wait for the green check"), ("app-step-name.png", "Name it, pick a room"),
                     ("app-step-done.png", "Tap Done")]).save(out / "add-steps.png", optimize=True)
+    step_grid(img, [("app-reset-1.png", "Tap Factory reset panel"), ("app-reset-2.png", "Read it, tap Continue"),
+                    ("app-reset-3.png", "Type the panel name"), ("app-reset-4.png", "Panel is resetting")]).save(out / "reset-app-steps.png", optimize=True)
+    step_grid(img, [("panel-reset-1.png", "Settings: Factory reset"), ("panel-reset-2.png", "Read what is erased"),
+                    ("panel-reset-3.png", "Hold the button 3 s"), ("panel-reset-4.png", "It restarts: keep it powered")],
+              per_row=2, cw=1100).save(out / "reset-panel-steps.png", optimize=True)
+    erased_kept().save(out / "reset-erased-kept.png", optimize=True)
+    thumb_row(img, [("panel-welcome.png", "1 Set up the panel (chapter 5)"), ("panel-link-code.png", "2 Link it again (chapter 6)"),
+                    ("app-lora-channel.png", "3 Set the radio channel (chapter 7)"), ("app-step-choose.png", "4 Add each device (chapter 8)"),
+                    ("app-home.png", "5 Check Home (chapter 9)")]).save(out / "reset-next-steps.png", optimize=True)
     cards = {
         "leak": ("Water leak sensor", "leak-sensor-art.png", "art-leak-set.png",
                  [(1, "Turn it over. Hold SET for 3 s. No cover to open.")],

@@ -542,3 +542,47 @@ out = "art-valve-off.png"
 marks = [[470, 470, 1, 458, 343]]
 disc = 44
 frame = "none"
+
+# ---------- Factory reset (16.2): the app dialogs (light) and the panel's own page (firmware simulator, light) ----------
+# App: the sheet (the app's golden), the two dialogs (FactoryResetWarningBody / FactoryResetConfirmBody on a scrim), the
+# "Panel is resetting" notice (its real string, drawn over the sheet: the app has no golden for the toast).
+[[figure]]
+src = "app/L-panel-sheet.png"
+out = "app-reset-1.png"
+marks = [[900, 1372, 1]]
+
+[[figure]]
+src = "app/L-reset-warning.png"
+out = "app-reset-2.png"
+marks = [[690, 1084, 2]]
+
+[[figure]]
+src = "app/L-reset-confirm.png"
+out = "app-reset-3.png"
+marks = [[690, 1040, 3]]
+
+[[figure]]
+src = "app/L-reset-toast.png"
+out = "app-reset-4.png"
+marks = [[900, 2200, 4]]
+
+# Panel: Settings row, the page as it opens, the button held, the restart.
+[[figure]]
+src = "lcd/sim-settings-factory-row.png"
+out = "panel-reset-1.png"
+marks = [["Factory reset", 1, "~"]]
+
+[[figure]]
+src = "lcd/sim-factory-reset.png"
+out = "panel-reset-2.png"
+marks = [["Hold 3 s to reset", 2]]
+
+[[figure]]
+src = "lcd/sim-factory-reset-holding.png"
+out = "panel-reset-3.png"
+marks = [["Hold 3 s to reset", 3]]
+
+[[figure]]
+src = "lcd/sim-factory-reset-resetting.png"
+out = "panel-reset-4.png"
+marks = [["Restarting", 4, "~"]]
