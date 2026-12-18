@@ -482,22 +482,28 @@ marks = [["One step left", 1, "~above"], ["Show what you need to do", 2], ["Cont
 [[figure]]
 src = "app/L-lora-002-choose.png"
 out = "app-step-choose.png"
-marks = [[1022, 824, 2]]
+marks = [[1022, 824, 1]]
 
 [[figure]]
 src = "app/L-lora-003-id.png"
 out = "app-step-id.png"
-marks = [[1011, 1759, 3]]
+marks = [[1011, 1759, 2]]
 
 [[figure]]
 src = "app/L-lora-005-meter.png"
 out = "app-step-meter.png"
-marks = [[1003, 868, 4]]
+marks = [[1003, 868, 3]]
 
 [[figure]]
 src = "app/L-join-leak.png"
 out = "app-step-join.png"
-marks = [[1003, 1924, 5]]
+marks = [[1003, 1924, 4]]
+
+# ST-APP-LORA-047: the panel heard it.
+[[figure]]
+src = "app/L-lora-047-heard.png"
+out = "app-step-heard.png"
+marks = [[1003, 1940, 5]]
 
 [[figure]]
 src = "app/L-lora-011-name-room.png"
