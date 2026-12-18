@@ -274,16 +274,16 @@ def main():
     cards = {
         "leak": ("Water leak sensor", "leak-sensor-art.png", "art-leak-set.png",
                  [(1, "Turn it over. Hold SET for 3 s. No cover to open.")],
-                 [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 2 minutes, and at once when wet or dry.")]),
+                 [("App says", "Listening on CH2 (its channel), then Your panel heard it."), ("Reports", "About every 2 minutes, and at once when wet or dry.")]),
         "water": ("Water meter sensor", "water-meter-art.png", "art-meter-usr.png",
                   [(1, "Open the cover (4 screws). Hold USR for 3 s."), (None, "Close the cover once the app shows it added.")],
-                  [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
+                  [("App says", "Listening on CH2 (its channel), then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
         "energy": ("Energy meter sensor", "energy-meter-art.png", "art-meter-usr.png",
                    [(1, "Open the cover (4 screws). Hold USR for 3 s."), (None, "Close the cover once the app shows it added.")],
-                   [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
+                   [("App says", "Listening on CH2 (its channel), then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
         "valve": ("Main water valve", "valve-art.png", "art-valve-off.png",
                   [(None, "New valve: just wait. It wakes about every minute."), (1, "Used before: set it to OFF (0 %), then hold OFF for 1 s, twice.")],
-                  [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 15 minutes. A command waits for its next report.")]),
+                  [("App says", "Listening on CH2 (its channel), then Your panel heard it."), ("Reports", "About every 15 minutes. A command waits for its next report.")]),
     }
     for key, (title, art, photo, rows, rep) in cards.items():
         device_card(img, title, art, photo, rows, rep).save(out / ("device-card-%s.png" % key), optimize=True)
