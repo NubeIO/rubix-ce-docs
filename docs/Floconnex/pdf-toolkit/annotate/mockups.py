@@ -264,10 +264,10 @@ def thumb_row(img_dir, cells, box=(440, 520)):
 def erased_kept():
     """What a factory reset erases and what stays: two cards with a red cross / green check on each line. The lines are
     the panel's own Factory reset page and the app's dialog."""
-    erased = ["Wi-Fi network and password", "Settings, theme and wallpaper", "Rooms and schedules",
+    erased = ["Wi-Fi network and password", "Settings, theme, wallpaper and PINs", "Rooms and schedules",
               "LoRa devices, their keys and the channel", "Meter and event history on the panel", "The link to this home"]
-    kept = ["Your account and your other homes", "The home's history in the app", "This panel's identity and certificates",
-            "Installer login and console password", "PINs", "The installed software"]
+    kept = ["Your account and your other homes", "The home's history and its devices in the app", "This panel's identity and certificates",
+            "The factory installer set-up", "The installed software", ""]
     w, h, gap = 1150, 640, 40
     out = Image.new("RGB", (2 * w + 3 * gap, h + 2 * gap), WHITE)
     d = ImageDraw.Draw(out)
@@ -276,6 +276,8 @@ def erased_kept():
         d.rounded_rectangle([x0, gap, x0 + w, gap + h], 36, fill=BG, outline=LINE, width=4)
         d.text((x0 + 50, gap + 36), title, font=f(52, "Bold"), fill=col)
         for i, text in enumerate(lines):
+            if not text:
+                continue
             cy = gap + 150 + i * 80
             cx = x0 + 78
             d.ellipse([cx - 28, cy - 28, cx + 28, cy + 28], fill=col)

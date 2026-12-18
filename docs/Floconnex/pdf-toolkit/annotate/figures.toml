@@ -571,6 +571,7 @@ marks = [[900, 2200, 4]]
 src = "lcd/sim-settings-factory-row.png"
 out = "panel-reset-1.png"
 marks = [["Factory reset", 1, "~"]]
+blurs = [[90, 146, 210, 176], [298, 238, 348, 260]]   # the sample owner name and the Panel ID tail
 
 [[figure]]
 src = "lcd/sim-factory-reset.png"

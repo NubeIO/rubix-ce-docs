@@ -767,7 +767,7 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 ![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
 
-*Figure @reset-erased-kept: Erased and stays.* The panel says it stays in your home until you remove it in the app (section 16.1, **Unlink this panel**).
+*Figure @reset-erased-kept: Erased and stays.* **The panel is removed from your home by itself.** The app shows *Panel reset to factory settings* and tells you to link it again. The devices stay in your home's list in the app, with their history. The line at the bottom of the panel's reset page, *stays in your home until you remove it in the app*, is older than this and no longer applies. The panel's **Kept** card also lists PINs and the installer login: a reset clears the technician PINs and the console password.
 
 **A. In the app** (home owner; the panel must be online). The numbers match the pictures.
 
@@ -788,7 +788,7 @@ A factory reset wipes what this home put on the panel and starts it again from i
 *Figure @reset-next-steps: The five next actions, in this order.*
 
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
-2. **Link it to the home again** with the new code (chapter 6). If the old panel still shows in the app, unlink it first (section 16.1).
+2. **Link it to the home again** with the new code (chapter 6). The reset already removed it from the home, so there is nothing to unlink first.
 3. **Set the radio channel** (chapter 7).
 4. **Add each device again** and hold its button (section 8.1 and its card in 8.2).
 5. **Check Home** shows every device (section 9.1).
