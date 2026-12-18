@@ -230,25 +230,37 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 ## 8.1 Add a device
 
-Set the radio channel first (section 7).
+Open **Settings › Add a device**, then follow the seven steps in the picture below. Short notes first:
 
-1. **Open Settings › Add a device.** (No panel yet? The app says *Link a wall panel first*: section 6.)
-2. **Tap the device type**, or **scan the label**: **Water leak sensor**, **Water valve**, **Water meter sensor** or **Energy meter sensor**.
-3. **Type the ID** on the label. It has **C0** as the 3rd and 4th characters, like `05C06DD6`.
-4. **Meters only: type the two numbers** on your meter (**Pulses per kWh** for energy; **Litres per pulse** for water) and the reading now. Tap **Add to panel**.
-5. **Make the device join** (its card in section 8.2). The app shows **Listening on CH2** (the number is the channel you set) for about 3 minutes, then **Your panel heard it**.
-6. **Name it and tap its room**, so an alert says where to look. Tap **Save device**.
-7. **Tap Done**, or **Add another device**.
+<div class="callout-info">
 
-![Add a device, steps 2 to 4.](img/fig/add-steps-1.png)
+ℹ **Before you start.** Set the radio channel first (section 7). No panel yet? Link one first (section 6).
 
-*Figure @add-steps-1: Add a device, steps 2 to 4.* The number on each screen is its step. Step 3 shows the message for a wrong ID: it teaches the **C0** rule.
+</div>
 
-![Add a device, steps 5 to 7.](img/fig/add-steps-2.png)
+<div class="callout-info">
 
-*Figure @add-steps-2: Add a device, steps 5 to 7.* Step 5 is the leak sensor; each device has its own picture (section 8.2).
+ℹ **Step 2, the ID.** The ID has **C0** as the 3rd and 4th characters, like `05C06DD6`.
 
-**No label? Find it by its button.** Below the types, tap the quiet line **No label? Find it by its button**. Hold the device's button (section 8.2): your panel listens and lists the device that just sent. Check its last 4 characters, then tap **This is the one**.
+</div>
+
+<div class="callout-info">
+
+ℹ **Step 3, meters only.** Type **Pulses per kWh** (energy) or **Litres per pulse** (water), and the reading now.
+
+</div>
+
+<div class="callout-info">
+
+ℹ **Step 4, join.** The app shows **Listening on CH2** for about 3 minutes. Hold the device's button as its card in 8.2 shows.
+
+</div>
+
+![Add a device in seven steps.](img/fig/add-steps.png)
+
+*Figure @add-steps: Add a device in seven steps.* Step 4 is the leak sensor; each device has its own picture (section 8.2).
+
+**No label? Find it by its button.** Tap the quiet line **No label? Find it by its button**, then **This is the one**.
 
 <img src={require("./img/fig/app-find-button.png").default} width="240" alt="Press its button." />
 
