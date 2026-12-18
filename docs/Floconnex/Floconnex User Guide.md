@@ -232,27 +232,27 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 Open **Settings › Add a device**, then follow the seven steps in the picture below. Short notes first:
 
-<div class="callout-info">
+<div class="callout-info tip">
 
-ℹ **Before you start.** Set the radio channel first (section 7). No panel yet? Link one first (section 6).
-
-</div>
-
-<div class="callout-info">
-
-ℹ **Step 2, the ID.** The ID has **C0** as the 3rd and 4th characters, like `05C06DD6`.
+**Before you start.** Set the radio channel first (section 7). No panel yet? Link one first (section 6).
 
 </div>
 
-<div class="callout-info">
+<div class="callout-info tip">
 
-ℹ **Step 3, meters only.** Type **Pulses per kWh** (energy) or **Litres per pulse** (water), and the reading now.
+**Step 2, the ID.** The ID has **C0** as the 3rd and 4th characters, like `05C06DD6`.
 
 </div>
 
-<div class="callout-info">
+<div class="callout-info tip">
 
-ℹ **Step 4, join.** The app shows **Listening on CH2** for about 3 minutes. Hold the device's button as its card in 8.2 shows.
+**Step 3, meters only.** Type **Pulses per kWh** (energy) or **Litres per pulse** (water), and the reading now.
+
+</div>
+
+<div class="callout-info tip">
+
+**Step 4, join.** The app shows **Listening on CH… (your channel)** for about 3 minutes. Hold the device's button as its card in 8.2 shows.
 
 </div>
 
