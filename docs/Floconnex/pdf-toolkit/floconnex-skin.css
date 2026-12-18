@@ -93,3 +93,10 @@ nav#TOC ul ul, #TOC ul ul { display: none; }
 /* A panel dialog cropped to the dialog (figures.toml crop = "dialog"): wider than a phone, same layout. */
 .phone-fig.dialog > p:first-child { width: var(--img-dialog, 78mm); }
 .phone-fig.dialog img.phone { width: var(--img-dialog, 78mm); max-width: var(--img-dialog, 78mm); }
+
+/* Info note with a drawn "i in a circle" icon (no text glyph) */
+.callout-info.tip { position: relative; padding-left: 34pt; }
+.callout-info.tip::before {
+  content: ""; position: absolute; left: 11pt; top: 9pt; width: 15pt; height: 15pt;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%2300357A'/%3E%3Crect x='10.8' y='10' width='2.4' height='8' rx='1.2' fill='white'/%3E%3Ccircle cx='12' cy='6.8' r='1.5' fill='white'/%3E%3C/svg%3E") no-repeat center / contain;
+}
