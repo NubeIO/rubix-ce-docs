@@ -33,6 +33,7 @@ figures.toml:
     blanks = [[x1, y1, x2, y2]]
     crop  = [x1, y1, x2, y2]
     frame = "panel"
+    disc  = 50                          # optional: the disc radius in source pixels (a small photo shown small)
 
 Usage:
     annotate.py IMG_DIR                 # build every figure
@@ -66,7 +67,12 @@ def font(size):
     return ImageFont.load_default()
 
 
+DISC_OVERRIDE = None   # figures.toml `disc = N`: the disc radius in source pixels (a small photo shown small)
+
+
 def disc_radius(img):
+    if DISC_OVERRIDE:
+        return DISC_OVERRIDE
     w, h = img.size
     return max(14, round(w * (0.036 if h > w else 0.018)))
 
@@ -289,7 +295,9 @@ def main():
         return
     spec = tomllib.load(open(HERE / "figures.toml", "rb"))
     (img_dir / "fig").mkdir(exist_ok=True)
+    global DISC_OVERRIDE
     for fig in spec["figure"]:
+        DISC_OVERRIDE = fig.get("disc")
         src = img_dir / "orig" / fig["src"]
         marks = fig.get("marks", [])
         if len(marks) > 4:

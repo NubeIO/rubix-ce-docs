@@ -5,6 +5,8 @@ mockups.py: the drawn figures of the Floconnex guides that are not screenshots.
   installer-card.png   the Installer card in the box (Panel ID, QR, installer password under a peel strip)
   panel-placement.png  where to mount the panel: height, power point, distance to the devices
   photo-shot-list.png  the photos the guides still need, with their framing (for the person who takes them)
+  add-steps-1/2.png    the Add a device step strips (the app's screens, one step number each), from img/fig
+  device-card-*.png    one card per device: where its button is, what to do, how the app answers, how often it reports
   device-lineup.png    the four devices (their art from the Installer app), the button to hold and how often they report
 
 Usage: mockups.py IMG_DIR   (writes IMG_DIR/fig/<name>.png)
@@ -185,13 +187,107 @@ def device_lineup(img_dir):
     return im
 
 
+def disc(d, x, y, n, r=34):
+    d.ellipse([x - r - 3, y - r - 3, x + r + 3, y + r + 3], fill=WHITE)
+    d.ellipse([x - r, y - r, x + r, y + r], fill=NAVY)
+    d.text((x, y + 1), str(n), font=f(round(r * 1.2), "Bold"), fill=WHITE, anchor="mm")
+
+
+def wrap(d, text, font, width):
+    lines, line = [], ""
+    for wd in text.split():
+        if line and d.textlength(line + " " + wd, font=font) > width:
+            lines.append(line)
+            line = wd
+        else:
+            line = (line + " " + wd).strip()
+    return lines + [line]
+
+
+def step_strip(img_dir, cells):
+    """cells: [(figure file, caption)] side by side, a caption under each phone."""
+    cw, gap, cap_h = 560, 40, 130
+    phones = []
+    for name, _ in cells:
+        im = Image.open(img_dir / "fig" / name).convert("RGB")
+        phones.append(im.resize((cw, round(im.height * cw / im.width)), Image.LANCZOS))
+    h = max(p.height for p in phones) + cap_h
+    out = Image.new("RGB", (len(cells) * cw + (len(cells) + 1) * gap, h), WHITE)
+    d = ImageDraw.Draw(out)
+    for i, ((_, cap), p) in enumerate(zip(cells, phones)):
+        x = gap + i * (cw + gap)
+        out.paste(p, (x, 0))
+        for k, line in enumerate(wrap(d, cap, f(34, "Bold"), cw)):
+            d.text((x + cw // 2, p.height + 14 + k * 44), line, font=f(34, "Bold"), fill=INK, anchor="mt")
+    return out
+
+
+def device_card(img_dir, title, art, photo, rows, reports, note=None):
+    """A compact picture card: the device art, the annotated button photo (disc 1 on the button) and the short lines.
+    rows: [(disc number or None, text)]; reports: how often it reports."""
+    w, h = 1600, 560
+    c = Image.new("RGB", (w, h), WHITE)
+    d = ImageDraw.Draw(c)
+    d.rounded_rectangle([4, 4, w - 5, h - 5], 36, fill=BG, outline=LINE, width=4)
+    a = Image.open(img_dir / "orig" / "art" / art).convert("RGBA")
+    a.thumbnail((250, 300), Image.LANCZOS)
+    c.paste(a, (40 + (250 - a.width) // 2, (h - a.height) // 2), a)
+    ph = Image.open(img_dir / "fig" / photo).convert("RGB").resize((440, 440), Image.LANCZOS)
+    mask = Image.new("L", ph.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, 439, 439], 28, fill=255)
+    c.paste(ph, (330, 60), mask)
+    x, y, tw = 840, 52, 700
+    d.text((x, y), title, font=f(48, "Bold"), fill=NAVY)
+    y += 82
+    for n, text in rows:
+        if n is not None:
+            disc(d, x + 26, y + 26, n, 26)
+        for k, line in enumerate(wrap(d, text, f(34, "SemiBold"), tw - 70)):
+            d.text((x + 70, y + k * 42), line, font=f(34, "SemiBold"), fill=INK)
+        y += max(1, len(wrap(d, text, f(34, "SemiBold"), tw - 70))) * 42 + 22
+    y = max(y, 340)
+    d.line([(x, y), (x + tw, y)], fill=LINE, width=3)
+    y += 20
+    for label, text in note_rows(reports):
+        d.text((x, y), label, font=f(28, "Bold"), fill=TEAL)
+        for k, line in enumerate(wrap(d, text, f(30), tw - 190)):
+            d.text((x + 190, y + k * 38), line, font=f(30), fill=INK)
+        y += max(1, len(wrap(d, text, f(30), tw - 190))) * 38 + 10
+    return c
+
+
+def note_rows(reports):
+    return reports
+
+
 def main():
     out = Path(sys.argv[1]) / "fig"
     out.mkdir(exist_ok=True)
     placement().save(out / "panel-placement.png", optimize=True)
     shot_list().save(out / "photo-shot-list.png", optimize=True)
     device_lineup(Path(sys.argv[1])).save(out / "device-lineup.png", optimize=True)
-    print("  mockups: panel-placement, photo-shot-list")
+    img = Path(sys.argv[1])
+    step_strip(img, [("app-step-choose.png", "2  Choose the type, or scan the label"), ("app-step-id.png", "3  Type the ID (C0 in the middle)"),
+                     ("app-step-meter.png", "4  Meters: type the two numbers")]).save(out / "add-steps-1.png", optimize=True)
+    step_strip(img, [("app-step-join.png", "5  Make it join. Wait for the green check"), ("app-step-name.png", "6  Name it and pick a room"),
+                     ("app-step-done.png", "7  Done")]).save(out / "add-steps-2.png", optimize=True)
+    cards = {
+        "leak": ("Water leak sensor", "leak-sensor-art.png", "art-leak-set.png",
+                 [(1, "Turn it over. Hold SET for 3 s. No cover to open.")],
+                 [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 2 minutes, and at once when wet or dry.")]),
+        "water": ("Water meter sensor", "water-meter-art.png", "art-meter-usr.png",
+                  [(1, "Open the cover (4 screws). Hold USR for 3 s."), (None, "Close the cover once the app shows it added.")],
+                  [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
+        "energy": ("Energy meter sensor", "energy-meter-art.png", "art-meter-usr.png",
+                   [(1, "Open the cover (4 screws). Hold USR for 3 s."), (None, "Close the cover once the app shows it added.")],
+                   [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
+        "valve": ("Main water valve", "valve-art.png", "art-valve-off.png",
+                  [(None, "New valve: just wait. It wakes about every minute."), (1, "Used before: set it to OFF (0 %), then hold OFF for 1 s, twice.")],
+                  [("App says", "Listening on CH, then Your panel heard it."), ("Reports", "About every 15 minutes. A command waits for its next report.")]),
+    }
+    for key, (title, art, photo, rows, rep) in cards.items():
+        device_card(img, title, art, photo, rows, rep).save(out / ("device-card-%s.png" % key), optimize=True)
+    print("  mockups: panel-placement, photo-shot-list, add-steps, device cards")
 
 
 if __name__ == "__main__":
