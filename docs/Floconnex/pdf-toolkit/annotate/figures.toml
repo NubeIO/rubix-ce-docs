@@ -120,14 +120,14 @@ out = "panel-wifi-list.png"
 marks = [["Home-WiFi", 1, "text#2"], ["Set up later", 2]]
 
 [[figure]]
-src = "lcd/sim-setup-wifi-keys.png"
+src = "lcd/sim-setup-wifi-typing.png"   # the password field tapped: the on-screen keyboard is open
 out = "panel-wifi-password.png"
 marks = [["Password", 1], ["Join", 2]]
 
 [[figure]]
 src = "lcd/sim-setup-wifi-joined.png"
 out = "panel-wifi-joined.png"
-marks = [["Online, ready", 1, "right"], ["Continue", 2]]
+marks = [["Online, ready", 1, "right"], [940, 287, 2]]
 
 [[figure]]
 src = "lcd/sim-setup-zone.png"
@@ -462,3 +462,77 @@ src = "lcd/V18-settings-display.png"
 out = "panel-settings-display.png"
 marks = [[983, 540, 1], [983, 492, 2], [665, 448, 3]]
 blurs = [[296, 234, 352, 264], [90, 146, 200, 176], [222, 200, 350, 224]]
+
+
+# ---------- first-run setup of the panel (firmware simulator, light) ----------
+# The setup's Time zone step opens the city LIST (no suburb search there: that is Settings > Time & location, section 9.2).
+[[figure]]
+src = "lcd/sim-setup-zone-picker.png"
+out = "panel-setup-zone-list.png"
+marks = [["Sydney", 1, "~text"], ["Brisbane", 2, "~text"]]
+
+# Set up later lands here: what is still to do, with Continue to Home.
+[[figure]]
+src = "lcd/sim-setup-ready.png"
+out = "panel-setup-later.png"
+marks = [["One step left", 1, "~above"], ["Show what you need to do", 2], ["Continue to Home", 3], ["Radio frequency", 4, "~"]]
+
+# ---------- Add a device: the app's light screenshot goldens (app 4fca40ea, ST-APP-LORA-002/003/005/011/012; 786 -> 1080 wide) ----------
+# Each carries ONE disc: its step number in the strip (mockups.py step_strips).
+[[figure]]
+src = "app/L-lora-002-choose.png"
+out = "app-step-choose.png"
+marks = [[1022, 824, 2]]
+
+[[figure]]
+src = "app/L-lora-003-id.png"
+out = "app-step-id.png"
+marks = [[1011, 1759, 3]]
+
+[[figure]]
+src = "app/L-lora-005-meter.png"
+out = "app-step-meter.png"
+marks = [[1003, 868, 4]]
+
+[[figure]]
+src = "app/L-join-leak.png"
+out = "app-step-join.png"
+marks = [[1003, 1924, 5]]
+
+[[figure]]
+src = "app/L-lora-011-name-room.png"
+out = "app-step-name.png"
+marks = [[1003, 824, 6]]
+
+[[figure]]
+src = "app/L-lora-012-done.png"
+out = "app-step-done.png"
+marks = [[1003, 2047, 7]]
+
+# No label: the panel listens and lists what it heard (ST-APP-LORA-004).
+[[figure]]
+src = "app/L-lora-004-find-button.png"
+out = "app-find-button.png"
+marks = [[88, 934, 1], [110, 1401, 2]]
+
+# ---------- device cards: the button photos (app art, 600 x 600), one disc on the button ----------
+[[figure]]
+src = "art/leak-set-photo.png"
+out = "art-leak-set.png"
+marks = [[470, 130, 1, 338, 288]]
+disc = 44
+frame = "none"
+
+[[figure]]
+src = "art/meter-usr-photo.png"
+out = "art-meter-usr.png"
+marks = [[420, 235, 1, 158, 322]]
+disc = 44
+frame = "none"
+
+[[figure]]
+src = "art/valve-buttons-photo.png"
+out = "art-valve-off.png"
+marks = [[470, 470, 1, 458, 343]]
+disc = 44
+frame = "none"

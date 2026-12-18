@@ -15,12 +15,12 @@
 86	54	80	17	0	Almost ready
 24	89	53	56	1	
 36	103	28	28	0	
-24	155	344	26	0	An installer needs to finish setup
-24	191	344	61	0	The installer still needs to set the radio frequ...
+24	155	344	26	0	One step left: set the LoRa channel
+24	191	344	61	0	The LoRa channel is not set yet. Set it in the F...
 24	270	78	19	0	2 of 5 done
 24	299	344	6	1	
 24	323	344	44	1	
-88	334	215	21	0	Show what the installer needs
+103	334	186	21	0	Show what you need to do
 131	388	129	21	0	Continue to Home
 24	439	344	62	1	
 43	450	44	15	0	Panel ID
@@ -41,7 +41,7 @@
 403	311	40	40	1	
 411	319	23	24	0	
 455	313	436	19	0	Radio frequency
-455	332	436	17	0	Your installer, with the Installer app.
+455	332	436	17	0	You, in the Floconnex app.
 903	319	76	24	1	
 913	321	56	19	0	Needed
 403	389	40	40	1	
