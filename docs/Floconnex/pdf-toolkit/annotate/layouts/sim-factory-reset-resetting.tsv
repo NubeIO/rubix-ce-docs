@@ -16,7 +16,7 @@
 24	84	481	246	1	
 45	103	50	20	0	Erased
 45	133	439	18	0	Wi-Fi network and password
-45	161	439	18	0	Settings, theme and wallpaper
+45	161	439	18	0	Settings, PINs and the console password
 45	189	439	18	0	Rooms and schedules
 45	217	439	18	0	LoRa devices, their keys and the channel
 45	245	439	18	0	Meter and event history
@@ -24,14 +24,13 @@
 519	84	481	246	1	
 540	103	33	20	0	Kept
 540	133	439	18	0	Certificates and the identity of this panel
-540	161	439	18	0	Installer login and console password
-540	189	439	18	0	PINs
-540	217	439	18	0	The installed software
+540	161	439	18	0	Installer login
+540	189	439	18	0	The installed software
 24	344	976	104	1	
-45	373	492	20	0	The panel stays in your home until you remove it...
+45	373	390	20	0	This panel leaves your home. The Floconnex app i...
 45	401	934	17	0	Connect Wi-Fi and add the devices again afterwar...
 24	476	976	6	1	
-24	529	720	18	0	Restarting in 1 s. Keep the panel powered.
+24	529	720	18	0	Telling your home\u2026 Keep the panel powered.
 760	510	240	56	1	
 870	528	20	20	0	
 0	0	1024	600	1	

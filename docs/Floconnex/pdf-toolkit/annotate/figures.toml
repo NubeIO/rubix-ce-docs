@@ -586,4 +586,4 @@ marks = [["Hold 3 s to reset", 3]]
 [[figure]]
 src = "lcd/sim-factory-reset-resetting.png"
 out = "panel-reset-4.png"
-marks = [["Restarting", 4, "~"]]
+marks = [["Telling your home", 4, "above~"]]
