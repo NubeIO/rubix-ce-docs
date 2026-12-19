@@ -264,7 +264,7 @@ def thumb_row(img_dir, cells, box=(440, 520)):
 def erased_kept():
     """What a factory reset erases and what stays: two cards with a red cross / green check on each line. The lines are
     the panel's own Factory reset page and the app's dialog."""
-    erased = ["Wi-Fi network and password", "Settings, theme, wallpaper and PINs", "Rooms and schedules",
+    erased = ["Wi-Fi network and password", "Settings, PINs and the console password", "Rooms and schedules",
               "LoRa devices, their keys and the channel", "Meter and event history on the panel", "The link to this home"]
     kept = ["Your account and your other homes", "The home's history and its devices in the app", "This panel's identity and certificates",
             "The factory installer set-up", "The installed software", ""]
@@ -342,7 +342,7 @@ def main():
     step_grid(img, [("app-reset-1.png", "Tap Factory reset panel"), ("app-reset-2.png", "Read it, tap Continue"),
                     ("app-reset-3.png", "Type the panel name"), ("app-reset-4.png", "Panel is resetting")]).save(out / "reset-app-steps.png", optimize=True)
     step_grid(img, [("panel-reset-1.png", "Settings: Factory reset"), ("panel-reset-2.png", "Read what is erased"),
-                    ("panel-reset-3.png", "Hold the button 3 s"), ("panel-reset-4.png", "It restarts: keep it powered")],
+                    ("panel-reset-3.png", "Hold the button 3 s"), ("panel-reset-4.png", "Telling your home, then it restarts")],
               per_row=2, cw=1100).save(out / "reset-panel-steps.png", optimize=True)
     erased_kept().save(out / "reset-erased-kept.png", optimize=True)
     thumb_row(img, [("panel-welcome.png", "1 Set up the panel (chapter 5)"), ("panel-link-code.png", "2 Link it again (chapter 6)"),
