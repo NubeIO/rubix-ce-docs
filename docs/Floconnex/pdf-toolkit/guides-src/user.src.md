@@ -767,7 +767,7 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 ![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
 
-*Figure @reset-erased-kept: Erased and stays.* **The panel is removed from your home by itself.** The app shows *Panel reset to factory settings* and tells you to link it again. The devices stay in your home's list in the app, with their history. The line at the bottom of the panel's reset page, *stays in your home until you remove it in the app*, is older than this and no longer applies. The panel's **Kept** card also lists PINs and the installer login: a reset clears the technician PINs and the console password.
+*Figure @reset-erased-kept: Erased and stays.* **The panel is removed from your home by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: you get a push, *Panel reset to factory settings*, and Home shows the banner *Your panel was reset · Link panel*. If the panel is offline, the app learns it when the panel is set up on Wi-Fi again. The devices stay in your home's list in the app, with their history. The line at the bottom of the panel's reset page, *stays in your home until you remove it in the app*, is older than this and no longer applies. The panel's **Kept** card also lists PINs and the installer login: a reset clears the technician PINs and the console password.
 
 **A. In the app** (home owner; the panel must be online). The numbers match the pictures.
 
@@ -779,7 +779,7 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 ![Factory reset on the panel.](img/fig/reset-panel-steps.png)
 
-*Figure @reset-panel-steps: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. The panel then counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts.
+*Figure @reset-panel-steps: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. With the panel online it first shows *Telling your home…*; the page says the panel leaves the home and that the app is told. The panel then counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the app is told when the panel is on Wi-Fi again.
 
 **After the reset: next actions**
 
