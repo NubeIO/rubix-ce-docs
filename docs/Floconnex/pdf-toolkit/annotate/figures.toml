@@ -587,3 +587,10 @@ marks = [["Hold 3 s to reset", 3]]
 src = "lcd/sim-factory-reset-resetting.png"
 out = "panel-reset-4.png"
 marks = [["Telling your home", 4, "above~"]]
+
+# ---------- Settings, the "Add a device" row (section 8.1). Rendered from the app at dev/0.10.20 (owner, demo data, household devices on) ----------
+[[figure]]
+src = "app/U13-settings-add-device.png"
+out = "app-settings-add-device.png"
+marks = [[1130, 2094, 1]]
+crop = [0, 700, 1572, 2700]
