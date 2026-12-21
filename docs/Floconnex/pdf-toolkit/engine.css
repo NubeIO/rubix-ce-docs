@@ -495,6 +495,7 @@ code {
   font-size: 9.5pt;
   background: var(--code-bg);
   padding: 1pt 3pt;
+  overflow-wrap: anywhere;   /* long command lines wrap instead of running off the page */
 }
 pre {
   background: var(--code-bg);
@@ -502,7 +503,11 @@ pre {
   padding: 8pt 12pt;
   font-size: 9pt;
   page-break-inside: avoid;
+  white-space: pre-wrap;     /* wrap long lines, keep the indentation */
+  overflow-wrap: anywhere;
 }
+pre code { padding: 0; background: none; }
+th code { background: transparent; color: inherit; }   /* code in a dark header cell stays readable */
 
 /* ============================================================
    SPECIAL PAGES — cover and back. Use HTML blocks in markdown.

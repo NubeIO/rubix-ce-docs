@@ -48,3 +48,11 @@ subtitle    = "Version 1.2 · panel software 0.10.18 · December 2026"
 cover_sub   = "USER GUIDE"
 cover_image = "assets/images/cover-panel.png"
 toc         = true
+
+[[guides]]
+file        = "Floconnex Developer Guide.md"
+title       = "Floconnex<br>Developer Guide"
+subtitle    = "For developers and bench testers · December 2026"
+cover_sub   = "DEVELOPER GUIDE"
+cover_image = "assets/images/cover-panel.png"
+toc         = true

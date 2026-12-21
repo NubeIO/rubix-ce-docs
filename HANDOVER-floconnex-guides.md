@@ -8,6 +8,7 @@ style brief, two review rounds applied, pictures mostly from the shipped apps an
 | Path | What |
 |---|---|
 | `docs/Floconnex/pdf-toolkit/guides-src/user.src.md` | **The source. Edit this.** Figures are referenced by name (`Figure @name`); numbers are generated. The Installer Guide was removed on 2026-12-17: the Installer app is retired and the home owner links the panel, sets the radio channel and adds devices in the Floconnex app. |
+| `docs/Floconnex/pdf-toolkit/guides-src/dev.src.md` | Source of the **Floconnex Developer Guide** ("For developers and bench testers"): generated page `docs/Floconnex/Floconnex Developer Guide.md`, PDFs and DOCX next to the User Guide's. Built by the same `make-guides.sh`. |
 | `docs/Floconnex/Floconnex User Guide.md` | Generated website page (Docusaurus). Do not edit by hand. |
 | `docs/Floconnex/pdfs/` | PDF, A4 and A5 (customer hand-out). |
 | `docs/Floconnex/docx/` | DOCX, A4 and A5. |
