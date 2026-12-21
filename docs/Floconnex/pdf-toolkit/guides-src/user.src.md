@@ -185,6 +185,7 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 
 4. **Name your panel** (for example *Kitchen* or *Hallway*), or keep the name *Wall panel*, then tap **Continue**. You can **Invite your household** now or later (section 13).
 5. **Check the panel.** It shows a green tick and **Linked to** your home's name (Figure @linked), then opens Home by itself. Tap **Go to Home** to open it sooner.
+6. **Set the radio channel.** In the app, home owners are taken straight to the channel page when the panel has no channel yet (section 7). A member, or a panel that is offline, goes on without this page.
 
 #### If something goes wrong
 
@@ -199,6 +200,18 @@ The card also says *This panel is not linked yet*. The same code is in **Setting
 # 7. Set the radio channel
 
 About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each panel in a building needs its own channel, so two panels do not hear each other's devices. Set it **before you add your first device**. Only the home owner can do this. If the panel itself says *Set the LoRa channel in the Floconnex app*, this is the step it means.
+
+**Right after you link the panel,** the app opens the channel page for you. The **Recommended** channel is already picked: tap **Set CH…** (for example **Set CH3**), or **Set later**. The page then says *Panel on CH3 · 919.8 MHz*, with **Add a device** (optional) and **Done**.
+
+<img src={require("./img/fig/app-onboard-channel.png").default} width="240" alt="Pick the channel after linking." />
+
+*Figure @onboard-channel: The channel page after linking.* 1 = the **Recommended** channel, picked for you. 2 = **Set CH3**. 3 = **Set later**.
+
+<img src={require("./img/fig/app-onboard-channel-set.png").default} width="240" alt="The channel is set." />
+
+*Figure @onboard-channel-set: The channel is set.* 1 = *Panel on CH3 · 919.8 MHz*. 2 = **Add a device** (section 8). 3 = **Done**.
+
+**Later, or to change it:**
 
 1. **Open Settings › Panels** and tap your panel. The page shows **LoRa channel** and *Pick this panel's channel.*
 2. **Pick a channel marked Free.** Five channels (CH1 to CH5) exist. The app marks one **Recommended**, picked for you. A channel used by another panel of your building says *Used by* and that panel's name.
@@ -230,11 +243,11 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 ## 8.1 Add a device
 
-Open **Settings › Add a device**, then follow the seven steps in the picture below. Short notes first:
+Open **Settings › Devices** and tap **Add a device** (or the **+** at the top). On Home you can also tap the **+** (Figure @app-home, 4) and choose **Add a device**. Then follow the seven steps in the picture below. Short notes first:
 
-<img src={require("./img/fig/app-settings-add-device.png").default} width="240" alt="The Settings screen of the owner, with the row Add a device marked 1." />
+<img src={require("./img/fig/app-devices-hub.png").default} width="240" alt="Settings, Devices: the panel with its devices and the Add a device button." />
 
-*Figure @settings-add-device: Settings › Add a device (owner only).* 1 = **Add a device**, in the *This home* list, below *Monthly budget*. A member who taps it is told that only the owner can add devices.
+*Figure @devices-hub: Settings › Devices.* 1 = your panel: its radio channel (here *CH3 · 919.8 MHz*) and how many of its 12 places are used. 2 = **Add a device**. 3 = **+**, the same thing at the top. Only the home owner sees these: a member reads *Only the home owner can add devices.* Settings has no **Add a device** row any more.
 
 <div class="callout-info tip">
 
@@ -250,13 +263,13 @@ Open **Settings › Add a device**, then follow the seven steps in the picture b
 
 <div class="callout-info tip">
 
-**Step 3, meters only.** Type **Pulses per kWh** (energy) or **Litres per pulse** (water), and the reading now.
+**Step 3, meters only.** The app fills in the panel's own defaults: **1000 pulses per kWh** (energy) or **5 litres per pulse** (water), and a reading of **0**, so you can tap **Add to panel** at once. Change them if your meter says otherwise, and type the number on the meter now so the totals start right.
 
 </div>
 
 <div class="callout-info tip">
 
-**Step 4, join.** The app shows **Listening on CH… (your channel)** for about 3 minutes. Hold the device's button as its card in 8.2 shows.
+**Step 4, join.** The app shows **Listening on CH… (your channel)** for about 3 minutes. Hold the device's button as its card in 8.2 shows. The picture only shows how to hold the button: it never shows a tick. The one tick is the card **Your panel heard it**.
 
 </div>
 
@@ -598,7 +611,7 @@ The wall panel and the app use English. There is no language setting.
 
 Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless **Close valve on leak** is on (**Settings › System configuration › Water › Leak protection**; it starts off, and never reopens a valve).
 
-1. **Close the valve.** In the app, hold **Hold to close water valve** for 1 second. On the panel, tap **Close main valve**.
+1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel, tap **Close main valve**.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
@@ -616,11 +629,15 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 *Figure @false-alarm: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 
-5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.**
+5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.** In the app, a popup says **LEAK STOPPED** with the time and *Laundry is dry again*, and whether the valve is open or closed. Check the area, then tap **Acknowledge** (or **View water**). Until you do, Home shows *Laundry is dry again · tap to acknowledge* in green.
 
 ![The leak stopped.](img/fig/panel-leak-stopped.png)
 
 *Figure @leak-stopped: Dry again.* 1 = *Laundry is dry again*. 2 = **OK**. 3 = **View water**.
+
+<img src={require("./img/fig/app-dry-popup.png").default} width="240" alt="Dry again, in the app." />
+
+*Figure @dry-popup: Dry again, in the app.* 1 = **LEAK STOPPED** and the time. 2 = **Acknowledge**. 3 = **View water**.
 
 6. **Open the valve again** (section 12). It never reopens by itself.
 
@@ -663,7 +680,7 @@ To open it again, tap **Open valve** and confirm.
 
 *Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
 
-2. **Tap Close valve** to confirm. To open it again, tap **Open**.
+2. **Tap Close valve** to confirm. To open it again, tap **Open**. (During a leak the close is a one-second hold, chapter 11.)
 
 <img src={require("./img/fig/app-close-valve.png").default} width="240" alt="Confirm in the app." />
 
@@ -755,7 +772,7 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 16.1 Rename or unlink a panel
 
-1. **In the app, open Settings › Devices** and tap the **Wall panel** row. The panel sheet opens with the panel's picture, **Online** or **Offline**, and its firmware version.
+1. **In the app, open Settings › Devices** and tap the **panel card** at the top (its name, for example *Hallway panel*). The panel sheet opens with the panel's picture, **Online** or **Offline**, and its firmware version.
 2. **To rename:** edit **Panel name** (1 to 40 characters) and tap **Rename**.
 3. **To unlink:** tap **Unlink this panel** (*Stop sending data to this home*) and confirm **Unlink**. The panel stops sending data to your home. History stays in the app.
 
@@ -783,7 +800,7 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 ![Factory reset in the app.](img/fig/reset-app-steps.png)
 
-*Figure @reset-app-steps: Factory reset in the app.* 1 = **Settings › Devices › Wall panel › Factory reset panel**. 2 = the warning. 3 = type the panel's name, then tap **Reset panel**. 4 = **Panel is resetting**.
+*Figure @reset-app-steps: Factory reset in the app.* 1 = **Settings › Devices › the panel card › Factory reset panel**. 2 = the warning. 3 = type the panel's name, then tap **Reset panel**. 4 = **Panel is resetting**.
 
 **B. On the panel.** No app needed.
 
@@ -834,7 +851,7 @@ The message goes away when the battery reports more than 20 % again. Every batte
 
 ## 17.1 Devices in the app
 
-**Settings › Devices** in the app shows each sensor and the valve as **Online** or **Offline**, the same as the panel. Just added a device? It shows **Online** as soon as the panel hears it. If it stays **Offline**, wait for its next report (a sensor: about 2 minutes; the valve: about 15 minutes) and check the panel: **Settings › System configuration › Water › All water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
+**Settings › Devices** in the app is your panel's page (Figure @devices-hub): *1 panel · N devices*, the panel and, under **Devices on this panel**, each sensor and the valve as **Online** or **Offline**, the same as the panel. Each device also shows its battery and its radio signal, **Good**, **Fair** or **Weak**, as the panel does. A device the panel has not heard yet says *Waiting for the panel to hear it*. Just added a device? It shows **Online** as soon as the panel hears it. If it stays **Offline**, wait for its next report (a sensor: about 2 minutes; the valve: about 15 minutes) and check the panel: **Settings › System configuration › Water › All water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
 
 # 18. Look after your kit
 
@@ -889,8 +906,9 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
 | Electricity and water rates, billing cycle | **Settings › Rates** (read-only when linked) | **Settings › Rates & billing** (owner) |
 | Monthly budget | none | **Settings › Monthly budget** (owner) |
-| Radio channel | none | **Settings › Panels** (owner) |
-| Add, change or remove a device | none | **Settings › Add a device**, **Settings › Devices** (owner) |
+| Radio channel | none | Offered right after you link the panel; later **Settings › Panels** (owner) |
+| Add, change or remove a device | none | **Settings › Devices**: **Add a device** or **+**; on Home, **+** (owner) |
+| Installer contact, service visit | none | **Settings › Devices › Help & service** |
 | Rooms | none | **Settings › Rooms** (owner) |
 | Close valve on leak | **Settings › System configuration › Water › Leak protection** | none |
 | Theme, text size | **Settings › Display** | **Settings › Appearance** |
@@ -898,7 +916,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Wi-Fi | **Settings › Wi-Fi** | none |
 | Software update | **Settings › About this panel** | **Settings › Devices** (owner) |
 | Remote support | **Settings › Remote support** | none |
-| Unlink, rename, factory reset | **Settings › Factory reset** | **Settings › Devices › Wall panel** (owner) |
+| Unlink, rename, factory reset | **Settings › Factory reset** | **Settings › Devices › the panel card** (owner) |
 
 *Last reviewed 2026-12-17.*
 

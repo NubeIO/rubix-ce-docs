@@ -41,19 +41,19 @@ out = "app-link-panel.png"
 marks = [[40, 421, 1], [90, 670, 2], [90, 2138, 3], [350, 2282, 4]]
 
 [[figure]]
-src = "app/U07-home-linked.png"
+src = "app/V20-home-plus.png"
 out = "app-home.png"
-marks = [[1010, 470, 1], [790, 997, 2], [50, 1224, 3]]
+marks = [[1030, 600, 1], [990, 1061, 2], [1036, 1292, 3], [852, 159, 4]]
 
 [[figure]]
-src = "app/U08-leak-detected.png"
+src = "app/V20-leak-alert.png"
 out = "app-leak.png"
-marks = [[1000, 1876, 1], [1000, 2128, 2], [280, 2286, 3]]
+marks = [[989, 1819, 1], [989, 2072, 2], [300, 2231, 3]]
 
 [[figure]]
-src = "app/U10-close-valve-sheet.png"
+src = "app/V20-close-sheet.png"
 out = "app-close-valve.png"
-marks = [[70, 2056, 1], [370, 2214, 2]]
+marks = [[1000, 2001, 1], [380, 2160, 2]]
 
 
 # ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
@@ -85,9 +85,9 @@ out = "app-invite.png"
 marks = [[95, 1271, 1], [1010, 1271, 2], [380, 1447, 3]]
 
 [[figure]]
-src = "app/U12-update-available.png"
+src = "app/V20-update-install.png"
 out = "app-update.png"
-marks = [[1010, 727, 1], [900, 1292, 2], [200, 1292, 3]]
+marks = [[1010, 727, 1], [990, 1212, 2], [62, 1212, 3]]
 
 [[figure]]
 src = "lcd/P04-link-cannot-reach-cloud.png"
@@ -485,23 +485,23 @@ out = "app-step-choose.png"
 marks = [[1022, 824, 1]]
 
 [[figure]]
-src = "app/L-lora-003-id.png"
+src = "app/V20-add-id.png"
 out = "app-step-id.png"
 marks = [[1011, 1759, 2]]
 
 [[figure]]
-src = "app/L-lora-005-meter.png"
+src = "app/V20-add-meter.png"
 out = "app-step-meter.png"
 marks = [[1003, 868, 3]]
 
 [[figure]]
-src = "app/L-join-leak.png"
+src = "app/V20-join-leak.png"
 out = "app-step-join.png"
 marks = [[1003, 1924, 4]]
 
 # ST-APP-LORA-047: the panel heard it.
 [[figure]]
-src = "app/L-lora-047-heard.png"
+src = "app/V20-heard.png"
 out = "app-step-heard.png"
 marks = [[1003, 1940, 5]]
 
@@ -588,9 +588,26 @@ src = "lcd/sim-factory-reset-resetting.png"
 out = "panel-reset-4.png"
 marks = [["Telling your home", 4, "above~"]]
 
-# ---------- Settings, the "Add a device" row (section 8.1). Rendered from the app at dev/0.10.20 (owner, demo data, household devices on) ----------
+
+# ---------- v0.10.20 app (dev/0.10.20 = 9fa5b5a2): Roborazzi goldens of the app, light theme, demo data, 786 -> 1080 wide ----------
+# Raws: img/orig/app/V20-*.png (ST-APP-PROF-105 / -025, HOME-837 / -118, LORA-048 / -049 / -002 / -003 / -005 / -006 / -047 / -012, LEAK-101, WATER-109)
 [[figure]]
-src = "app/U13-settings-add-device.png"
-out = "app-settings-add-device.png"
-marks = [[1130, 2094, 1]]
-crop = [0, 700, 1572, 2700]
+src = "app/V20-devices-hub.png"
+out = "app-devices-hub.png"
+marks = [[1000, 626, 1], [992, 1429, 2], [992, 58, 3]]
+
+[[figure]]
+src = "app/V20-onboard-channel.png"
+out = "app-onboard-channel.png"
+marks = [[1040, 1179, 1], [1028, 1762, 2], [760, 1937, 3]]
+
+[[figure]]
+src = "app/V20-onboard-channel-set.png"
+out = "app-onboard-channel-set.png"
+marks = [[1010, 588, 1], [990, 723, 2], [990, 899, 3]]
+crop = [0, 0, 1080, 1150]
+
+[[figure]]
+src = "app/V20-dry-popup.png"
+out = "app-dry-popup.png"
+marks = [[735, 1135, 1], [960, 1531, 2], [760, 1706, 3]]

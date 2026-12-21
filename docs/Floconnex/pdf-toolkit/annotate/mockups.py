@@ -337,7 +337,7 @@ def main():
     img = Path(sys.argv[1])
     step_grid(img, [("app-step-choose.png", "Tap the device type"), ("app-step-id.png", "Type the ID"),
                     ("app-step-meter.png", "Meters: type two numbers"), ("app-step-join.png", "Hold its button 3 s"),
-                    ("app-step-heard.png", "Wait for the green check"), ("app-step-name.png", "Name it, pick a room"),
+                    ("app-step-heard.png", "Wait: your panel heard it"), ("app-step-name.png", "Name it, pick a room"),
                     ("app-step-done.png", "Tap Done")]).save(out / "add-steps.png", optimize=True)
     step_grid(img, [("app-reset-1.png", "Tap Factory reset panel"), ("app-reset-2.png", "Read it, tap Continue"),
                     ("app-reset-3.png", "Type the panel name"), ("app-reset-4.png", "Panel is resetting")]).save(out / "reset-app-steps.png", optimize=True)
