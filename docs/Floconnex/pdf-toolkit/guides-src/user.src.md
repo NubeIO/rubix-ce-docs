@@ -232,6 +232,10 @@ About 3 minutes for each device. Stand near the wall panel, with the device in y
 
 Open **Settings › Add a device**, then follow the seven steps in the picture below. Short notes first:
 
+<img src={require("./img/fig/app-settings-add-device.png").default} width="240" alt="The Settings screen of the owner, with the row Add a device marked 1." />
+
+*Figure @settings-add-device: Settings › Add a device (owner only).* 1 = **Add a device**, in the *This home* list, below *Monthly budget*. A member who taps it is told that only the owner can add devices.
+
 <div class="callout-info tip">
 
 **Before you start.** Set the radio channel first (section 7). No panel yet? Link one first (section 6).
