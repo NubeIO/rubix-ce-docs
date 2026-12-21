@@ -260,6 +260,12 @@ Open **Settings › Add a device**, then follow the seven steps in the picture b
 
 </div>
 
+<div class="callout-info tip">
+
+**Step 6, name and room.** Give the device a name that says where it is, like *Laundry leak sensor*. The panel shows 24 characters, so the app stops there. Pick one room, or **No room** (the device stays out of every room). **New room** adds a room on the spot.
+
+</div>
+
 ![Add a device in seven steps.](img/fig/add-steps.png)
 
 *Figure 20: Add a device in seven steps.* Step 4 is the leak sensor; each device has its own picture (section 8.2).
