@@ -611,11 +611,11 @@ The wall panel and the app use English. There is no language setting.
 
 Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless **Close valve on leak** is on (**Settings › System configuration › Water › Leak protection**; it starts off, and never reopens a valve).
 
-1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel, tap **Close main valve**.
+1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel too, hold **Hold to close valve** for 1 second (**Hold to close valves** when several valves are to close); a short tap does nothing.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure 50: A leak on the panel.* 1 = where the leak is. 2 = **Close main valve**. 3 = **View water**.
+*Figure 50: A leak on the panel.* 1 = where the leak is. 2 = **Hold to close valve**. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
