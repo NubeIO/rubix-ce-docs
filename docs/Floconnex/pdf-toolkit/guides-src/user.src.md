@@ -239,11 +239,11 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 # 8. Add your devices
 
-About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12.
+About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5).
 
 ## 8.1 Add a device
 
-Open **Settings › Devices** and tap **Add a device** (or the **+** at the top). On Home you can also tap the **+** (Figure @app-home, 4) and choose **Add a device**. Then follow the seven steps in the picture below. Short notes first:
+Open **Settings › Devices** and tap **Add a device** (or the **+** at the top). On Home you can also tap the **+** (Figure @app-home, 4) and choose **Add a device**.
 
 <img src={require("./img/fig/app-devices-hub.png").default} width="240" alt="Settings, Devices: the panel with its devices and the Add a device button." />
 
@@ -251,74 +251,44 @@ Open **Settings › Devices** and tap **Add a device** (or the **+** at the top)
 
 <div class="callout-info tip">
 
-**Before you start.** Set the radio channel first (section 7). No panel yet? Link one first (section 6).
+**Before you start.** Set the radio channel first (section 7). No panel yet? Link one first (section 6). Only the home owner can add devices. A panel holds up to 12.
 
 </div>
 
-<div class="callout-info tip">
+Each device has a label with a QR code and its 8-character ID under it, like `A1C0B2D3`. The ID has **C0** as the 3rd and 4th characters. After you add a device, it reports by itself and you never need to open it.
 
-**Step 2, the ID.** The ID has **C0** as the 3rd and 4th characters, like `05C06DD6`.
-
-</div>
-
-<div class="callout-info tip">
-
-**Step 3, meters only.** The app fills in the panel's own defaults: **1000 pulses per kWh** (energy) or **5 litres per pulse** (water), and a reading of **0**, so you can tap **Add to panel** at once. Change them if your meter says otherwise, and type the number on the meter now so the totals start right.
-
-</div>
-
-<div class="callout-info tip">
-
-**Step 4, join.** The app shows **Listening on CH… (your channel)** for about 3 minutes. Hold the device's button as its card in 8.2 shows. The picture only shows how to hold the button: it never shows a tick. The one tick is the card **Your panel heard it**.
-
-</div>
-
-<div class="callout-info tip">
-
-**Step 6, name and room.** Give the device a name that says where it is, like *Laundry leak sensor*. The panel shows 24 characters, so the app stops there. Pick one room, or **No room** (the device stays out of every room). **New room** adds a room on the spot.
-
-</div>
+The app takes you through the same steps for every device. The picture below shows them for a water leak sensor. A meter has one more step (the meter setup, step 3).
 
 ![Add a device in seven steps.](img/fig/add-steps.png)
 
-*Figure @add-steps: Add a device in seven steps.* Step 4 is the leak sensor; each device has its own picture (section 8.2).
+*Figure @add-steps: Add a device in seven steps.* Step 4 is the leak sensor; the valve and the meters have their own join screens (sections 8.2 to 8.5).
 
-**No label? Find it by its button.** Tap the quiet line **No label? Find it by its button**, then **This is the one**.
+1. **Choose the device type.** Tap the picture of your device.
+2. **Give its ID.** Scan the QR code, type the ID, or tap **No label? Find it by its button**.
+3. **Meters only: set up the meter.**
+4. **Join.** The app listens on your channel for about 3 minutes while you do the one thing the device needs.
+5. **Your panel heard it.** This card is the only tick.
+6. **Name it and pick a room.**
+7. **Done.**
+
+**No label? Find it by its button.** Tap the quiet line **No label? Find it by its button**, then press the device's button. When the panel hears it, tap **This is the one**.
 
 <img src={require("./img/fig/app-find-button.png").default} width="240" alt="Press its button." />
 
 *Figure @find-button: Press its button.* 1 = **Your panel is listening…** with the time left. 2 = **This is the one**.
 
-## 8.2 Connect each device
-
-Each device has a label with a QR code and its 8-character ID under it, like `A1C0B2D3`. To connect a sensor, hold its button for **3 seconds** (not a short press). It then searches the radio channels until it finds the panel. Its blue light blinks when it sends. After that, a sensor reports by itself and you never need to open it.
-
-![Water leak sensor: turn it over, hold SET 3 seconds.](img/fig/device-card-leak.png)
-
-*Figure @card-leak: Water leak sensor.* 1 = **SET**, the round button in the middle of the base.
-
-![Water meter sensor: open the cover, hold USR 3 seconds.](img/fig/device-card-water.png)
-
-*Figure @card-water: Water meter sensor.* 1 = **USR**, on the circuit board under the cover (4 screws).
-
-![Energy meter sensor: open the cover, hold USR 3 seconds.](img/fig/device-card-energy.png)
-
-*Figure @card-energy: Energy meter sensor.* 1 = **USR**, the same button under the cover. The sensor sits over the blinking light (LED) of the electricity meter.
-
-![Main water valve: new, just wait; used before, set OFF then hold OFF.](img/fig/device-card-valve.png)
-
-*Figure @card-valve: Main water valve.* 1 = **OFF**, for a valve used on a panel before. A plumber fits the valve on the main water pipe.
+Pick your device:
 
 | Device | Where it goes | To connect it | Reports by itself |
 |---|---|---|---|
-| **Leak sensor** | Flat on the floor, where water would collect. | Turn it over, hold **SET** (middle of the base) for 3 s. | About every 2 minutes, and at once when it gets wet or dry. |
-| **Water meter sensor** | Clipped onto the water meter. It counts the meter's pulses. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes. |
-| **Energy meter sensor** | Over the blinking light (LED) of the electricity meter. | Open the cover, hold **USR** for 3 s, close the cover once added. | About every 2 minutes. |
-| **Main water valve** | On the main water pipe. A licensed plumber fits it. | New valve: it wakes about every minute and connects by itself; just wait. Valve used on a panel before: set it to OFF (0 %), then hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
+| **Water leak sensor** (8.2) | Flat on the floor, where water would collect. | Turn it over, hold **SET** for 3 s. | About every 2 minutes, and at once when it gets wet or dry. |
+| **Water meter sensor** (8.3) | On the water meter's pulse output. It counts the meter's pulses. | Open the cover, hold **USR** for 3 s. | About every 2 minutes. |
+| **Energy meter sensor** (8.4) | Over the blinking light (LED) of the electricity meter. | Open the cover, hold **USR** for 3 s. | About every 2 minutes. |
+| **Main water valve** (8.5) | On the main water pipe. A licensed plumber fits it. | New valve: wait about a minute. Valve used on a panel before: set it to OFF, hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
 
 <div class="callout-warning">
 
-**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 8.3). A device you removed can be added again. The panel answers only devices that were added in the app.
+**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 8.6). A device you removed can be added again. The panel answers only devices that were added in the app.
 
 </div>
 
@@ -328,18 +298,216 @@ Each device has a label with a QR code and its 8-character ID under it, like `A1
 
 #### If something goes wrong
 
+These problems can happen with any device. Each walkthrough adds the ones for its own device.
+
 | What you see | What to do |
 |---|---|
-| **Your panel has not heard it yet** | Hold the button for 3 seconds again (a valve: wait up to a minute, or repeat the OFF steps), close to the panel, then **Keep waiting**. Check the battery. |
+| **Your panel has not heard it yet** | Do the device's join step again (see its walkthrough), close to the panel, then **Keep waiting**. Check the battery. |
 | *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
-| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.3). |
-| *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.3), then add it again. |
+| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.6). |
+| *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.6), then add it again. |
 | *This panel already has 12 devices.* | Choose another panel, or remove a device first. |
 | *The scanner is not available on this phone.* | Type the ID instead. |
 | *The panel did not accept this device.* | Check the ID and the device type, then try again. |
 | *The panel is offline, so nothing was changed.* | Check the panel's Wi-Fi and try again. |
 
-## 8.3 Change or remove a device
+## 8.2 Water leak sensor
+
+The leak sensor is a small disc. It sends a message at once when its probes touch water, and again when they are dry.
+
+#### What you need
+
+- The sensor, with its battery fitted.
+- Its label: the QR code and the 8-character ID.
+- Your phone, standing near the wall panel.
+
+**Where it goes.** Put it flat on the floor, in the place where water would collect first: under a sink, next to the washing machine or the hot water system, or by a basin. Do not leave it standing in water, and do not cover it.
+
+![Water leak sensor: turn it over, hold SET 3 seconds.](img/fig/device-card-leak.png)
+
+*Figure @card-leak: Water leak sensor.* 1 = **SET**, the round button in the middle of the base.
+
+#### Add it in the app
+
+1. **Tap Add a device** (section 8.1) and choose **Water leak sensor**. Tap **Continue**.
+2. **Give its ID.** Tap **Scan the device label** and scan the QR code. Or type the 8 characters under **ID on the label**. No label? Tap **No label? Find it by its button**, hold **SET** as in step 3, and tap **This is the one**.
+3. **Join the channel.** The app says **Connect the water leak sensor** and **Listening on CH…** (your channel) for about 3 minutes. Turn the sensor over. Hold **SET**, the round button in the middle of the base, for **3 seconds** (not a short press). The blue light blinks when it sends. Then wait: the sensor searches the channels by itself and joins your panel.
+4. **Wait for the tick.** The card **Your panel heard it** says *Water leak sensor is on your panel now.* The tick is on this card only.
+5. **Name it and pick a room.** Type a name that says where it is, like *Laundry leak sensor*. The panel shows 24 characters, so the app stops there. Pick one room, **No room**, or **New room**. Tap **Save device**.
+6. **Tap Done.** The app says *… is in your home*. Tap **Add another device** to add the next one.
+
+<img src={require("./img/fig/app-step-join.png").default} width="240" alt="Connect the water leak sensor." />
+
+*Figure @leak-join: Connect the water leak sensor.* 4 = **Listening on CH…**: hold **SET** for 3 seconds now.
+
+#### Check it works
+
+- **In the app:** the sensor shows on **Settings › Devices** and on the Water page as **Dry**. Its card says **Waiting to join** until the panel hears its first report, then **Online**. The first report comes in about 2 minutes.
+- **On the wall panel:** open **Water**. The sensor shows under the leak sensors as **Dry**. In **Settings › System configuration › Water › All water devices** it shows **Online**.
+- **Quick test.** Touch the probes with a wet cloth. Within about a minute the panel shows where the leak is and your phone gets the leak alert (chapter 11). Dry the probes. The panel says the room *is dry again*; tap **OK**, and in the app tap **Acknowledge**. The valve closes only if **Close valve on leak** is on.
+
+#### If something goes wrong with the leak sensor
+
+| What you see | What to do |
+|---|---|
+| **Your panel has not heard it yet** | Turn the sensor over and hold **SET** for the full 3 seconds. Look for the blue light. Move close to the panel and check the battery. Then tap **Keep waiting**. |
+| The blue light does not blink | Fit a new battery of the same type (printed inside the cover), then hold **SET** again. |
+| It stays **Offline** after adding | Wait for its next report (about 2 minutes). If it stays offline, move it closer to the panel or change the battery. |
+
+## 8.3 Water meter sensor
+
+The water meter sensor does not measure water by itself. It counts the pulses of your water meter. The panel turns the pulses into litres.
+
+#### What you need
+
+- The sensor, and its label with the QR code and the 8-character ID.
+- A screwdriver, to undo the 4 screws of the cover.
+- Your water meter, with a pulse output the sensor can count.
+- Your phone, standing near the wall panel.
+
+**Where it goes.** Fit the sensor on the pulse output of the water meter, so it counts every pulse the meter gives.
+
+![Water meter sensor: open the cover, hold USR 3 seconds.](img/fig/device-card-water.png)
+
+*Figure @card-water: Water meter sensor.* 1 = **USR**, on the circuit board under the cover (4 screws).
+
+#### Add it in the app
+
+1. **Tap Add a device** (section 8.1) and choose **Water meter sensor**. Tap **Continue**.
+2. **Give its ID.** Scan the QR code, or type the ID under **ID on the label**. No label? Tap **No label? Find it by its button**, hold **USR** as in step 4, and tap **This is the one**.
+3. **Set up the meter.** The app says *The sensor only counts pulses. Check these two numbers against your meter.* Fill in **Litres per pulse** and **Reading now (m³)** (see *Set up the meter* below), then tap **Add to panel**.
+4. **Join the channel.** The app says **Connect the water meter sensor** and **Listening on CH…** for about 3 minutes. Open the cover (undo the 4 screws). Hold **USR**, next to the light on the board, for **3 seconds**. The light flashes each time it sends. Close the cover once it is added.
+5. **Wait for the tick.** The card **Your panel heard it** says the sensor is on your panel now.
+6. **Name it and pick a room.** For example *Street water meter*. Tap **Save device**.
+7. **Tap Done.**
+
+<img src={require("./img/fig/app-step-meter.png").default} width="240" alt="Set up the meter." />
+
+*Figure @water-meter-setup: Set up the meter.* 3 = the pulse number. The reading now sits under it. The picture shows the energy meter; the water meter asks for **Litres per pulse** and **Reading now (m³)**.
+
+#### Set up the meter
+
+- **Litres per pulse** is how much water makes the meter send one pulse. Read it on your meter, near the pulse output. It may say *1 pulse = 0.5 L*: then type **0.5**. The app default is **5** litres per pulse. Change it if your meter says otherwise. Use a number above 0, with up to 3 decimals.
+- **Reading now (m³)** is the number on the meter today. Type it so the totals start right. If you leave **0**, the app counts only the water from now on.
+- **Change it later.** From v10.20 you can change the pulse constant after you add the sensor. In the app, open the device and tap **Pulse constant**. On the wall panel, open **Settings › System configuration › Water › Meter pulses**. A change applies to **new readings from now on**. Past readings keep their value.
+
+#### Check it works
+
+- **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the water figures on Home and the Water page rise as water passes the meter.
+- **On the wall panel:** **Water** shows the water used today. In **Settings › System configuration › Water › All water devices** the sensor shows **Online**.
+- **Quick test.** Run a tap for a minute. Within a few minutes the litres used go up. If they do not, check **Litres per pulse** against your meter.
+
+#### If something goes wrong with the water meter sensor
+
+| What you see | What to do |
+|---|---|
+| **Your panel has not heard it yet** | Hold **USR** for the full 3 seconds, close to the panel. Check the light flashes. Then tap **Keep waiting**. |
+| *Type a number above 0, with up to 3 decimals.* | Fix **Litres per pulse**. It cannot be empty or 0. |
+| *Type 0 or more, with up to 3 decimals.* | Fix **Reading now (m³)**. |
+| The litres are far too high or too low | **Litres per pulse** does not match your meter. Change the pulse constant (see above). New readings use the new number. |
+| No water counted | Check the sensor sits on the meter's pulse output, and the cover is closed. |
+
+## 8.4 Energy meter sensor
+
+The energy meter sensor watches the blinking light (LED) of your electricity meter. Each blink is a small amount of energy. The panel counts the blinks and shows kWh and power.
+
+#### What you need
+
+- The sensor, and its label with the QR code and the 8-character ID.
+- A screwdriver, to undo the 4 screws of the cover.
+- Your electricity meter, with its blinking LED.
+- Your phone, standing near the wall panel.
+
+**Where it goes.** Put the sensor over the blinking LED of the electricity meter, lined up with it. Keep it out of daylight.
+
+![Energy meter sensor: open the cover, hold USR 3 seconds.](img/fig/device-card-energy.png)
+
+*Figure @card-energy: Energy meter sensor.* 1 = **USR**, the same button under the cover. The sensor sits over the blinking light (LED) of the electricity meter.
+
+#### Add it in the app
+
+1. **Tap Add a device** (section 8.1) and choose **Energy meter sensor**. Tap **Continue**.
+2. **Give its ID.** Scan the QR code, or type the ID. No label? Tap **No label? Find it by its button**, hold **USR** as in step 4, and tap **This is the one**.
+3. **Set up the meter.** Fill in **Pulses per kWh** and **Reading now (kWh)** (see *Set up the meter* below), then tap **Add to panel**.
+4. **Join the channel.** The app says **Connect the energy meter sensor** and **Listening on CH…** for about 3 minutes. Open the cover (undo the 4 screws). Hold **USR** for **3 seconds**. The light flashes each time it sends. Close the cover once it is added.
+5. **Wait for the tick.** The card **Your panel heard it** says the sensor is on your panel now.
+6. **Name it and pick a room.** For example *Switchboard meter*. Tap **Save device**.
+7. **Tap Done.**
+
+<img src={require("./img/fig/app-step-meter.png").default} width="240" alt="Set up the meter." />
+
+*Figure @energy-meter-setup: Set up the meter.* 3 = **Pulses per kWh**. The reading now sits under it.
+
+#### Set up the meter
+
+- **Pulses per kWh** is how many blinks the LED makes for one kWh. It is printed on the meter, next to the LED, as *imp/kWh* or *pulses/kWh*. If it says *1 imp = 1 Wh*, that is **1000** pulses per kWh. The app default is **1000**. On the wall panel the presets are 1000, 3200 and 100, or you can type your own number from 1 to 10000.
+- **Reading now (kWh)** is the number on the meter today. Type it so the totals start right.
+- **Change it later.** From v10.20 you can change the pulse constant after you add the sensor. In the app, open the device and tap **Pulse constant**. On the wall panel, open **Settings › System configuration › Electrical › Meter pulses**. A change applies to **new readings from now on**. Past readings keep their value.
+
+#### Check it works
+
+- **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the energy figures on Home and the energy page start to rise.
+- **On the wall panel:** the **Electrical** tile shows your power and energy. In **Settings › System configuration** the sensor shows as a device.
+- **Quick test.** Switch on a kettle. The LED blinks faster and the power goes up. Switch it off and the power falls back.
+
+#### If something goes wrong with the energy meter sensor
+
+| What you see | What to do |
+|---|---|
+| **Your panel has not heard it yet** | Hold **USR** for the full 3 seconds, close to the panel. Check the light flashes. Then tap **Keep waiting**. |
+| *Type a number above 0, with up to 3 decimals.* | Fix **Pulses per kWh**. It cannot be empty or 0. |
+| *Type 0 or more, with up to 3 decimals.* | Fix **Reading now (kWh)**. |
+| The kWh look wrong | **Pulses per kWh** does not match your meter. Change the pulse constant (see above). New readings use the new number. |
+| No blinks counted | Move the sensor so it sits exactly over the LED, out of daylight. |
+
+## 8.5 Main water valve
+
+The main water valve closes your water supply. The panel and the app can close and open it.
+
+#### What you need
+
+- The valve, and its label with the QR code and the 8-character ID.
+- **A licensed plumber.** Do not fit the valve yourself.
+- Your phone, standing near the wall panel.
+
+**Where it goes.** The plumber fits the valve on the main water pipe, after the stopcock (the tap that stops the water to the house).
+
+![Main water valve: new, just wait; used before, set OFF then hold OFF.](img/fig/device-card-valve.png)
+
+*Figure @card-valve: Main water valve.* 1 = **OFF**, for a valve used on a panel before.
+
+#### Add it in the app
+
+Is the valve new, or was it used on a panel before? The app has two tabs: **New valve** and **Used before**.
+
+1. **Tap Add a device** (section 8.1) and choose **Water valve**. Tap **Continue**.
+2. **Give its ID.** Scan the QR code, or type the ID. No label? Tap **No label? Find it by its button**: a new valve just wakes up by itself (see step 3), then tap **This is the one**.
+3. **Join the channel.** The app says **Connect the water valve** and **Listening on CH…** for about 3 minutes.
+   - **New valve:** do nothing. A new valve wakes about every minute and connects by itself. It can take about a minute.
+   - **Used before:** set the valve to **OFF (0 percent)**, so it shows closed. Hold **OFF** for 1 second, let go, then hold it for 1 second once more. Wait for it to join.
+4. **Wait for the tick.** The card **Your panel heard it** says the valve is on your panel now.
+5. **Name it and pick a room.** For example *Main water valve*. Tap **Save device**.
+6. **Tap Done.**
+
+<img src={require("./img/fig/app-join-valve.png").default} width="240" alt="Connect the water valve." />
+
+*Figure @valve-join: Connect the water valve.* 1 = **New valve** or **Used before**. 2 = the steps for a valve used before. 3 = **Listening on CH…**.
+
+#### Check it works
+
+- **In the app:** the valve shows as **Waiting to join** until the panel hears it, then **Online**. The valve checks in about every 15 minutes, so its state (open or closed) can take that long to show. Home then has a **Main water valve** card with **Close** or **Open**.
+- **On the wall panel:** open **Water**. The **Main water valve** card shows **Open** or **Closed**, with **Close valve** or **Open valve**.
+- **Quick test.** Close the valve from the app or the panel (chapter 12), wait for **Closed**, then open it again. A command waits for the valve's next report, so it can take up to 15 minutes. During a leak, closing in the app is a 1-second hold (chapter 11). Closing cuts your water, so tell the people at home first.
+
+#### If something goes wrong with the valve
+
+| What you see | What to do |
+|---|---|
+| **Your panel has not heard it yet** | New valve: wait up to a minute more, close to the panel. Valve used before: set it to OFF (0 %) and repeat hold **OFF** 1 s, twice. Then tap **Keep waiting**. |
+| The valve does not answer a command | It saves its battery and checks in about every 15 minutes. After 20 minutes you see **Valve not changed**: check the valve has power and try again (chapter 12). |
+| It stays **Offline** | Wait for its next report (about 15 minutes), then check its power and that it is close enough to the panel. |
+
+## 8.6 Change or remove a device
 
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
 2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app.
@@ -352,7 +520,7 @@ Each device has a label with a QR code and its 8-character ID under it, like `A1
 
 *Figure @room-sheet: Room.* 1 = **No room**. 2 = a room: the tick marks the current one. 3 = **New room**.
 
-## 8.4 Rooms
+## 8.7 Rooms
 
 **Settings › Rooms** lists your rooms (for example Kitchen, Bathroom), each with its colour icon. Tap **Add a room**, or use the pen (rename) and bin (delete) buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
 
@@ -817,7 +985,7 @@ A factory reset wipes what this home put on the panel and starts it again from i
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
 2. **Link it to the home again** with the new code (chapter 6). The reset already removed it from the home, so there is nothing to unlink first.
 3. **Set the radio channel** (chapter 7).
-4. **Add each device again** and hold its button (section 8.1 and its card in 8.2).
+4. **Add each device again** and hold its button (section 8.1 and its walkthrough, 8.2 to 8.5).
 5. **Check Home** shows every device (section 9.1).
 
 <div class="callout-info tip">
