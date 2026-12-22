@@ -34,7 +34,7 @@ Test IDs (E2E-090 to E2E-097) match the Floconnex manual test list.
 | 10.4 Currency | E2E-094 | Pass. "Money budgets deleted" not proven yet | Two money formats in VND: "₫148 est." and "VND 37" (open) |
 | 10.5 Rates | E2E-095 | Pass | Panel showed cents ("100c per kWh"); new rates reached the panel after about 2 min (both v10.20) |
 | 10.6 Budget | E2E-096 | Pass | Generic budget push; a removed and re-added meter lost its month's usage (v10.20, in progress) |
-| 10.7 Language | E2E-097 | Not run | |
+| 10.7 Language | E2E-097 | Pass | |
 
 ---
 
@@ -224,7 +224,11 @@ Test IDs (E2E-090 to E2E-097) match the Floconnex manual test list.
 
 - There is no language option. The panel and the app are in English only, as the User Guide says.
 
-**Result**: Not run yet.
+| Actual: app Settings, top | Actual: app Settings, bottom |
+|---|---|
+| ![App Settings, top](img/test-ug10/app-settings-top.png) | ![App Settings, bottom](img/test-ug10/app-settings-bottom.png) |
+
+**Result**: Pass. Neither the app nor the panel has a language option.
 
 ---
 
@@ -236,6 +240,6 @@ Test IDs (E2E-090 to E2E-097) match the Floconnex manual test list.
 | 10.4 | App currency list and confirm dialog; panel after switching back |
 | 10.5 | Panel **Settings › Rates** (v10.20: "A$1.00 per kWh") |
 | 10.6 | App budget card at 10 %, 80 % and 100 %; the push on the phone |
-| 10.7 | Panel and app Settings with no language option |
+| 10.7 | Panel Settings with no language option |
 
 Blur names, Panel IDs and addresses before you add a screenshot here.
