@@ -415,12 +415,6 @@ The water meter sensor does not measure water by itself. It counts the pulses of
 
 *Figure 30: Meter pulses.* 1 = **Litres per pulse (L/pulse)**. 2 = **Reset to default (5 L)**. 3 = **Save**.
 
-<div class="callout-warning">
-
-**Note:** In this version, keep the water meter at the default 5 L/pulse. A different value changes the panel's figures but not yet the totals in the app. Fixed in the next update.
-
-</div>
-
 #### Check it works
 
 - **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the water figures on Home and the Water page rise as water passes the meter.
