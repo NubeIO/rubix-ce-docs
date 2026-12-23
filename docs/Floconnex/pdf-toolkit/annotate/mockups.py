@@ -264,10 +264,9 @@ def thumb_row(img_dir, cells, box=(440, 520)):
 def erased_kept():
     """What a factory reset erases and what stays: two cards with a red cross / green check on each line. The lines are
     the panel's own Factory reset page and the app's dialog."""
-    erased = ["Wi-Fi network and password", "Settings, PINs and the console password", "Rooms and schedules",
-              "LoRa devices, their keys and the channel", "Meter and event history on the panel", "The link to this home"]
-    kept = ["Your account and your other homes", "The home's history and its devices in the app", "This panel's identity and certificates",
-            "The factory installer set-up", "The installed software", ""]
+    erased = ["The home, for everyone", "Its devices and their history", "Rates and schedules", "Rooms",
+              "Members' access", "The panel's settings and PINs"]
+    kept = ["Your account and any other homes", "", "", "", "", ""]
     w, h, gap = 1150, 640, 40
     out = Image.new("RGB", (2 * w + 3 * gap, h + 2 * gap), WHITE)
     d = ImageDraw.Draw(out)
@@ -345,9 +344,8 @@ def main():
                     ("panel-reset-3.png", "Hold the button 3 s"), ("panel-reset-4.png", "Telling your home, then it restarts")],
               per_row=2, cw=1100).save(out / "reset-panel-steps.png", optimize=True)
     erased_kept().save(out / "reset-erased-kept.png", optimize=True)
-    thumb_row(img, [("panel-welcome.png", "1 Set up the panel (chapter 5)"), ("panel-link-code.png", "2 Link it again (chapter 6)"),
-                    ("app-lora-channel.png", "3 Set the radio channel (chapter 7)"), ("app-step-choose.png", "4 Add each device (chapter 8)"),
-                    ("app-home.png", "5 Check Home (chapter 9)")]).save(out / "reset-next-steps.png", optimize=True)
+    thumb_row(img, [("app-welcome.png", "1 Set up a new home (chapter 6)"), ("panel-link-code.png", "2 Link the panel (chapter 6)"),
+                    ("app-step-choose.png", "3 Pair devices again (chapter 8)"), ("app-invite.png", "4 Invite members (chapter 13)")]).save(out / "reset-next-steps.png", optimize=True)
     cards = {
         "leak": ("Water leak sensor", "leak-sensor-art.png", "art-leak-set.png",
                  [(1, "Turn it over. Hold SET for 3 s. No cover to open.")],
