@@ -44,8 +44,9 @@ def guide_entry(manifest, md_path):
 def convert(body):
     body = re.sub(r"\A---\n.*?\n---\n", "", body, flags=re.S)           # front matter
     body = re.sub(r"\A\s*# [^\n]*\n", "", body, count=1)                 # H1 title -> cover
-    body = re.sub(r'<div class="callout-(info|warning|danger)">',
+    body = re.sub(r'<div class="callout-(info|warning|danger)(?: tip)?">',
                   lambda m: '::: {custom-style="%s"}' % CALLOUT_STYLE[m.group(1)], body)
+    body = re.sub(r'<div class="glance">', "::: glance", body)          # its </div> below needs an opener too
     body = re.sub(r"^</div>\s*$", ":::", body, flags=re.M)
     body = re.sub(r'<img src=\{require\("\./([^"]+)"\)\.default\}[^>]*/>',
                   lambda m: "![](%s){width=%s}" % (m.group(1), PHONE_WIDTH), body)
