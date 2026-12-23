@@ -16,7 +16,7 @@ marks = [["123 456", 1, "right"], [690, 140, 2], ["Code expires in", 3, "~right"
 blurs = [[700, 150, 915, 365]]
 
 [[figure]]
-src = "lcd/sim-leak-dialog.png"
+src = "lcd/sim-leak-dialog-hold.png"
 out = "panel-leak.png"
 marks = [[345, 354, 1], [262, 458, 2], [522, 458, 3]]
 
@@ -492,6 +492,26 @@ marks = [[1011, 1759, 2]]
 [[figure]]
 src = "app/V20-add-meter.png"
 out = "app-step-meter.png"
+marks = [[1003, 868, 3]]
+
+# Panel: water meter's Meter pulses row and sheet (row 431), sim frames of dev/0.10.20.
+[[figure]]
+src = "lcd/sim-water-pulses-row.png"
+out = "panel-water-pulses-row.png"
+crop = [302, 20, 722, 580]
+marks = [[560, 376, 1]]
+blurs = [[600, 404, 702, 426]]
+
+[[figure]]
+src = "lcd/sim-water-pulses-sheet.png"
+out = "panel-water-pulses.png"
+crop = [302, 38, 722, 562]
+marks = [[672, 277, 1], [331, 497, 2], [692, 497, 3]]
+
+# Water meter setup (Litres per pulse, Reading now m3): ST-APP-LORA-070 golden of dev/0.10.20.
+[[figure]]
+src = "app/V20-add-water-meter.png"
+out = "app-step-water-meter.png"
 marks = [[1003, 868, 3]]
 
 [[figure]]
