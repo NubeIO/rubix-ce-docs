@@ -1018,7 +1018,7 @@ A factory reset is a hard reset, as before selling the panel or starting over. I
 
 ![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
 
-*Figure @reset-erased-kept: Erased and stays.* **The home is removed by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: everyone in the home gets a push, *Panel reset: home removed*, and the home leaves their list with *<home> was removed: its wall panel was factory reset*. The app then opens your other home, or the Welcome screen with **Set up a new home**. If the panel is offline, the home is removed when the panel is back on Wi-Fi after the reset. A panel that never comes online again cannot tell the app; then delete the home yourself (section 16.3). The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* Its **Erased** card lists the PINs and the console password; **Kept** lists the panel's identity and certificates, the installer login and the installed software.
+*Figure @reset-erased-kept: Erased and stays.* **The home is removed by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: everyone in the home gets a push, *Panel reset: home removed*, and the home leaves their list with *<home> was removed: its wall panel was factory reset*. The app then opens your other home, or the Welcome screen with **Set up a new home**. If the panel is offline, the home is removed when the panel is back on Wi-Fi after the reset. A panel that never comes online again cannot tell the app; then delete the home yourself (section 16.3). The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* The **Erased** card lists the home for everyone, its devices and history, rates, schedules, rooms and members' access; **Stays** lists your account and any other homes.
 
 **A. In the app.** Only the home owner can do this, and the panel must be online. Open **Settings › Devices**, tap the wall panel, then tap **Factory reset panel**. The app lists, like **Delete home**, what is erased for everyone (the panel's settings, and the home with its sensors, valves and meters and all their history, alerts and activity, rates, rooms and everyone's access) and what stays (your account and your other homes), then says *This cannot be undone.* To keep a copy of your usage, tap **Export data first**. Tap **Continue**. To confirm, press and hold **Hold to reset** for 3 seconds; a ring fills, and letting go early cancels. The panel shows *Telling your home…*, restarts, and opens the Welcome screen. The home leaves the app for everyone in it. Members see the **Factory reset panel** row greyed out, with the reason: only the owner can reset the panel. If the panel is offline, the row says *The panel is offline. Reset needs it online.*
 
@@ -1030,15 +1030,15 @@ A factory reset is a hard reset, as before selling the panel or starting over. I
 
 **After the reset: next actions**
 
-![The five next actions.](img/fig/reset-next-steps.png)
+![The next actions.](img/fig/reset-next-steps.png)
 
-*Figure @reset-next-steps: The five next actions, in this order.*
+*Figure @reset-next-steps: The main next actions, in this order.*
 
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
 2. **Set up a new home and link the panel** with the new code (chapter 6: **Set up a new home**, or **Add a home** if you have another home). The reset already removed the old home, so there is nothing to unlink or delete first.
 3. **Set the radio channel** (chapter 7).
 4. **Pair each device again** (section 8.1 and its walkthrough, 8.2 to 8.5). The reset deleted them with the old home; they do not come back by themselves.
-5. **Check Home** shows every device (section 9.1).
+5. **Check Home** shows every device (section 9.1), then **invite the household again** (chapter 13).
 
 <div class="callout-info tip">
 
