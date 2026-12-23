@@ -381,15 +381,45 @@ The water meter sensor does not measure water by itself. It counts the pulses of
 6. **Name it and pick a room.** For example *Street water meter*. Tap **Save device**.
 7. **Tap Done.**
 
-<img src={require("./img/fig/app-step-meter.png").default} width="240" alt="Set up the meter." />
-
-*Figure @water-meter-setup: Set up the meter.* 3 = the pulse number. The reading now sits under it. The picture shows the energy meter; the water meter asks for **Litres per pulse** and **Reading now (m³)**.
-
 #### Set up the meter
 
 - **Litres per pulse** is how much water makes the meter send one pulse. Read it on your meter, near the pulse output. It may say *1 pulse = 0.5 L*: then type **0.5**. The app default is **5** litres per pulse. Change it if your meter says otherwise. Use a number above 0, with up to 3 decimals.
 - **Reading now (m³)** is the number on the meter today. Type it so the totals start right. If you leave **0**, the app counts only the water from now on.
-- **Change it later.** From v10.20 you can change the pulse constant after you add the sensor. In the app, open the device and tap **Pulse constant**. On the wall panel, open **Settings › System configuration › Water › Meter pulses**. A change applies to **new readings from now on**. Past readings keep their value.
+- **Change it later.** From v10.20 you can change the litres per pulse after you add the sensor, in the app or on the wall panel (see *Change the litres per pulse later* below). A change applies to **new readings from now on**. Past readings keep their value.
+
+<img src={require("./img/fig/app-step-water-meter.png").default} width="240" alt="Set up the meter." />
+
+*Figure @water-meter-setup: Set up the meter.* 3 = **Litres per pulse**, here the default 5. **Reading now (m³)** sits under it. Then tap **Add to panel**.
+
+#### Change the litres per pulse later
+
+**In the app:**
+
+1. **Open Settings › Devices** and tap the water meter sensor.
+2. **Tap Pulse constant.** The sheet offers the presets **0.5**, **1**, **5** and **10** L per pulse, or you type your own number.
+3. **Save.** The new value applies from now on.
+
+**On the wall panel:**
+
+1. **Open Settings › System configuration › Water** and tap the water meter.
+2. **Read the Meter pulses row.** It says *5 L/pulse · default*, or for example *0.5 L/pulse · set by you* once you have set it. Tap it.
+3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Under **Litres per pulse (L/pulse)** tap **0.5**, **1**, **5** or **10** L/pulse, or choose **Custom** and type your own number.
+4. **Tap Save.** The panel shows *Meter pulses saved*. The sheet says *Applies to new readings from now on. Past readings keep their value.*
+5. **To go back,** tap **Reset to default (5 L)**. The panel shows *Meter pulses back to default*. **Cancel** closes the sheet and changes nothing.
+
+<img src={require("./img/fig/panel-water-pulses-row.png").default} width="320" alt="Meter pulses on the water meter's sheet." />
+
+*Figure @water-pulses-row: The water meter's sheet.* 1 = **Meter pulses**: *5 L/pulse · default*.
+
+<img src={require("./img/fig/panel-water-pulses.png").default} width="320" alt="The Meter pulses sheet." />
+
+*Figure @water-pulses: Meter pulses.* 1 = **Litres per pulse (L/pulse)**. 2 = **Reset to default (5 L)**. 3 = **Save**.
+
+<div class="callout-warning">
+
+**Note:** In this version, keep the water meter at the default 5 L/pulse. A different value changes the panel's figures but not yet the totals in the app. Fixed in the next update.
+
+</div>
 
 #### Check it works
 
@@ -404,6 +434,7 @@ The water meter sensor does not measure water by itself. It counts the pulses of
 | **Your panel has not heard it yet** | Hold **USR** for the full 3 seconds, close to the panel. Check the light flashes. Then tap **Keep waiting**. |
 | *Type a number above 0, with up to 3 decimals.* | Fix **Litres per pulse**. It cannot be empty or 0. |
 | *Type 0 or more, with up to 3 decimals.* | Fix **Reading now (m³)**. |
+| *Type a number from 0.001 to 1000 L, up to 3 decimals* (on the panel) | Fix **Litres per pulse (L/pulse)**. The sheet stays open until the number is in range. |
 | The litres are far too high or too low | **Litres per pulse** does not match your meter. Change the pulse constant (see above). New readings use the new number. |
 | No water counted | Check the sensor sits on the meter's pulse output, and the cover is closed. |
 
@@ -434,15 +465,15 @@ The energy meter sensor watches the blinking light (LED) of your electricity met
 6. **Name it and pick a room.** For example *Switchboard meter*. Tap **Save device**.
 7. **Tap Done.**
 
+#### Set up the meter
+
+- **Pulses per kWh** is how many blinks the LED makes for one kWh. It is printed on the meter, next to the LED, as *imp/kWh* or *pulses/kWh*. If it says *1 imp = 1 Wh*, that is **1000** pulses per kWh. The app default is **1000**. In the app and on the wall panel the presets are 1000, 3200 and 100 imp/kWh, or you type your own whole number from 1 to 10000.
+- **Reading now (kWh)** is the number on the meter today. Type it so the totals start right.
+- **Change it later.** From v10.20 you can change the pulse constant after you add the sensor. In the app, open the device and tap **Pulse constant**. On the wall panel, open **Settings › System configuration › Electrical › Meter pulses**. A change applies to **new readings from now on**. Past readings keep their value.
+
 <img src={require("./img/fig/app-step-meter.png").default} width="240" alt="Set up the meter." />
 
 *Figure @energy-meter-setup: Set up the meter.* 3 = **Pulses per kWh**. The reading now sits under it.
-
-#### Set up the meter
-
-- **Pulses per kWh** is how many blinks the LED makes for one kWh. It is printed on the meter, next to the LED, as *imp/kWh* or *pulses/kWh*. If it says *1 imp = 1 Wh*, that is **1000** pulses per kWh. The app default is **1000**. On the wall panel the presets are 1000, 3200 and 100, or you can type your own number from 1 to 10000.
-- **Reading now (kWh)** is the number on the meter today. Type it so the totals start right.
-- **Change it later.** From v10.20 you can change the pulse constant after you add the sensor. In the app, open the device and tap **Pulse constant**. On the wall panel, open **Settings › System configuration › Electrical › Meter pulses**. A change applies to **new readings from now on**. Past readings keep their value.
 
 #### Check it works
 
@@ -510,7 +541,7 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 ## 8.6 Change or remove a device
 
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
-2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app.
+2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app and still counts in your totals and budget. After you confirm, you return to the Devices list and a message says *"<device name> removed"*. The device is no longer listed.
 
 <img src={require("./img/fig/app-device-settings.png").default} width="240" alt="Device settings." />
 
@@ -769,7 +800,7 @@ Members see the rates but cannot change them (*Only the home owner can change ra
 2. **Tap Set a water budget** or **Set an electricity budget.**
 3. **Choose Money, or Units (L / kWh)**, enter the **Monthly amount** and tap **Save**.
 
-Everyone in the home sees the progress and gets an alert at 80 and 100 percent. A money budget needs a rate (section 10.5). Only the owner can **Change** or **Remove** a budget.
+Everyone in the home sees the progress and gets an alert at 80 and 100 percent. A money budget needs a rate (section 10.5). Only the owner can **Change** or **Remove** a budget. Your budget counts all the water or electricity used this month, including meters you removed later. **At this pace** is your use so far this month divided by the days gone by, times the days in the month.
 
 ## 10.7 Language
 
@@ -779,11 +810,11 @@ The wall panel and the app use English. There is no language setting.
 
 Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless **Close valve on leak** is on (**Settings › System configuration › Water › Leak protection**; it starts off, and never reopens a valve).
 
-1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel too, hold **Hold to close valve** for 1 second (**Hold to close valves** when several valves are to close); a short tap does nothing.
+1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel, **hold Hold to close valve for 1 second** (*Hold for 1 second, so it can't happen by accident*): a tap or an early release sends nothing. Let go once it says closing.
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
-*Figure @leak-panel: A leak on the panel.* 1 = where the leak is. 2 = **Hold to close valve**. 3 = **View water**.
+*Figure @leak-panel: A leak on the panel.* 1 = where the leak is. 2 = **Hold to close valve**: hold it for 1 second. 3 = **View water**.
 
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
