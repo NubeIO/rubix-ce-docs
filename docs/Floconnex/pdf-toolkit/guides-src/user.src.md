@@ -1006,11 +1006,11 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 16.2 Factory reset
 
-A factory reset wipes what this home put on the panel and starts it again from its first-run screens. About 10 minutes to set up again, plus about 3 minutes for each device.
+A factory reset wipes what this home put on the panel and starts it again from its first-run screens. About 10 minutes to set up and link the panel again; your devices come back by themselves within a few minutes after that.
 
 <div class="callout-warning">
 
-**It cannot be undone.** Use it only if support asks you to. Until each device is added again, the panel raises no leak alert.
+**It cannot be undone.** Use it only if support asks you to. Until the panel is linked again and its devices are back, the panel raises no leak alert.
 
 </div>
 
@@ -1039,12 +1039,12 @@ A factory reset wipes what this home put on the panel and starts it again from i
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
 2. **Link it to the home again** with the new code (chapter 6). The reset already removed it from the home, so there is nothing to unlink first.
 3. **Set the radio channel** (chapter 7).
-4. **Add each device again** (section 8.1 and its walkthrough, 8.2 to 8.5). When you add a device again, it joins by itself at its next report; holding the button only makes the join immediate.
+4. **Wait for your devices.** They rejoin by themselves at their next report, within a few minutes. Holding a device's button only makes the join immediate (section 8.1 and its walkthrough, 8.2 to 8.5).
 5. **Check Home** shows every device (section 9.1).
 
 <div class="callout-info tip">
 
-**Devices stop reporting** until you add them again. The channel is erased too. When you add a device again, it joins by itself at its next report; holding the button only makes the join immediate.
+**Devices stay quiet** until the panel is linked again. They then rejoin by themselves at their next report; holding the button only makes the join immediate.
 
 </div>
 
