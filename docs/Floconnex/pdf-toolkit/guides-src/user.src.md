@@ -239,7 +239,7 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 # 8. Add your devices
 
-About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5).
+About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5). Section 8.6 shows each device's own page in the app, and 8.7 how to change or remove a device.
 
 ## 8.1 Add a device
 
@@ -288,7 +288,7 @@ Pick your device:
 
 <div class="callout-warning">
 
-**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 8.6). A device you removed can be added again. The panel answers only devices that were added in the app.
+**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 8.7). A device you removed can be added again. The panel answers only devices that were added in the app.
 
 </div>
 
@@ -304,8 +304,8 @@ These problems can happen with any device. Each walkthrough adds the ones for it
 |---|---|
 | **Your panel has not heard it yet** | Do the device's join step again (see its walkthrough), close to the panel, then **Keep waiting**. Check the battery. |
 | *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
-| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.6). |
-| *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.6), then add it again. |
+| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.7). |
+| *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.7), then add it again. |
 | *This panel already has 12 devices.* | Choose another panel, or remove a device first. |
 | *The scanner is not available on this phone.* | Type the ID instead. |
 | *The panel did not accept this device.* | Check the ID and the device type, then try again. |
@@ -532,7 +532,36 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 | The valve does not answer a command | It saves its battery and checks in about every 15 minutes. After 20 minutes you see **Valve not changed**: check the valve has power and try again (chapter 12). |
 | It stays **Offline** | Wait for its next report (about 15 minutes), then check its power and that it is close enough to the panel. |
 
-## 8.6 Change or remove a device
+## 8.6 Your device's page
+
+Each device has its own page in the app. It shows how the device is doing: whether the panel hears it, its battery and its signal. To open it, tap the device in **Settings › Devices**, or tap it on **Home**. The header shows **‹ Devices** (to go back), then the device name and its kind and room, for example *Water meter · Garage*.
+
+<img src={require("./img/fig/app-device-page.png").default} width="240" alt="A device's page, here a water meter." />
+
+*Figure @device-page: A device's page (a water meter).* 1 = **Connection**. 2 = **Battery**, here with the line *Replace the battery soon*. 3 = **Signal to panel**. 4 = **Last heard**. 5 = **Open Water**, under **Actions**.
+
+The **Status** card has one row for each of these:
+
+| Row | What it means | What to do |
+|---|---|---|
+| **Connection** | **Online** when the panel hears the device. **Offline** when it has not heard it for a while. **Waiting to join**, with *Press its button so it finds the panel.*, when you have just added it. | **Offline:** see *If something goes wrong* in the device's section (8.2 to 8.5). **Waiting to join:** press the device's button, as in its walkthrough. |
+| **Battery** | The battery level in %, or a dash when the device has not reported it yet. At 20 % or less the row adds a line under it. | **Replace the battery soon:** change the battery in the next days. **Replace it now:** a leak sensor or a valve at 10 % or less. Change the battery now, because a dead device no longer protects your home. |
+| **Signal to panel** | How well the panel hears the device: **Good**, **Fair** or **Weak**. The app adds the exact level when it knows it, for example *Good · −62 dBm*. | **Weak:** move the device or the wall panel closer to each other, away from metal and thick walls. |
+| **Last heard** | When the panel last got a report: *just now*, *7 min ago*, *3 h ago* or *2 d ago*. | A device reports about every 2 minutes (a valve, about every 15 minutes). A much older time goes with **Offline**. |
+| **LoRa ID** | The 8-character ID printed on the device label, when the app knows it. The copy button next to it copies the ID. | Use it to find the device, or give it to support if they ask. |
+| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *5 L/pulse · default*), or the imp/kWh of an energy meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
+
+Under **Actions**, the row opens the part of the app that uses the device. Below it, **Device settings** opens the settings of the device itself (name, room, remove: section 8.7).
+
+What differs for each kind of device:
+
+- **Leak sensor:** the action is **Open sensor details**, the sensor's own page. Watch its battery most: at 10 % or less the app says **Replace it now**.
+- **Water meter and energy meter:** the action is **Open Water** or **Open Energy**, and a **Pulse constant** row shows the number the panel counts with.
+- **Water valve:** the action is **Open Water**, where the **Main water valve** card has **Close** and **Open** (chapter 12). Like the leak sensor, it says **Replace it now** at 10 % or less. It reports about every 15 minutes, so **Last heard** can be older than for the other devices.
+
+**Devices keep their status while the wall panel restarts.** When the wall panel restarts, your devices do not turn **Offline**. They keep the status they had until the panel is back and hears them again.
+
+## 8.7 Change or remove a device
 
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
 2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app and still counts in your totals and budget. After you confirm, you return to the Devices list and a message says *"<device name> removed"*. The device is no longer listed.
@@ -545,7 +574,7 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 
 *Figure @room-sheet: Room.* 1 = **No room**. 2 = a room: the tick marks the current one. 3 = **New room**.
 
-## 8.7 Rooms
+## 8.8 Rooms
 
 **Settings › Rooms** lists your rooms (for example Kitchen, Bathroom), each with its colour icon. Tap **Add a room**, or use the pen (rename) and bin (delete) buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
 
