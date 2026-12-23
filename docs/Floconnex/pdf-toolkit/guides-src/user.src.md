@@ -627,7 +627,7 @@ Further down are **Rates**, **Display**, **Time & location**, **Wi-Fi** and **Re
 
 <div class="callout-danger">
 
-**Warning:** Do not use **Factory reset** unless support asks you to. It erases the Wi-Fi and every sensor and valve. Until they are added again, the panel raises no leak alert.
+**Warning:** Do not use **Factory reset** unless support asks you to. It erases the Wi-Fi and every sensor and valve, and it deletes your home in the app for everyone in it (section 16.2). Until you set up a new home and pair the devices again, the panel raises no leak alert.
 
 </div>
 
@@ -1006,11 +1006,11 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 16.2 Factory reset
 
-A factory reset wipes what this home put on the panel and starts it again from its first-run screens. About 10 minutes to set up and link the panel again; your devices come back by themselves within a few minutes after that.
+A factory reset is a hard reset, as before selling the panel or starting over. It wipes the panel and starts it again from its first-run screens, and it **removes the home** in the app, for everyone in it, exactly like **Delete home** (section 16.3). Only the user accounts stay. To use the panel again, set up a new home, link the panel to it and pair each device again: allow about 10 minutes plus a few minutes per device.
 
 <div class="callout-warning">
 
-**It cannot be undone.** Use it only if support asks you to. Until the panel is linked again and its devices are back, the panel raises no leak alert.
+**It cannot be undone.** Use it only if support asks you to. The home's devices, their history, alerts and activity, rates, rooms and everyone's access are deleted. Until the devices are paired again in a new home, the panel raises no leak alert.
 
 </div>
 
@@ -1018,17 +1018,15 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 ![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
 
-*Figure @reset-erased-kept: Erased and stays.* **The panel is removed from your home by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: you get a push, *Panel reset to factory settings*, and Home shows the banner *Your panel was reset · Link panel*. If the panel is offline, the app learns it when the panel is set up on Wi-Fi again. The devices stay in your home's list in the app, with their history. The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* Its **Erased** card lists the PINs and the console password; **Kept** lists the panel's identity and certificates, the installer login and the installed software.
+*Figure @reset-erased-kept: Erased and stays.* **The home is removed by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: everyone in the home gets a push, *Panel reset: home removed*, and the home leaves their list with *<home> was removed: its wall panel was factory reset*. The app then opens your other home, or the Welcome screen with **Set up a new home**. If the panel is offline, the home is removed when the panel is back on Wi-Fi after the reset. A panel that never comes online again cannot tell the app; then delete the home yourself (section 16.3). The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* Its **Erased** card lists the PINs and the console password; **Kept** lists the panel's identity and certificates, the installer login and the installed software.
 
-**A. In the app.** Only the home owner can do this, and the panel must be online. Open **Settings › Devices**, tap the wall panel, then tap **Factory reset panel**. The app lists what is erased (the panel's Wi-Fi, settings, PINs and its link to this home) and what is kept (your devices and their history in the app). Tap **Continue**. To confirm, press and hold **Hold to reset** for 3 seconds; a ring fills, and letting go early cancels. The panel shows *Telling your home…*, restarts, and opens the Welcome screen. The home then shows *Your panel was reset*. Link the panel again to get live usage and control back. Your devices return by themselves within a few minutes. Members see the **Factory reset panel** row greyed out, with the reason: only the owner can reset the panel. If the panel is offline, the row says *The panel is offline. Reset needs it online.*
-
-<!-- TODO(row 450): add a figure of the app's "no panel" screen after a reset, once the operator approves its mockup. -->
+**A. In the app.** Only the home owner can do this, and the panel must be online. Open **Settings › Devices**, tap the wall panel, then tap **Factory reset panel**. The app lists, like **Delete home**, what is erased for everyone (the panel's settings, and the home with its sensors, valves and meters and all their history, alerts and activity, rates, rooms and everyone's access) and what stays (your account and your other homes), then says *This cannot be undone.* To keep a copy of your usage, tap **Export data first**. Tap **Continue**. To confirm, press and hold **Hold to reset** for 3 seconds; a ring fills, and letting go early cancels. The panel shows *Telling your home…*, restarts, and opens the Welcome screen. The home leaves the app for everyone in it. Members see the **Factory reset panel** row greyed out, with the reason: only the owner can reset the panel. If the panel is offline, the row says *The panel is offline. Reset needs it online.*
 
 **B. On the panel.** No app needed.
 
 ![Factory reset on the panel.](img/fig/reset-panel-steps.png)
 
-*Figure @reset-panel-steps: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. Once you confirm, with the panel online it first shows *Telling your home… Keep the panel powered.* (callout 4); then the panel counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the app is told when the panel is on Wi-Fi again.
+*Figure @reset-panel-steps: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. Once you confirm, with the panel online it first shows *Telling your home… Keep the panel powered.* (callout 4); then the panel counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the home is removed when the panel is on Wi-Fi again.
 
 **After the reset: next actions**
 
@@ -1037,14 +1035,14 @@ A factory reset wipes what this home put on the panel and starts it again from i
 *Figure @reset-next-steps: The five next actions, in this order.*
 
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
-2. **Link it to the home again** with the new code (chapter 6). The reset already removed it from the home, so there is nothing to unlink first.
+2. **Set up a new home and link the panel** with the new code (chapter 6: **Set up a new home**, or **Add a home** if you have another home). The reset already removed the old home, so there is nothing to unlink or delete first.
 3. **Set the radio channel** (chapter 7).
-4. **Wait for your devices.** They rejoin by themselves at their next report, within a few minutes. Holding a device's button only makes the join immediate (section 8.1 and its walkthrough, 8.2 to 8.5).
+4. **Pair each device again** (section 8.1 and its walkthrough, 8.2 to 8.5). The reset deleted them with the old home; they do not come back by themselves.
 5. **Check Home** shows every device (section 9.1).
 
 <div class="callout-info tip">
 
-**Devices stay quiet** until the panel is linked again. They then rejoin by themselves at their next report; holding the button only makes the join immediate.
+**Members need a new invitation.** The reset removed everyone's access with the old home. After you set up the new home, invite the household again (chapter 13).
 
 </div>
 
