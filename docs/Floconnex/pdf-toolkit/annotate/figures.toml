@@ -508,12 +508,12 @@ out = "panel-water-pulses.png"
 crop = [302, 38, 722, 562]
 marks = [[672, 277, 1], [331, 497, 2], [692, 497, 3]]
 
-# A device's page (row 446): ST-APP-PROF-070 golden of dev/0.10.21 (water meter, light; before row 443's large header picture), 786 -> 1080 wide, cropped under Open Water.
+# A device's page (row 446): ST-APP-PROF-070 golden of dev/0.10.21 (5e59f209, with row 443's header picture), 786 -> 1080 wide, cropped under Open Water.
 [[figure]]
 src = "app/V20-device-detail-water-meter.png"
 out = "app-device-page.png"
-crop = [0, 0, 1080, 1360]
-marks = [[1037, 484, 1], [1037, 646, 2], [1037, 811, 3], [1037, 959, 4], [1037, 1209, 5]]
+crop = [0, 0, 1080, 1900]
+marks = [[1037, 605, 1], [1037, 1044, 2], [1037, 1206, 3], [1037, 1371, 4], [1037, 1521, 5], [1037, 1768, 6]]
 
 # Water meter setup (Litres per pulse, Reading now m3): ST-APP-LORA-070 golden of dev/0.10.20.
 [[figure]]

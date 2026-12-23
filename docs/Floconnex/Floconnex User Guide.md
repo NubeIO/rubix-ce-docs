@@ -241,6 +241,8 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5). Section 8.6 shows each device's own page in the app, and 8.7 how to change or remove a device.
 
+Some actions that cannot be undone ask you to press and hold the button. A ring fills while you hold; let go before it is full to cancel.
+
 ## 8.1 Add a device
 
 Open **Settings › Devices** and tap **Add a device** (or the **+** at the top). On Home you can also tap the **+** (Figure 65, 4) and choose **Add a device**.
@@ -534,11 +536,11 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 
 ## 8.6 Your device's page
 
-Each device has its own page in the app. It shows how the device is doing: whether the panel hears it, its battery and its signal. To open it, tap the device in **Settings › Devices**, or tap it on **Home**. The header shows **‹ Devices** (to go back), then the device name and its kind and room, for example *Water meter · Garage*.
+Each device has its own page in the app. It shows how the device is doing: whether the panel hears it, its battery and its signal. To open it, tap the device in **Settings › Devices**, or tap it on **Home**. The header shows **‹ Devices** (to go back), then the device name and its kind and room, for example *Water meter · Garage*. The picture at the top shows which kind of device it is.
 
 <img src={require("./img/fig/app-device-page.png").default} width="240" alt="A device's page, here a water meter." />
 
-*Figure 35: A device's page (a water meter).* 1 = **Connection**. 2 = **Battery**, here with the line *Replace the battery soon*. 3 = **Signal to panel**. 4 = **Last heard**. 5 = **Open Water**, under **Actions**.
+*Figure 35: A device's page (a water meter).* 1 = the picture of the device. 2 = **Connection**. 3 = **Battery**, here with the line *Replace the battery soon*. 4 = **Signal to panel**. 5 = **Last heard**. 6 = **Open Water**, under **Actions**.
 
 The **Status** card has one row for each of these:
 
@@ -1018,33 +1020,31 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 *Figure 74: Erased and stays.* **The panel is removed from your home by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: you get a push, *Panel reset to factory settings*, and Home shows the banner *Your panel was reset · Link panel*. If the panel is offline, the app learns it when the panel is set up on Wi-Fi again. The devices stay in your home's list in the app, with their history. The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* Its **Erased** card lists the PINs and the console password; **Kept** lists the panel's identity and certificates, the installer login and the installed software.
 
-**A. In the app** (home owner; the panel must be online). The numbers match the pictures.
+**A. In the app.** Only the home owner can do this, and the panel must be online. Open **Settings › Devices**, tap the wall panel, then tap **Factory reset panel**. The app lists what is erased (the panel's Wi-Fi, settings, PINs and its link to this home) and what is kept (your devices and their history in the app). Tap **Continue**. To confirm, press and hold **Hold to reset** for 3 seconds; a ring fills, and letting go early cancels. The panel shows *Telling your home…*, restarts, and opens the Welcome screen. The home then shows *Your panel was reset*. Link the panel again to get live usage and control back. Your devices return by themselves within a few minutes. Members see the **Factory reset panel** row greyed out, with the reason: only the owner can reset the panel. If the panel is offline, the row says *The panel is offline. Reset needs it online.*
 
-![Factory reset in the app.](img/fig/reset-app-steps.png)
-
-*Figure 75: Factory reset in the app.* 1 = **Settings › Devices › the panel card › Factory reset panel**. 2 = the warning. 3 = type the panel's name, then tap **Reset panel**. 4 = **Panel is resetting**.
+<!-- TODO(row 450): add a figure of the app's "no panel" screen after a reset, once the operator approves its mockup. -->
 
 **B. On the panel.** No app needed.
 
 ![Factory reset on the panel.](img/fig/reset-panel-steps.png)
 
-*Figure 76: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. Once you confirm, with the panel online it first shows *Telling your home… Keep the panel powered.* (callout 4); then the panel counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the app is told when the panel is on Wi-Fi again.
+*Figure 75: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. Once you confirm, with the panel online it first shows *Telling your home… Keep the panel powered.* (callout 4); then the panel counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the app is told when the panel is on Wi-Fi again.
 
 **After the reset: next actions**
 
 ![The five next actions.](img/fig/reset-next-steps.png)
 
-*Figure 77: The five next actions, in this order.*
+*Figure 76: The five next actions, in this order.*
 
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
 2. **Link it to the home again** with the new code (chapter 6). The reset already removed it from the home, so there is nothing to unlink first.
 3. **Set the radio channel** (chapter 7).
-4. **Add each device again** and hold its button (section 8.1 and its walkthrough, 8.2 to 8.5).
+4. **Add each device again** (section 8.1 and its walkthrough, 8.2 to 8.5). When you add a device again, it joins by itself at its next report; holding the button only makes the join immediate.
 5. **Check Home** shows every device (section 9.1).
 
 <div class="callout-info tip">
 
-**Devices stop reporting** until you add them again. The channel is erased too, so a device that heard the old channel needs its button held again.
+**Devices stop reporting** until you add them again. The channel is erased too. When you add a device again, it joins by itself at its next report; holding the button only makes the join immediate.
 
 </div>
 
@@ -1058,11 +1058,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 
 ![A battery is low.](img/fig/panel-battery-low.png)
 
-*Figure 78: Battery low.* 1 = the device and its battery.
+*Figure 77: Battery low.* 1 = the device and its battery.
 
 ![A battery is almost empty.](img/fig/panel-battery-critical.png)
 
-*Figure 79: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
+*Figure 78: Battery almost empty.* 1 = **Battery almost empty** · *Replace it now*.
 
 | Battery | What you see | What to do |
 |---|---|---|
@@ -1118,7 +1118,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
-*Figure 80: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
+*Figure 79: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
 
 | Setting | Panel | App |
 |---|---|---|
