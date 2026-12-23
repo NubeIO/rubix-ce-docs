@@ -239,7 +239,9 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 # 8. Add your devices
 
-About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5).
+About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5). Section 8.6 shows each device's own page in the app, and 8.7 how to change or remove a device.
+
+Some actions that cannot be undone ask you to press and hold the button. A ring fills while you hold; let go before it is full to cancel.
 
 ## 8.1 Add a device
 
@@ -288,7 +290,7 @@ Pick your device:
 
 <div class="callout-warning">
 
-**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 8.6). A device you removed can be added again. The panel answers only devices that were added in the app.
+**Important:** A device that is already in your home cannot be added twice. The app says **Already in your home**, with the device's name, panel and room, and **Open device** or **OK**. To add it again, remove it first (section 8.7). A device you removed can be added again. The panel answers only devices that were added in the app.
 
 </div>
 
@@ -304,8 +306,8 @@ These problems can happen with any device. Each walkthrough adds the ones for it
 |---|---|
 | **Your panel has not heard it yet** | Do the device's join step again (see its walkthrough), close to the panel, then **Keep waiting**. Check the battery. |
 | *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
-| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.6). |
-| *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.6), then add it again. |
+| **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.7). |
+| *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.7), then add it again. |
 | *This panel already has 12 devices.* | Choose another panel, or remove a device first. |
 | *The scanner is not available on this phone.* | Type the ID instead. |
 | *The panel did not accept this device.* | Check the ID and the device type, then try again. |
@@ -532,7 +534,36 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 | The valve does not answer a command | It saves its battery and checks in about every 15 minutes. After 20 minutes you see **Valve not changed**: check the valve has power and try again (chapter 12). |
 | It stays **Offline** | Wait for its next report (about 15 minutes), then check its power and that it is close enough to the panel. |
 
-## 8.6 Change or remove a device
+## 8.6 Your device's page
+
+Each device has its own page in the app. It shows how the device is doing: whether the panel hears it, its battery and its signal. To open it, tap the device in **Settings › Devices**, or tap it on **Home**. The header shows **‹ Devices** (to go back), then the device name and its kind and room, for example *Water meter · Garage*. The picture at the top shows which kind of device it is.
+
+<img src={require("./img/fig/app-device-page.png").default} width="240" alt="A device's page, here a water meter." />
+
+*Figure @device-page: A device's page (a water meter).* 1 = the picture of the device. 2 = **Connection**. 3 = **Battery**, here with the line *Replace the battery soon*. 4 = **Signal to panel**. 5 = **Last heard**. 6 = **Open Water**, under **Actions**.
+
+The **Status** card has one row for each of these:
+
+| Row | What it means | What to do |
+|---|---|---|
+| **Connection** | **Online** when the panel hears the device. **Offline** when it has not heard it for a while. **Waiting to join**, with *Press its button so it finds the panel.*, when you have just added it. | **Offline:** see *If something goes wrong* in the device's section (8.2 to 8.5). **Waiting to join:** press the device's button, as in its walkthrough. |
+| **Battery** | The battery level in %, or a dash when the device has not reported it yet. At 20 % or less the row adds a line under it. | **Replace the battery soon:** change the battery in the next days. **Replace it now:** a leak sensor or a valve at 10 % or less. Change the battery now, because a dead device no longer protects your home. |
+| **Signal to panel** | How well the panel hears the device: **Good**, **Fair** or **Weak**. The app adds the exact level when it knows it, for example *Good · −62 dBm*. | **Weak:** move the device or the wall panel closer to each other, away from metal and thick walls. |
+| **Last heard** | When the panel last got a report: *just now*, *7 min ago*, *3 h ago* or *2 d ago*. | A device reports about every 2 minutes (a valve, about every 15 minutes). A much older time goes with **Offline**. |
+| **LoRa ID** | The 8-character ID printed on the device label, when the app knows it. The copy button next to it copies the ID. | Use it to find the device, or give it to support if they ask. |
+| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *5 L/pulse · default*), or the imp/kWh of an energy meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
+
+Under **Actions**, the row opens the part of the app that uses the device. Below it, **Device settings** opens the settings of the device itself (name, room, remove: section 8.7).
+
+What differs for each kind of device:
+
+- **Leak sensor:** the action is **Open sensor details**, the sensor's own page. Watch its battery most: at 10 % or less the app says **Replace it now**.
+- **Water meter and energy meter:** the action is **Open Water** or **Open Energy**, and a **Pulse constant** row shows the number the panel counts with.
+- **Water valve:** the action is **Open Water**, where the **Main water valve** card has **Close** and **Open** (chapter 12). Like the leak sensor, it says **Replace it now** at 10 % or less. It reports about every 15 minutes, so **Last heard** can be older than for the other devices.
+
+**Devices keep their status while the wall panel restarts.** When the wall panel restarts, your devices do not turn **Offline**. They keep the status they had until the panel is back and hears them again.
+
+## 8.7 Change or remove a device
 
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
 2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app and still counts in your totals and budget. After you confirm, you return to the Devices list and a message says *"<device name> removed"*. The device is no longer listed.
@@ -545,7 +576,7 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 
 *Figure @room-sheet: Room.* 1 = **No room**. 2 = a room: the tick marks the current one. 3 = **New room**.
 
-## 8.7 Rooms
+## 8.8 Rooms
 
 **Settings › Rooms** lists your rooms (for example Kitchen, Bathroom), each with its colour icon. Tap **Add a room**, or use the pen (rename) and bin (delete) buttons next to a room. Each room shows how many devices it holds. Only the owner changes rooms.
 
@@ -596,7 +627,7 @@ Further down are **Rates**, **Display**, **Time & location**, **Wi-Fi** and **Re
 
 <div class="callout-danger">
 
-**Warning:** Do not use **Factory reset** unless support asks you to. It erases the Wi-Fi and every sensor and valve. Until they are added again, the panel raises no leak alert.
+**Warning:** Do not use **Factory reset** unless support asks you to. It erases the Wi-Fi and every sensor and valve, and it deletes your home in the app for everyone in it (section 16.2). Until you set up a new home and pair the devices again, the panel raises no leak alert.
 
 </div>
 
@@ -975,11 +1006,11 @@ To check the network: **Settings › Wi-Fi**. If your Wi-Fi name or password cha
 
 ## 16.2 Factory reset
 
-A factory reset wipes what this home put on the panel and starts it again from its first-run screens. About 10 minutes to set up again, plus about 3 minutes for each device.
+A factory reset is a hard reset, as before selling the panel or starting over. It wipes the panel and starts it again from its first-run screens, and it **removes the home** in the app, for everyone in it, exactly like **Delete home** (section 16.3). Only the user accounts stay. To use the panel again, set up a new home, link the panel to it and pair each device again: allow about 10 minutes plus a few minutes per device.
 
 <div class="callout-warning">
 
-**It cannot be undone.** Use it only if support asks you to. Until each device is added again, the panel raises no leak alert.
+**It cannot be undone.** Use it only if support asks you to. The home's devices, their history, alerts and activity, rates, rooms and everyone's access are deleted. Until the devices are paired again in a new home, the panel raises no leak alert.
 
 </div>
 
@@ -987,35 +1018,31 @@ A factory reset wipes what this home put on the panel and starts it again from i
 
 ![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
 
-*Figure @reset-erased-kept: Erased and stays.* **The panel is removed from your home by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: you get a push, *Panel reset to factory settings*, and Home shows the banner *Your panel was reset · Link panel*. If the panel is offline, the app learns it when the panel is set up on Wi-Fi again. The devices stay in your home's list in the app, with their history. The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* Its **Erased** card lists the PINs and the console password; **Kept** lists the panel's identity and certificates, the installer login and the installed software.
+*Figure @reset-erased-kept: Erased and stays.* **The home is removed by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: everyone in the home gets a push, *Panel reset: home removed*, and the home leaves their list with *<home> was removed: its wall panel was factory reset*. The app then opens your other home, or the Welcome screen with **Set up a new home**. If the panel is offline, the home is removed when the panel is back on Wi-Fi after the reset. A panel that never comes online again cannot tell the app; then delete the home yourself (section 16.3). The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* The **Erased** card lists the home for everyone, its devices and history, rates, schedules, rooms and members' access; **Stays** lists your account and any other homes.
 
-**A. In the app** (home owner; the panel must be online). The numbers match the pictures.
-
-![Factory reset in the app.](img/fig/reset-app-steps.png)
-
-*Figure @reset-app-steps: Factory reset in the app.* 1 = **Settings › Devices › the panel card › Factory reset panel**. 2 = the warning. 3 = type the panel's name, then tap **Reset panel**. 4 = **Panel is resetting**.
+**A. In the app.** Only the home owner can do this, and the panel must be online. Open **Settings › Devices**, tap the wall panel, then tap **Factory reset panel**. The app lists, like **Delete home**, what is erased for everyone (the panel's settings, and the home with its sensors, valves and meters and all their history, alerts and activity, rates, rooms and everyone's access) and what stays (your account and your other homes), then says *This cannot be undone.* To keep a copy of your usage, tap **Export data first**. Tap **Continue**. To confirm, press and hold **Hold to reset** for 3 seconds; a ring fills, and letting go early cancels. The panel shows *Telling your home…*, restarts, and opens the Welcome screen. The home leaves the app for everyone in it. Members see the **Factory reset panel** row greyed out, with the reason: only the owner can reset the panel. If the panel is offline, the row says *The panel is offline. Reset needs it online.*
 
 **B. On the panel.** No app needed.
 
 ![Factory reset on the panel.](img/fig/reset-panel-steps.png)
 
-*Figure @reset-panel-steps: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. Once you confirm, with the panel online it first shows *Telling your home… Keep the panel powered.* (callout 4); then the panel counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the app is told when the panel is on Wi-Fi again.
+*Figure @reset-panel-steps: Factory reset on the panel.* Press and hold **Hold 3 s to reset**. Letting go early cancels. Once you confirm, with the panel online it first shows *Telling your home… Keep the panel powered.* (callout 4); then the panel counts down (*Restarting in 2 s. Keep the panel powered.*) and restarts. PINs and the console password are erased. If the panel is offline, the reset still happens, and the home is removed when the panel is on Wi-Fi again.
 
 **After the reset: next actions**
 
-![The five next actions.](img/fig/reset-next-steps.png)
+![The next actions.](img/fig/reset-next-steps.png)
 
-*Figure @reset-next-steps: The five next actions, in this order.*
+*Figure @reset-next-steps: The main next actions, in this order.*
 
 1. **Set up the panel again** from its first-run screens: Wi-Fi, time zone (chapter 5).
-2. **Link it to the home again** with the new code (chapter 6). The reset already removed it from the home, so there is nothing to unlink first.
+2. **Set up a new home and link the panel** with the new code (chapter 6: **Set up a new home**, or **Add a home** if you have another home). The reset already removed the old home, so there is nothing to unlink or delete first.
 3. **Set the radio channel** (chapter 7).
-4. **Add each device again** and hold its button (section 8.1 and its walkthrough, 8.2 to 8.5).
-5. **Check Home** shows every device (section 9.1).
+4. **Pair each device again** (section 8.1 and its walkthrough, 8.2 to 8.5). The reset deleted them with the old home; they do not come back by themselves.
+5. **Check Home** shows every device (section 9.1), then **invite the household again** (chapter 13).
 
 <div class="callout-info tip">
 
-**Devices stop reporting** until you add them again. The channel is erased too, so a device that heard the old channel needs its button held again.
+**Members need a new invitation.** The reset removed everyone's access with the old home. After you set up the new home, invite the household again (chapter 13).
 
 </div>
 
