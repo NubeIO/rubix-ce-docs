@@ -424,7 +424,7 @@ The sensor only counts pulses. The panel needs to know how much water one pulse 
 
 1. **Open Settings › System configuration › Water** and tap the water meter.
 2. **Read the Meter pulses row.** It says *5 L/pulse · default*, or for example *0.5 L/pulse · set by you* once you have set it. Tap it.
-3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Under **Litres per pulse (L/pulse)** tap **0.5**, **1**, **5** or **10** L/pulse, or choose **Custom** and type your own number.
+3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Pick **0.5**, **1**, **5** or **10** L/pulse from the **Preset** list, or choose **Custom** and type your own number in **Litres per pulse (L/pulse)**.
 4. **Tap Save.** The panel shows *Meter pulses saved*. The sheet says *Applies to new readings from now on. Past readings keep their value.*
 5. **To go back,** tap **Reset to default (5 L)**. The panel shows *Meter pulses back to default*. **Cancel** closes the sheet and changes nothing.
 
@@ -550,7 +550,7 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 #### Check it works
 
 - **In the app:** the valve shows as **Waiting to join** until the panel hears it, then **Online**. The valve checks in about every 15 minutes, so its state (open or closed) can take that long to show. Home then has a **Main water valve** card with **Close** or **Open**.
-- **On the wall panel:** open **Water**. The **Main water valve** card shows **Open** or **Closed**, with **Close valve** or **Open valve**.
+- **On the wall panel:** open **Water**. The **Main water valve** card shows **Open** or **Closed**, with **Close valve** or **Open valve**. Before the valve's first report the valve window says **No position**.
 - **Quick test.** Close the valve from the app or the panel (chapter 12), wait for **Closed**, then open it again. It can take a few minutes; after 5 minutes without an answer you see **Not confirmed** (chapter 12). During a leak, closing in the app is a 1-second hold (chapter 11). Closing cuts your water, so tell the people at home first.
 
 #### If something goes wrong with the valve
@@ -622,7 +622,7 @@ Sections 9.1 to 9.5 are about the wall panel, 9.6 to 9.8 about the app.
 *Figure @home: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Health**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
 
 - **Tap a tile** to open its page. To come back, tap the **Floconnex mark** at the top of the left-hand rail. The rail also takes you straight to Weather, Water, Electrical or Health.
-- **The greeting** and the button that says what the valve does (**Valve open**, **Valve closed**, **Closing…**, **Valve offline**) are at the top of Home.
+- **The greeting** and the button that says what the valve does (**Valve open**, **Valve closed**, **Opening…**, **Closing…**, **Valve offline**, or **Valve --** before the valve has reported) are at the top of Home.
 - **The bar at the bottom** shows the most important thing first:
 
 | The bar says | What it means | What to do |
@@ -635,7 +635,7 @@ Sections 9.1 to 9.5 are about the wall panel, 9.6 to 9.8 about the app.
 - **A silent meter** also makes the Water or Electrical tile say **Not reporting**. **Insights** has one line for each silent device, with the time it was last heard.
 - **Pull down from the top edge** for Quick settings: Wi-Fi, theme, text size, brightness.
 - **After a while without a touch** the panel shows a clock. Touch it to wake it.
-- **At night** the screen goes off while nobody uses it, from 22:00 to 06:00 to begin with. Touch it to light it; a leak lights it by itself. Change the hours, or turn this off, in **Settings › Display › Screen off at night**.
+- **At night** the screen goes off while nobody uses it, from 22:00 to 06:00 to begin with. The first touch lights the clock screen; a second touch opens the panel. While a leak sensor is wet the screen stays lit. To change the hours, or turn this off, open **Settings › More display settings › Screen off at night** (section 10.1).
 
 ## 9.2 Water
 
@@ -653,6 +653,13 @@ To see every water device the panel knows, open **Settings › System configurat
 
 Each row has two lines. Under each name, a coloured dot and word show **Online** (green), **Late** (amber), **Offline** (red) or **Waiting** (grey), then when it last reported. **Online** means it reported recently, **Late** means it has been quiet longer than usual, **Offline** means the panel has not heard it for a long time, and **Waiting** means a new device that has not sent its first message yet.
 
+A meter sensor that reports but cannot count shows an amber word instead of **Online** or **Late**:
+
+| The row says | What it means | What to do |
+|---|---|---|
+| **Wrong sensor type** | The sensor was added as the wrong kind of meter: a water sensor as an electrical meter, or the other way round. | In the app, remove it (section 8.7) and add it again as the right kind. |
+| **No reading** | The sensor is connected but sends no count. | Check the sensor head is fitted firmly on the meter. |
+
 ## 9.3 Settings
 
 1. **On Home, tap Settings** (Figure @home, 4). **Swipe up** on the right-hand column to see more.
@@ -665,7 +672,7 @@ Further down are **Rates**, **Display**, **Time & location**, **Wi-Fi** and **Re
 
 ![Settings, scrolled down.](img/fig/panel-settings-bottom.png)
 
-*Figure @settings-bottom: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Installer access**: not needed for owners.
+*Figure @settings-bottom: Settings, scrolled down.* 1 = **Time & location**. 2 = **Wi-Fi**. 3 = **Factory reset** (read the warning below first).
 
 <div class="callout-danger">
 
@@ -698,7 +705,17 @@ If the panel says *This panel has no support service.*, contact your Floconnex c
 - costs for yesterday, the last 7 days and this month;
 - **Home consumption** hour by hour. Tap a bar to read that hour.
 
+When your rates have a fixed daily charge, the **Costs** title says **including daily supply** (on the **Water** page, **including service charges**), and the **Cost today** tile shows the charge, for example *incl. A$1.12 supply* or *incl. A$1.71 service*.
+
+![The panel's Electrical page.](img/fig/panel-electrical.png)
+
+*Figure @panel-electrical: Electrical on the wall panel.* 1 = the kWh used today. 2 = **Now**, **Cost today** and **Daily average**. 3 = **Top meters**. 4 = **Home consumption**.
+
 **Health** shows your home health score out of 100, separate scores for **Water**, **Electrical** and **Weather** exposure, and up to three reasons why points were taken off (section 9.8).
+
+![The panel's Health page.](img/fig/panel-health.png)
+
+*Figure @panel-health: Health on the wall panel.* 1 = the score. 2 = the parts: **Water**, **Electrical**, **Weather exposure**. 3 = the reasons, with the points each one takes off.
 
 ## 9.6 Home in the app
 
@@ -765,7 +782,7 @@ The unit changes the temperature on the **Weather** tile and page, the forecast 
 
 ![Settings, with Rates and Display.](img/fig/panel-settings-display.png)
 
-*Figure @settings-display: Settings.* 1 = **Temperature** (**°C** or **°F**). 2 = **Theme**. 3 = **Rates**. Swipe up for **Font size**.
+*Figure @settings-display: Settings.* 1 = **Temperature** (**°C** or **°F**). 2 = **Theme**. 3 = **Rates**. 4 = **More display settings**.
 
 <div class="callout-info">
 
@@ -773,21 +790,33 @@ The unit changes the temperature on the **Weather** tile and page, the forecast 
 
 </div>
 
+**Screen off at night.** On the same **Display** card, tap **More display settings**. **Screen off at night** is **On** to begin with, with **Off from** 22:00 and **On again at** 06:00. Tap a row to change it. At night the first touch lights the clock screen and a second touch opens the panel; a wet leak sensor keeps the screen lit.
+
+![More display settings.](img/fig/panel-display-more.png)
+
+*Figure @panel-display-more: More display settings.* 1 = **Screen off at night**. 2 = **Off from**. 3 = **On again at**.
+
 ## 10.2 Set the time zone
 
 Your panel needs the right time zone for its clock, the standby screen and the times on the Weather page. Daylight saving changes by itself: for example a Sydney panel shows **AEST** in winter and **AEDT** in summer, with no action from you. The time itself comes from the network.
 
 1. **On Home, tap Settings and swipe up to Time & location.** **Set time automatically** says *Uses network time*; it is always on.
-2. **Tap Time zone.** The **Time zone** sheet opens with a **Search suburb** field and a keyboard. With the field empty it lists the main cities (27 quick picks), for example *Sydney · Australia*. The city now in force is ticked.
-3. **Type your suburb, or tap a city.** From 3 letters the list shows suburbs (section 10.3). Tap one: the place, the time zone **and** the weather location change together. The **Time & location** card shows the **Location**, for example *Richmond, VIC*, and the zone with its abbreviation, for example *Melbourne (AEDT)*.
+2. **Tap Time zone.** The **Location & time zone** window opens. Its **Current location** card shows your place, the **Time zone**, the **Local time** and **Daylight saving**. While the place is only a city, it asks you to **Set your suburb**.
+3. **Tap Set your suburb** (or **Change suburb**). A search opens with a **Search suburb** field and a keyboard. With the field empty it lists the main cities (quick picks), for example *Sydney, NSW*.
+4. **Type your suburb, or tap a city.** From 3 letters the list shows suburbs (section 10.3). Tap one: the place, the time zone and the weather location change together. The window then says **Location set to** your suburb, and either *Time zone unchanged* or the new time the clock moved to.
+5. **Tap Done.**
 
-![The time zone sheet with the main cities.](img/fig/panel-place-quick-picks.png)
+![The Location & time zone window.](img/fig/panel-place-current.png)
 
-*Figure @place-quick-picks: Time zone sheet, empty field.* 1 = **Search suburb**. 2 = a city (quick pick). 3 = the privacy line.
+*Figure @panel-place-current: Location & time zone.* 1 = **Current location**. 2 = **Set your suburb**.
 
-![Settings after you pick a suburb.](img/fig/panel-place-after-pick.png)
+![The suburb search with the main cities.](img/fig/panel-place-quick-picks.png)
 
-*Figure @place-after-pick: After you pick a suburb.* 1 = **Home › Address** shows *Richmond, VIC*.
+*Figure @place-quick-picks: Change suburb, empty field.* 1 = **Search suburb**. 2 = a city (quick pick). 3 = the privacy line.
+
+![The window after you pick a suburb.](img/fig/panel-place-after-pick.png)
+
+*Figure @place-after-pick: After you pick a suburb.* 1 = **Location set to** your suburb. 2 = **Change suburb**.
 
 ![The time zone on a new panel.](img/fig/panel-setup-zone.png)
 
@@ -808,24 +837,20 @@ The first-run setup asks the same on its **Time zone** step: tap **Confirm** if 
 | What you see | What to do |
 |---|---|
 | The clock shows **--:--** or the date shows **Not set** | The panel has no network time yet. Check its Wi-Fi (section 15); the clock sets itself when it is back. |
-| The clock is an hour out after daylight saving | Check the place under **Time zone**: pick your suburb or the city that follows daylight saving in your area. |
+| The clock is an hour out after daylight saving | Open **Time zone**, tap **Change suburb** and pick your suburb, or the city that follows daylight saving in your area. |
 | **No internet. Pick a city below.** | The panel is offline, so it cannot search. Pick a city from the list and set your suburb later (section 10.3). |
 
 ## 10.3 Set your home's location
 
 The home's place decides where the weather is read and what the Weather page names (for example *Manly, NSW*: suburb, then state).
 
-1. **On Home, tap Settings, then tap Address** in the **Home** card. (**Time & location › Time zone** opens the same search.) The sheet is headed **Location**.
-2. **Type your suburb.** Tap the **Search suburb** field and type 3 or more letters. Each row shows the suburb and state, for example **Richmond, VIC**, with the area underneath (*Yarra, Victoria*) so you can tell suburbs with the same name apart.
-3. **Tap your suburb.** Tap it in the list, for example **Richmond, VIC**. Only the suburb is stored, never a street address. The weather, the Settings row and the app all show it.
+1. **On Home, tap Settings, then tap Address** in the **Home** card. (**Time & location › Time zone** opens the same window.) Then tap **Set your suburb** or **Change suburb**.
+2. **Type your suburb.** Tap the **Search suburb** field and type 3 or more letters. Each row shows the suburb and state, for example **Richmond, VIC**, with the area and time zone underneath, so you can tell suburbs with the same name apart.
+3. **Tap your suburb.** Only the suburb is stored, never a street address. The weather, the Settings row and the app all show it.
 
-![The Location sheet with results for Richmond.](img/fig/panel-place-address.png)
+![The suburb search with results for Richmond.](img/fig/panel-place-address.png)
 
-*Figure @place-address: Location sheet.* 1 = the sheet heading. 2 = **Search suburb**. 3 = a result: suburb and state, area underneath.
-
-![Search results on the Time zone sheet.](img/fig/panel-place-results.png)
-
-*Figure @place-results: Results for Richmond.* 1 = **Search suburb**. 2 = a result row. 3 = the privacy line.
+*Figure @place-address: Change suburb.* 1 = the heading. 2 = **Search suburb**. 3 = a result: suburb and state, area and time zone underneath.
 
 The Weather page now names the place in its header.
 
@@ -833,7 +858,7 @@ The Weather page now names the place in its header.
 
 *Figure @place-weather: Weather page.* 1 = the place, *Richmond, VIC*.
 
-Without internet the list shows the main cities only; pick one and set your suburb later. The panel says **No internet. Pick a city below.** and sends nothing. If nothing matches, it says **No suburb found. Check the spelling.** While you type, the sheet says **Type at least 3 letters**, then **Searching...**. If the weather service is busy it says **The weather service is busy. Retrying...**; if it does not answer, **No answer. Type again to retry.**; if search is not available it says **Search is not available. Pick a city below.** The search is by suburb name; you cannot search by postcode.
+Without internet the list shows the main cities only; pick one and set your suburb later. The panel says **No internet. Pick a city below.** and sends nothing. If nothing matches, it says **No suburb found. Check the spelling.** While you type, the search says **Type at least 3 letters**, then **Searching...**. If the weather service is busy it says **The weather service is busy. Retrying...**; if it does not answer, **No answer. Type again to retry.**; if search is not available it says **Search is not available. Pick a city below.** The search is by suburb name; you cannot search by postcode.
 
 ![No suburb found.](img/fig/panel-place-no-hits.png)
 
@@ -936,7 +961,7 @@ The wall panel and the app use English. There is no language setting.
 
 Within about a minute of a sensor getting wet, the panel shows where the leak is and every phone in your household gets an alert. The valve does not close by itself unless **Close valve on leak** is on (**Settings › System configuration › Water › Leak protection**; it starts off, and never reopens a valve).
 
-1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel, **hold Hold to close valve for 1 second** (*Hold for 1 second, so it can't happen by accident*): a tap or an early release sends nothing. Let go once it says closing.
+1. **Close the valve.** In the app, **hold Hold to close water valve for 1 second**: every close during a leak is a hold, so it cannot happen by accident, on the alert screen and in the popup. On the panel, **hold Hold to close valve for 1 second** (*Hold for 1 second, so it can't happen by accident*): a tap or an early release sends nothing. Let go once it says closing. The message then reads **Closing the main valve...**, and after 2 minutes **Still closing the main valve...**. If the valve has not confirmed after 5 minutes it says *The main valve did not confirm. Try again, or close it by hand.*
 
 ![A leak on the panel.](img/fig/panel-leak.png)
 
@@ -945,6 +970,14 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 <img src={require("./img/fig/app-leak.png").default} width="240" alt="A leak in the app." />
 
 *Figure @leak-app: A leak in the app.* 1 = **Hold to close water valve**. 2 = **Call** an emergency number: the button appears only when your provider has set one. 3 = **It's a false alarm**.
+
+**When Close valve on leak is on,** the panel closes the valve itself and the leak screen has one line for each valve:
+
+| The line says | What to do |
+|---|---|
+| **Closing · usually about 40 s**, then **Still closing · not confirmed yet** | Wait. |
+| **Closed at** 8:17 pm (the time it closed) | Check the area. |
+| **Not confirmed · Try again**, **Couldn't close · Try again** or **Not reporting · Try again** | Tap **Try again**. If water still runs, turn it off at the stopcock. If the line says **Close it by hand**, do that. |
 
 2. **Go to the room shown and look for the water:** the floor, a pipe, the washing machine hose, the hot water system.
 3. **A real leak:** keep the water off, call a plumber, move valuables away and take photos for your insurer.
@@ -983,7 +1016,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 *Figure @valve-confirm: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
-3. **Tap Close valve.** The card shows **Closing…** until the valve answers. See *While you wait* in section 12.2. You can leave the page meanwhile.
+3. **Tap Close valve.** The card shows **Closing…** until the valve answers, usually in about 40 seconds. See *While you wait* in section 12.2. You can leave the page meanwhile.
 
 ![The valve is closing.](img/fig/panel-valve-closing.png)
 
@@ -1017,11 +1050,14 @@ To open it again, tap **Open valve** and confirm.
 
 | Time after you tap | You see | What happens |
 |---|---|---|
-| At once | **Closing…** or **Opening…** | The panel is sending your command to the valve. |
-| After 2 minutes | **Still closing…** or **Still opening…** | No answer yet. For a close, the panel tries the valve once more by itself. |
+| At once | **Closing…** or **Opening…** | The command is on its way. The valve usually answers in about 40 seconds. |
+| After 2 minutes | **Still closing…** or **Still opening…** | Not confirmed yet. The panel is still waiting. |
 | After 5 minutes | **Not confirmed**, with **Try again** | The valve did not answer. It may or may not have moved. |
 
-When the valve reports, you see its real position at once. A close that was not confirmed can still reach the valve later. An open is never sent again by itself: tap **Try again**.
+The panel's valve window also shows the last position the valve reported, **Last known: open** or **Last known: closed**. When the valve reports again, you see its real position.
+
+- **After a close that was not confirmed,** the panel closes the valve when it next reports (*It closes when the valve next reports*). You can also tap **Try again**.
+- **After an open that was not confirmed,** the open is not sent again later. Check the valve's state, then tap **Try again**.
 
 <div class="callout-warning">
 
@@ -1225,12 +1261,12 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 ![Where each setting is on the wall panel.](img/fig/settings-map-user.png)
 
-*Figure @settings-map: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units, time zone and location are in **Display** and **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
+*Figure @settings-map: Settings map.* On **Home**, tap the gear to open **Settings**. The first screen holds the cards on top; swipe up for the rest. Your units are in **Display**; your time zone and location are in **Time & location**. The currency, rates and budgets are set in the app: **Settings › Rates & billing** and **Settings › Monthly budget**.
 
 | Setting | Panel | App |
 |---|---|---|
 | Temperature unit | **Settings › Display › Temperature** | Follows the panel: **Settings › Units** (read-only) |
-| Time zone | **Settings › Time & location › Time zone** (search a suburb or pick a city), **Date & time** | Not set in the app |
+| Time zone | **Settings › Time & location › Time zone** › **Change suburb** (search a suburb or pick a city), **Date & time** | Not set in the app |
 | Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *Set on your wall panel*) |
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
 | Electrical and water rates, fixed charges, billing cycle | **Settings › Rates** (rates and billing cycle, read-only when linked) | **Settings › Rates & billing** (owner) |
@@ -1240,7 +1276,7 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Installer contact, service visit | none | **Settings › Devices › Help & service** |
 | Rooms | none | **Settings › Rooms** (owner) |
 | Close valve on leak | **Settings › System configuration › Water › Leak protection** | none |
-| Screen off at night | **Settings › Display › Screen off at night** | none |
+| Screen off at night | **Settings › More display settings › Screen off at night** | none |
 | Theme, text size | **Settings › Display** | **Settings › Appearance** |
 | Notifications | **Settings › Notifications** | **Settings › Notifications** (each person) |
 | Wi-Fi | **Settings › Wi-Fi** | none |

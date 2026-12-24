@@ -38,7 +38,7 @@ FIRST = {
         ("System configuration", "your devices and their batteries", None),
         ("Home", "› About this panel › Check for updates", None),
         ("Rates", "from your home; set in the app", None),
-        ("Display", "› Temperature, Theme, Font size", None),
+        ("Display", "› Temperature, Theme, Font size, More display settings", None),
     ],
 }
 SECOND = {
@@ -119,8 +119,8 @@ def main():
     h2 = 86 + 92 * len(second) + 18
     H = 80 + h1 + 60 + h2 + 80
     thumb_w, gap = 400, 210
-    home = thumb(img_dir / "orig" / "lcd" / "P07-home-sample.png", thumb_w)
-    sett = thumb(img_dir / "orig" / "lcd" / "P08-settings-linked-sample.png", thumb_w)
+    home = thumb(img_dir / "orig" / "lcd" / "sim-home.png", thumb_w)
+    sett = thumb(img_dir / "orig" / "lcd" / "sim-settings-top.png", thumb_w)
     hx = 60
     sx = hx + home.width + gap
     bx = sx + sett.width + 70           # the vertical branch line
