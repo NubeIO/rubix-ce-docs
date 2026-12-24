@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Floconnex User Guide
 
-Floconnex watches your home's water and energy and tells you at once when water escapes. This guide shows you how to set up your home in the Floconnex app, add your sensors and valve, choose your units, time zone and currency, and use your kit every day. The numbers on each picture match the numbers in the steps.
+Floconnex watches your home's water and electricity and tells you at once when water escapes. This guide shows you how to set up your home in the Floconnex app, add your sensors and valve, choose your units, time zone and currency, and use your kit every day. The numbers on each picture match the numbers in the steps.
 
 You need one app: **Floconnex**. Its own screens call it **Floconnex Home**. You, the home owner, do everything in it: link the wall panel, set its radio channel and add your devices.
 
@@ -20,7 +20,7 @@ Your wall panel arrives set up by Floconnex (Nube iO): the panel software, its c
 4. **Link** the panel with its 6-digit code.
 5. **Set** the radio channel and **add** your sensors and valve.
 6. **Choose** your units, time zone and currency.
-7. **Use** your kit: alerts, the valve, your water and energy.
+7. **Use** your kit: alerts, the valve, your water and electricity.
 
 </div>
 
@@ -30,7 +30,7 @@ Your wall panel arrives set up by Floconnex (Nube iO): the panel software, its c
 |---|---|
 | **Wall panel** | Hears every sensor, spots a leak, shows the alert and controls the valve. |
 | **Leak sensors** | Tell the panel when they get wet. |
-| **Water meter sensor** and **energy meter sensor** | Measure the water and energy you use. |
+| **Water meter sensor** and **electrical meter sensor** | Measure the water and electricity you use. |
 | **Main water valve** | Closes the water supply when you, or the panel, tell it to. |
 | **Floconnex app** | Alerts you anywhere and lets you close or open the valve. |
 
@@ -43,6 +43,12 @@ Your wall panel arrives set up by Floconnex (Nube iO): the panel software, its c
 # 2. Install the Floconnex app
 
 1. **Install Floconnex** from Google Play or the App Store: search for *Floconnex*.
+
+<div class="callout-info">
+
+**Note for iPhone:** this guide shows the Android app. The iPhone app does not have the newest changes yet, so some of its screens and names are different (for example *Energy* where this guide says *Electrical*).
+
+</div>
 
 # 3. Create your account
 
@@ -239,17 +245,17 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 # 8. Add your devices
 
-About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the energy meter sensor (8.4) and the main water valve (8.5). Section 8.6 shows each device's own page in the app, and 8.7 how to change or remove a device.
+About 3 minutes for each device. Stand near the wall panel, with the device in your hand. Only the home owner can add devices, and each panel holds up to 12. Section 8.1 is the short overview. Then each device has its own walkthrough, from the box to a working device: the water leak sensor (8.2), the water meter sensor (8.3), the electrical meter sensor (8.4) and the main water valve (8.5). Section 8.6 shows each device's own page in the app, and 8.7 how to change or remove a device.
 
 Some actions that cannot be undone ask you to press and hold the button. A ring fills while you hold; let go before it is full to cancel.
 
 ## 8.1 Add a device
 
-Open **Settings › Devices** and tap **Add a device** (or the **+** at the top). On Home you can also tap the **+** (Figure @app-home, 4) and choose **Add a device**.
+Open **Settings › Devices** and tap **Add a device**, or the square **+** beside the title.
 
 <img src={require("./img/fig/app-devices-hub.png").default} width="240" alt="Settings, Devices: the panel with its devices and the Add a device button." />
 
-*Figure @devices-hub: Settings › Devices.* 1 = your panel: its radio channel (here *CH3 · 919.8 MHz*) and how many of its 12 places are used. 2 = **Add a device**. 3 = **+**, the same thing at the top. Only the home owner sees these: a member reads *Only the home owner can add devices.* Settings has no **Add a device** row any more.
+*Figure @devices-hub: Settings › Devices.* 1 = your panel: its radio channel (here *CH3 · 919.8 MHz*) and how many of its 12 places are used. 2 = **Add a device**. 3 = **+**, the same thing. Only the home owner sees these: a member reads *Only the home owner can add devices.* The Floconnex mark in the top corner takes you back to Home.
 
 <div class="callout-info tip">
 
@@ -259,19 +265,18 @@ Open **Settings › Devices** and tap **Add a device** (or the **+** at the top)
 
 Each device has a label with a QR code and its 8-character ID under it, like `A1C0B2D3`. The ID has **C0** as the 3rd and 4th characters. After you add a device, it reports by itself and you never need to open it.
 
-The app takes you through the same steps for every device. The picture below shows them for a water leak sensor. A meter has one more step (the meter setup, step 3).
+The app takes you through the same steps for every device. A meter has two more screens (the meter setup).
 
-![Add a device in seven steps.](img/fig/add-steps.png)
+![The steps to add a device.](img/fig/add-steps.png)
 
-*Figure @add-steps: Add a device in seven steps.* Step 4 is the leak sensor; the valve and the meters have their own join screens (sections 8.2 to 8.5).
+*Figure @add-steps: Add a device.* 1 to 4 are for every device (the join screen shown is the leak sensor's). 5 and 6 are for meters only. 7 = the end.
 
-1. **Choose the device type.** Tap the picture of your device.
-2. **Give its ID.** Scan the QR code, type the ID, or tap **No label? Find it by its button**.
-3. **Meters only: set up the meter.**
-4. **Join.** The app listens on your channel for about 3 minutes while you do the one thing the device needs.
-5. **Your panel heard it.** This card is the only tick.
-6. **Name it and pick a room.**
-7. **Done.**
+1. **Choose the type and give its ID.** Tap the picture of your device. Then tap **Scan the device label** and scan the QR code, or type the ID under **ID on the label**. Tap **Continue**.
+2. **Join.** The app listens on your channel for about 3 minutes while you do the one thing the device needs.
+3. **Your panel heard it.** This card is the only tick.
+4. **Name it and pick a room.** Under **Which room is it in?** pick a room, then tap **Save device**. Alerts and your device list show the room, so you know where to look. No room? Tap **Save without a room**.
+5. **Meters only: set up the meter.** Enter the reading and the rate, check the **Summary** and tap **Submit** (sections 8.3 and 8.4).
+6. **Done.**
 
 **No label? Find it by its button.** Tap the quiet line **No label? Find it by its button**, then press the device's button. When the panel hears it, tap **This is the one**.
 
@@ -285,8 +290,8 @@ Pick your device:
 |---|---|---|---|
 | **Water leak sensor** (8.2) | Flat on the floor, where water would collect. | Turn it over, hold **SET** for 3 s. | About every 2 minutes, and at once when it gets wet or dry. |
 | **Water meter sensor** (8.3) | On the water meter's pulse output. It counts the meter's pulses. | Open the cover, hold **USR** for 3 s. | About every 2 minutes. |
-| **Energy meter sensor** (8.4) | Over the blinking light (LED) of the electricity meter. | Open the cover, hold **USR** for 3 s. | About every 2 minutes. |
-| **Main water valve** (8.5) | On the main water pipe. A licensed plumber fits it. | New valve: wait about a minute. Valve used on a panel before: set it to OFF, hold **OFF** 1 s, twice. | About every 15 minutes. A command waits for its next report. |
+| **Electrical meter sensor** (8.4) | Over the blinking light (LED) of the electricity meter. | Open the cover, hold **USR** for 3 s. | About every 2 minutes. |
+| **Main water valve** (8.5) | On the main water pipe. A licensed plumber fits it. | New valve: wait about a minute. Valve used on a panel before: set it to OFF, hold **OFF** 1 s, twice. | About every 15 minutes. A command usually takes less (chapter 12). |
 
 <div class="callout-warning">
 
@@ -331,16 +336,16 @@ The leak sensor is a small disc. It sends a message at once when its probes touc
 
 #### Add it in the app
 
-1. **Tap Add a device** (section 8.1) and choose **Water leak sensor**. Tap **Continue**.
-2. **Give its ID.** Tap **Scan the device label** and scan the QR code. Or type the 8 characters under **ID on the label**. No label? Tap **No label? Find it by its button**, hold **SET** as in step 3, and tap **This is the one**.
+1. **Tap Add a device** (section 8.1) and choose **Water leak sensor**.
+2. **Give its ID** on the same screen. Tap **Scan the device label** and scan the QR code. Or type the 8 characters under **ID on the label**. Then tap **Continue**. No label? Tap **No label? Find it by its button**, hold **SET** as in step 3, and tap **This is the one**.
 3. **Join the channel.** The app says **Connect the water leak sensor** and **Listening on CH…** (your channel) for about 3 minutes. Turn the sensor over. Hold **SET**, the round button in the middle of the base, for **3 seconds** (not a short press). The blue light blinks when it sends. Then wait: the sensor searches the channels by itself and joins your panel.
 4. **Wait for the tick.** The card **Your panel heard it** says *Water leak sensor is on your panel now.* The tick is on this card only.
-5. **Name it and pick a room.** Type a name that says where it is, like *Laundry leak sensor*. The panel shows 24 characters, so the app stops there. Pick one room, **No room**, or **New room**. Tap **Save device**.
+5. **Name it and pick a room.** Type a name that says where it is, like *Laundry leak sensor*. The panel shows 24 characters, so the app stops there. Pick one room or **New room** and tap **Save device**, or tap **Save without a room**.
 6. **Tap Done.** The app says *… is in your home*. Tap **Add another device** to add the next one.
 
 <img src={require("./img/fig/app-step-join.png").default} width="240" alt="Connect the water leak sensor." />
 
-*Figure @leak-join: Connect the water leak sensor.* 4 = **Listening on CH…**: hold **SET** for 3 seconds now.
+*Figure @leak-join: Connect the water leak sensor.* 2 = **Listening on CH…**: hold **SET** for 3 seconds now.
 
 #### Check it works
 
@@ -375,31 +380,45 @@ The water meter sensor does not measure water by itself. It counts the pulses of
 
 #### Add it in the app
 
-1. **Tap Add a device** (section 8.1) and choose **Water meter sensor**. Tap **Continue**.
-2. **Give its ID.** Scan the QR code, or type the ID under **ID on the label**. No label? Tap **No label? Find it by its button**, hold **USR** as in step 4, and tap **This is the one**.
-3. **Set up the meter.** The app says *The sensor only counts pulses. Check these two numbers against your meter.* Fill in **Litres per pulse** and **Reading now (m³)** (see *Set up the meter* below), then tap **Add to panel**.
-4. **Join the channel.** The app says **Connect the water meter sensor** and **Listening on CH…** for about 3 minutes. Open the cover (undo the 4 screws). Hold **USR**, next to the light on the board, for **3 seconds**. The light flashes each time it sends. Close the cover once it is added.
-5. **Wait for the tick.** The card **Your panel heard it** says the sensor is on your panel now.
-6. **Name it and pick a room.** For example *Street water meter*. Tap **Save device**.
-7. **Tap Done.**
+1. **Tap Add a device** (section 8.1) and choose **Water meter sensor**.
+2. **Give its ID.** Scan the QR code, or type the ID under **ID on the label**, then tap **Continue**. No label? Tap **No label? Find it by its button**, hold **USR** as in step 3, and tap **This is the one**.
+3. **Join the channel.** The app says **Connect the water meter sensor** and **Listening on CH…** for about 3 minutes. Open the cover (undo the 4 screws). Hold **USR**, next to the light on the board, for **3 seconds**. The light flashes each time it sends. Close the cover once it is added.
+4. **Wait for the tick.** The card **Your panel heard it** says the sensor is on your panel now.
+5. **Name it and pick a room.** For example *Street water meter*. Tap **Save device**.
+6. **Set up the meter.** Enter the reading and the rate (see *Set up the meter* below), tap **Next**, check the **Summary** and tap **Submit**.
+7. **Tap Done**, or **Set up another meter**.
 
 #### Set up the meter
 
-- **Litres per pulse** is how much water makes the meter send one pulse. Read it on your meter, near the pulse output. It may say *1 pulse = 0.5 L*: then type **0.5**. The app default is **5** litres per pulse. Change it if your meter says otherwise. Use a number above 0, with up to 3 decimals.
-- **Reading now (m³)** is the number on the meter today. Type it so the totals start right. If you leave **0**, the app counts only the water from now on.
-- **Change it later.** From v10.20 you can change the litres per pulse after you add the sensor, in the app or on the wall panel (see *Change the litres per pulse later* below). A change applies to **new readings from now on**. Past readings keep their value.
+The sensor only counts pulses. The panel needs to know how much water one pulse means.
 
-<img src={require("./img/fig/app-step-water-meter.png").default} width="240" alt="Set up the meter." />
+- **Meter reading** is the number on your water meter today. Choose **L** or **kL** first (1 kL is 1,000 litres, the same as one m³ on the meter). If you leave **0**, the app counts only the water from now on.
+- **Pulse output rate** is how much water makes the meter send one pulse. Read it on your meter, near the pulse output: *1 pulse = 0.5 L* means **0.5**. A new meter starts at **0.5** L/pulse. Tap **1**, **5**, **10** or **100** if your meter says so, or **Other** and type your own number.
+- **Reading date** is the day of your reading, today unless you change it with **Set date**. Totals, costs and fixed charges count from this day. It cannot be in the future or more than 5 years back.
 
-*Figure @water-meter-setup: Set up the meter.* 3 = **Litres per pulse**, here the default 5. **Reading now (m³)** sits under it. Then tap **Add to panel**.
+<img src={require("./img/fig/app-step-water-meter.png").default} width="240" alt="The water meter setup." />
+
+*Figure @water-meter-setup: Water meter setup.* 1 = **Meter reading**, in **L** or **kL**. 2 = **Pulse output rate**. 3 = **Next**. The **Reading date** sits under the rates.
+
+<img src={require("./img/fig/app-meter-summary.png").default} width="240" alt="The meter setup summary." />
+
+*Figure @meter-summary: Summary.* 1 = what you entered. 2 = **Submit**.
+
+<div class="callout-warning">
+
+**Important:** The meter is already added when the setup screens appear. If you leave before **Submit**, it counts with 0.5 L per pulse and no reading. Open the meter in **Settings › Devices** to set them.
+
+</div>
+
+**Later:** open the water meter sensor in **Settings › Devices**. Below its status you find **Meter reading**, **Start date** (*From the first reading* until you set one) and **Rates and charges**. Only the home owner can change them.
 
 #### Change the litres per pulse later
 
 **In the app:**
 
 1. **Open Settings › Devices** and tap the water meter sensor.
-2. **Tap Pulse constant.** The sheet offers the presets **0.5**, **1**, **5** and **10** L per pulse, or you type your own number.
-3. **Save.** The new value applies from now on.
+2. **Tap Pulse constant.** The sheet offers **0.5**, **1**, **5**, **10** and **100** L per pulse, or **Other** to type your own number.
+3. **Tap Save.** If the meter has no usage yet, the new value applies from now on. If it has, the app asks whether the old value was **wrong from the start**: tap **Correct past usage** to recalculate past usage, costs and budgets, or **Apply from now on** to keep the past as it is. Then tap **Apply**. You can **Undo** this for 7 days, from **Activity**.
 
 **On the wall panel:**
 
@@ -421,22 +440,22 @@ The water meter sensor does not measure water by itself. It counts the pulses of
 
 - **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the water figures on Home and the Water page rise as water passes the meter.
 - **On the wall panel:** **Water** shows the water used today. In **Settings › System configuration › Water › All water devices** the sensor shows **Online**.
-- **Quick test.** Run a tap for a minute. Within a few minutes the litres used go up. If they do not, check **Litres per pulse** against your meter.
+- **Quick test.** Run a tap for a minute. Within a few minutes the litres used go up. If they do not, check the **pulse constant** against your meter.
 
 #### If something goes wrong with the water meter sensor
 
 | What you see | What to do |
 |---|---|
 | **Your panel has not heard it yet** | Hold **USR** for the full 3 seconds, close to the panel. Check the light flashes. Then tap **Keep waiting**. |
-| *Type a number above 0, with up to 3 decimals.* | Fix **Litres per pulse**. It cannot be empty or 0. |
-| *Type 0 or more, with up to 3 decimals.* | Fix **Reading now (m³)**. |
+| *Use a number from 0.001 to 1000, up to 3 decimals.* | Fix the **Pulse output rate** you typed under **Other**. |
+| *Use a number from 0 to …, up to 3 decimals.* | Fix the **Meter reading**, or pick the right unit (**L** or **kL**). |
 | *Type a number from 0.001 to 1000 L, up to 3 decimals* (on the panel) | Fix **Litres per pulse (L/pulse)**. The sheet stays open until the number is in range. |
-| The litres are far too high or too low | **Litres per pulse** does not match your meter. Change the pulse constant (see above). New readings use the new number. |
+| The litres are far too high or too low | The pulse constant does not match your meter. Change the pulse constant (see above). New readings use the new number. |
 | No water counted | Check the sensor sits on the meter's pulse output, and the cover is closed. |
 
-## 8.4 Energy meter sensor
+## 8.4 Electrical meter sensor
 
-The energy meter sensor watches the blinking light (LED) of your electricity meter. Each blink is a small amount of energy. The panel counts the blinks and shows kWh and power.
+The electrical meter sensor watches the blinking light (LED) of your electricity meter. Each blink is a small amount of electricity. The panel counts the blinks and shows kWh and power.
 
 #### What you need
 
@@ -447,44 +466,52 @@ The energy meter sensor watches the blinking light (LED) of your electricity met
 
 **Where it goes.** Put the sensor over the blinking LED of the electricity meter, lined up with it. Keep it out of daylight.
 
-![Energy meter sensor: open the cover, hold USR 3 seconds.](img/fig/device-card-energy.png)
+![Electrical meter sensor: open the cover, hold USR 3 seconds.](img/fig/device-card-energy.png)
 
-*Figure @card-energy: Energy meter sensor.* 1 = **USR**, the same button under the cover. The sensor sits over the blinking light (LED) of the electricity meter.
+*Figure @card-energy: Electrical meter sensor.* 1 = **USR**, the same button under the cover. The sensor sits over the blinking light (LED) of the electricity meter.
 
 #### Add it in the app
 
-1. **Tap Add a device** (section 8.1) and choose **Energy meter sensor**. Tap **Continue**.
-2. **Give its ID.** Scan the QR code, or type the ID. No label? Tap **No label? Find it by its button**, hold **USR** as in step 4, and tap **This is the one**.
-3. **Set up the meter.** Fill in **Pulses per kWh** and **Reading now (kWh)** (see *Set up the meter* below), then tap **Add to panel**.
-4. **Join the channel.** The app says **Connect the energy meter sensor** and **Listening on CH…** for about 3 minutes. Open the cover (undo the 4 screws). Hold **USR** for **3 seconds**. The light flashes each time it sends. Close the cover once it is added.
-5. **Wait for the tick.** The card **Your panel heard it** says the sensor is on your panel now.
-6. **Name it and pick a room.** For example *Switchboard meter*. Tap **Save device**.
-7. **Tap Done.**
+1. **Tap Add a device** (section 8.1) and choose **Electrical meter sensor**.
+2. **Give its ID.** Scan the QR code, or type the ID, then tap **Continue**. No label? Tap **No label? Find it by its button**, hold **USR** as in step 3, and tap **This is the one**.
+3. **Join the channel.** The app says **Connect the electrical meter sensor** and **Listening on CH…** for about 3 minutes. Open the cover (undo the 4 screws). Hold **USR** for **3 seconds**. The light flashes each time it sends. Close the cover once it is added.
+4. **Wait for the tick.** The card **Your panel heard it** says the sensor is on your panel now.
+5. **Name it and pick a room.** For example *Switchboard meter*. Tap **Save device**.
+6. **Set up the meter.** Enter the reading and the rate (see *Set up the meter* below), tap **Next**, check the **Summary** and tap **Submit**.
+7. **Tap Done**, or **Set up another meter**.
 
 #### Set up the meter
 
-- **Pulses per kWh** is how many blinks the LED makes for one kWh. It is printed on the meter, next to the LED, as *imp/kWh* or *pulses/kWh*. If it says *1 imp = 1 Wh*, that is **1000** pulses per kWh. The app default is **1000**. In the app and on the wall panel the presets are 1000, 3200 and 100 imp/kWh, or you type your own whole number from 1 to 10000.
-- **Reading now (kWh)** is the number on the meter today. Type it so the totals start right.
-- **Change it later.** From v10.20 you can change the pulse constant after you add the sensor. In the app, open the device and tap **Pulse constant**. On the wall panel, open **Settings › System configuration › Electrical › Meter pulses**. A change applies to **new readings from now on**. Past readings keep their value.
+- **Meter reading** is the number on your electricity meter today, in **Wh**, **kWh** or **MWh**. If you leave **0**, the app counts only from now on.
+- **Pulse output rate** is how many blinks the LED makes for one kWh. It is printed on the meter, next to the LED, as *imp/kWh* or *pulses/kWh*. A new meter starts at **1000**. Tap **200**, **3200** or **5000** if your meter says so, **1 Wh/imp** if it says *1 imp = 1 Wh*, or **Other** and type a whole number from 1 to 10000.
+- **Reading date** works as for a water meter (section 8.3): totals, costs and fixed charges count from this day.
 
-<img src={require("./img/fig/app-step-meter.png").default} width="240" alt="Set up the meter." />
+<img src={require("./img/fig/app-step-meter.png").default} width="240" alt="The electrical meter setup." />
 
-*Figure @energy-meter-setup: Set up the meter.* 3 = **Pulses per kWh**. The reading now sits under it.
+*Figure @energy-meter-setup: Electrical meter setup.* 1 = **Meter reading**. 2 = **Pulse output rate**. 3 = **Reading date**.
+
+<div class="callout-warning">
+
+**Important:** If you leave before **Submit**, the meter stays added with 1000 imp/kWh and no reading. Open it in **Settings › Devices** to set them.
+
+</div>
+
+**Later:** open the sensor in **Settings › Devices** for **Meter reading**, **Start date**, **Rates and charges** and **Pulse constant**. On the wall panel, the pulse constant is under **Settings › System configuration › Electrical › Meter pulses**. A new value applies from now on; in the app you can also correct past usage (section 8.3).
 
 #### Check it works
 
-- **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the energy figures on Home and the energy page start to rise.
-- **On the wall panel:** the **Electrical** tile shows your power and energy. In **Settings › System configuration** the sensor shows as a device.
+- **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the figures on Home and the Electrical page start to rise.
+- **On the wall panel:** the **Electrical** tile shows your power and use. In **Settings › System configuration** the sensor shows as a device.
 - **Quick test.** Switch on a kettle. The LED blinks faster and the power goes up. Switch it off and the power falls back.
 
-#### If something goes wrong with the energy meter sensor
+#### If something goes wrong with the electrical meter sensor
 
 | What you see | What to do |
 |---|---|
 | **Your panel has not heard it yet** | Hold **USR** for the full 3 seconds, close to the panel. Check the light flashes. Then tap **Keep waiting**. |
-| *Type a number above 0, with up to 3 decimals.* | Fix **Pulses per kWh**. It cannot be empty or 0. |
-| *Type 0 or more, with up to 3 decimals.* | Fix **Reading now (kWh)**. |
-| The kWh look wrong | **Pulses per kWh** does not match your meter. Change the pulse constant (see above). New readings use the new number. |
+| *Use a whole number from 1 to 10000.* | Fix the **Pulse output rate** you typed under **Other**. |
+| *Use a number from 0 to …, up to 3 decimals.* | Fix the **Meter reading**, or pick the right unit. |
+| The kWh look wrong | The pulse constant does not match your meter. Change the pulse constant (see above). New readings use the new number. |
 | No blinks counted | Move the sensor so it sits exactly over the LED, out of daylight. |
 
 ## 8.5 Main water valve
@@ -507,8 +534,8 @@ The main water valve closes your water supply. The panel and the app can close a
 
 Is the valve new, or was it used on a panel before? The app has two tabs: **New valve** and **Used before**.
 
-1. **Tap Add a device** (section 8.1) and choose **Water valve**. Tap **Continue**.
-2. **Give its ID.** Scan the QR code, or type the ID. No label? Tap **No label? Find it by its button**: a new valve just wakes up by itself (see step 3), then tap **This is the one**.
+1. **Tap Add a device** (section 8.1) and choose **Water valve**.
+2. **Give its ID.** Scan the QR code, or type the ID, then tap **Continue**. No label? Tap **No label? Find it by its button**: a new valve just wakes up by itself (see step 3), then tap **This is the one**.
 3. **Join the channel.** The app says **Connect the water valve** and **Listening on CH…** for about 3 minutes.
    - **New valve:** do nothing. A new valve wakes about every minute and connects by itself. It can take about a minute.
    - **Used before:** set the valve to **OFF (0 percent)**, so it shows closed. Hold **OFF** for 1 second, let go, then hold it for 1 second once more. Wait for it to join.
@@ -524,19 +551,19 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 
 - **In the app:** the valve shows as **Waiting to join** until the panel hears it, then **Online**. The valve checks in about every 15 minutes, so its state (open or closed) can take that long to show. Home then has a **Main water valve** card with **Close** or **Open**.
 - **On the wall panel:** open **Water**. The **Main water valve** card shows **Open** or **Closed**, with **Close valve** or **Open valve**.
-- **Quick test.** Close the valve from the app or the panel (chapter 12), wait for **Closed**, then open it again. A command waits for the valve's next report, so it can take up to 15 minutes. During a leak, closing in the app is a 1-second hold (chapter 11). Closing cuts your water, so tell the people at home first.
+- **Quick test.** Close the valve from the app or the panel (chapter 12), wait for **Closed**, then open it again. It can take a few minutes; after 5 minutes without an answer you see **Not confirmed** (chapter 12). During a leak, closing in the app is a 1-second hold (chapter 11). Closing cuts your water, so tell the people at home first.
 
 #### If something goes wrong with the valve
 
 | What you see | What to do |
 |---|---|
 | **Your panel has not heard it yet** | New valve: wait up to a minute more, close to the panel. Valve used before: set it to OFF (0 %) and repeat hold **OFF** 1 s, twice. Then tap **Keep waiting**. |
-| The valve does not answer a command | It saves its battery and checks in about every 15 minutes. After 20 minutes you see **Valve not changed**: check the valve has power and try again (chapter 12). |
+| The valve does not answer a command | After 5 minutes you see **Not confirmed**. Check the valve has power and is not too far from the panel, then tap **Try again** (chapter 12). |
 | It stays **Offline** | Wait for its next report (about 15 minutes), then check its power and that it is close enough to the panel. |
 
 ## 8.6 Your device's page
 
-Each device has its own page in the app. It shows how the device is doing: whether the panel hears it, its battery and its signal. To open it, tap the device in **Settings › Devices**, or tap it on **Home**. The header shows **‹ Devices** (to go back), then the device name and its kind and room, for example *Water meter · Garage*. The picture at the top shows which kind of device it is.
+Each device has its own page in the app. It shows how the device is doing: whether the panel hears it, its battery and its signal. To open it, tap the device in **Settings › Devices**, or tap it on **Home**. The header shows **‹ Devices** (to go back), then the device name and its kind and room, for example *Water meter · Garage*. A meter also lists **Meter reading**, **Start date** and **Rates and charges** (section 8.3). The picture at the top shows which kind of device it is.
 
 <img src={require("./img/fig/app-device-page.png").default} width="240" alt="A device's page, here a water meter." />
 
@@ -551,14 +578,14 @@ The **Status** card has one row for each of these:
 | **Signal to panel** | How well the panel hears the device: **Good**, **Fair** or **Weak**. The app adds the exact level when it knows it, for example *Good · −62 dBm*. | **Weak:** move the device or the wall panel closer to each other, away from metal and thick walls. |
 | **Last heard** | When the panel last got a report: *just now*, *7 min ago*, *3 h ago* or *2 d ago*. | A device reports about every 2 minutes (a valve, about every 15 minutes). A much older time goes with **Offline**. |
 | **LoRa ID** | The 8-character ID printed on the device label, when the app knows it. The copy button next to it copies the ID. | Use it to find the device, or give it to support if they ask. |
-| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *5 L/pulse · default*), or the imp/kWh of an energy meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
+| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *5 L/pulse · default*), or the imp/kWh of an electrical meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
 
 Under **Actions**, the row opens the part of the app that uses the device. Below it, **Device settings** opens the settings of the device itself (name, room, remove: section 8.7).
 
 What differs for each kind of device:
 
 - **Leak sensor:** the action is **Open sensor details**, the sensor's own page. Watch its battery most: at 10 % or less the app says **Replace it now**.
-- **Water meter and energy meter:** the action is **Open Water** or **Open Energy**, and a **Pulse constant** row shows the number the panel counts with.
+- **Water meter and electrical meter:** the action is **Open Water** or **Open Electrical**, and a **Pulse constant** row shows the number the panel counts with.
 - **Water valve:** the action is **Open Water**, where the **Main water valve** card has **Close** and **Open** (chapter 12). Like the leak sensor, it says **Replace it now** at 10 % or less. It reports about every 15 minutes, so **Last heard** can be older than for the other devices.
 
 **Devices keep their status while the wall panel restarts.** When the wall panel restarts, your devices do not turn **Offline**. They keep the status they had until the panel is back and hears them again.
@@ -566,7 +593,7 @@ What differs for each kind of device:
 ## 8.7 Change or remove a device
 
 1. **Open Settings › Devices** and tap the device. **Device settings** opens.
-2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app and still counts in your totals and budget. After you confirm, you return to the Devices list and a message says *"<device name> removed"*. The device is no longer listed.
+2. **Change its Name or Room, then tap Save.** Tap **Room** to open the room list: pick a room, **No room**, or **New room**. Lists and alerts show the room with the device's name. Or tap **Remove device** and confirm **Remove**: the panel forgets it, you can add it again later, and its history stays in the app and still counts in your totals and budget. After you confirm, you return to the Devices list and a message names the device you removed (for example *"Kitchen leak sensor removed"*). The device is no longer listed.
 
 <img src={require("./img/fig/app-device-settings.png").default} width="240" alt="Device settings." />
 
@@ -584,24 +611,39 @@ What differs for each kind of device:
 
 *Figure @rooms: Rooms.* 1 = the rooms, each with its colour icon and how many devices it holds (*No devices* or *2 devices*). 2 = the pen: rename. 3 = the bin: delete. 4 = **Add a room**.
 
-# 9. Use the wall panel
+# 9. Use the wall panel and the app
+
+Sections 9.1 to 9.5 are about the wall panel, 9.6 to 9.8 about the app.
 
 ## 9.1 Home
 
 ![The panel's Home screen.](img/fig/panel-home.png)
 
-*Figure @home: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Analysis**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
+*Figure @home: Home.* 1 = the tiles: **Weather**, **Water**, **Electrical**, **Health**. 2 = **Insights**. 3 = your home's status. 4 = **Settings**.
 
-- **Tap a tile** to open its page. Tap the back arrow to return.
-- **The bar at the bottom** reads *Your home is protected* when all is well.
+- **Tap a tile** to open its page. To come back, tap the **Floconnex mark** at the top of the left-hand rail. The rail also takes you straight to Weather, Water, Electrical or Health.
+- **The greeting** and the button that says what the valve does (**Valve open**, **Valve closed**, **Closing…**, **Valve offline**) are at the top of Home.
+- **The bar at the bottom** shows the most important thing first:
+
+| The bar says | What it means | What to do |
+|---|---|---|
+| A leak alert (red) | A sensor is wet. | Follow chapter 11. |
+| **Possible leak** (red) | Water has run for hours without a break. | Check taps, toilets and hoses. |
+| *… is offline* or *… devices are offline* (amber) | A sensor, the valve or a meter is silent. | Check its power or battery, and how far it is from the panel. |
+| *Your home is protected* | All is well. | Nothing. |
+
+- **A silent meter** also makes the Water or Electrical tile say **Not reporting**. **Insights** has one line for each silent device, with the time it was last heard.
 - **Pull down from the top edge** for Quick settings: Wi-Fi, theme, text size, brightness.
 - **After a while without a touch** the panel shows a clock. Touch it to wake it.
+- **At night** the screen goes off while nobody uses it, from 22:00 to 06:00 to begin with. Touch it to light it; a leak lights it by itself. Change the hours, or turn this off, in **Settings › Display › Screen off at night**.
 
 ## 9.2 Water
 
 ![The Water page.](img/fig/panel-water.png)
 
 *Figure @water: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
+
+The page also shows the flow now, **Cost today**, the leak check, what you paid **yesterday**, in the **last 7 days** and **this month**, and today's use hour by hour. A leak sensor shows its room.
 
 To see every water device the panel knows, open **Settings › System configuration › Water › All water devices**.
 
@@ -644,17 +686,73 @@ Floconnex support can look at your wall panel from afar to help you, but only wh
 
 If the panel says *This panel has no support service.*, contact your Floconnex contact person.
 
+**Support can read the panel's log.** When you report a problem, Floconnex support can ask your panel for its log to find the cause. The log is the panel's own record of what it did, such as messages from your devices. Passwords, PINs, keys and email addresses are removed before it is sent. You do not need to do anything. This is not Remote support: nobody sees your screen, and reading the log changes nothing.
+
+## 9.5 Electrical and Health on the wall panel
+
+**Electrical** is about today:
+
+- the kWh used today, in a ring;
+- **Now** (the power you use at this moment), **Cost today** and **Daily average**;
+- **Top meters**, when you have two or more electrical meters;
+- costs for yesterday, the last 7 days and this month;
+- **Home consumption** hour by hour. Tap a bar to read that hour.
+
+**Health** shows your home health score out of 100, separate scores for **Water**, **Electrical** and **Weather** exposure, and up to three reasons why points were taken off (section 9.8).
+
+## 9.6 Home in the app
+
+<img src={require("./img/fig/app-home.png").default} width="240" alt="The app's Home tab." />
+
+*Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: **Weather**, **Water**, **Electrical**, **Health**.
+
+Under your name is the home you are looking at. The status at the top is one line when all is well. When something needs you, it grows and says what:
+
+| The app says | Colour | What to do |
+|---|---|---|
+| *Water leak: …* | Red | Follow chapter 11. |
+| **Possible leak**: *Water kept running. Check taps and toilets.* | Red | Check taps, toilets and hoses. |
+| **Wall panel offline** (Leaks and Valve read **Unknown**) | Amber | Check the panel's power and Wi-Fi (chapter 15). |
+| *… is offline* or *… devices are offline* | Amber | Tap **See devices**, then check power, battery and distance. |
+| **Leaks: No leaks**, **Valve**, **Panel: Online** | Blue | Nothing. |
+
+Below the tiles are the main water valve, **Recent activity** and, when there is something to do, **Needs attention**.
+
+## 9.7 Water and Electrical in the app
+
+<img src={require("./img/fig/app-water.png").default} width="240" alt="The app's Water page." />
+
+*Figure @app-water: Water.* 1 = **Day**, **Week**, **Month** or **Year**. 2 = **Now** (the flow) and the cost. 3 = the main water valve. 4 = the chart.
+
+Under the chart are the **overnight check** (*No hidden leaks*), this month's cost, your budget and your leak sensors.
+
+<img src={require("./img/fig/app-electrical.png").default} width="240" alt="The app's Electrical page." />
+
+*Figure @app-electrical: Electrical.* 1 = the period. 2 = **Now** (the power) and the cost. 3 = the chart. 4 = **Yesterday** and **This month**.
+
+Further down are your budget, **Alert me when power is high** (only the home owner can change it) and, with two or more meters, **Where it goes**.
+
+**How the numbers read.** Water under 1,000 litres shows in whole litres (*30 L*), from 1,000 litres in kilolitres (*2.74 kL*). Electricity shows in kWh (*0.09 kWh*, *109.8 kWh*) and from 1,000 kWh in MWh (*1.25 MWh*). When a cost includes a fixed charge (section 10.5), it says **incl. supply** or **incl. service charges**.
+
+## 9.8 Home health score
+
+The score says how your home is doing, out of 100. **Good** is 90 to 100, **Fair** 70 to 89, and **Needs attention** below 70. Tap the **Health** tile to see it.
+
+- **Why** lists up to three things that took points off, the largest first: for example a wet leak sensor, a leak this week, a day with much more water or electricity than usual, or an offline device or low battery.
+- **Water**, **Electrical** and **Weather exposure** show the parts. Weather is for your information and takes no points off.
+- While any device is offline, the best your home can show is **Fair**.
+
 # 10. Settings for your home
 
 Your home has its own temperature unit, place, time zone, currency and rates. Some are set on the wall panel and some in the app. This table shows where.
 
 | Setting | Where you set it | Who | The other device |
 |---|---|---|---|
-| **Temperature unit** (°C or °F) | Panel: **Settings › Display › Temperature** | Anyone at the panel | The app always shows **L · kWh · °C**. It cannot be changed. |
+| **Temperature unit** (°C or °F) | Panel: **Settings › Display › Temperature** | Anyone at the panel | The app follows the panel: **Settings › Units** shows the unit, read-only. |
 | **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. |
 | **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and state, read-only: **Set on your wall panel**. |
 | **Currency** | App: **Settings › Rates & billing › Home currency** | Owner | The panel shows rates in that currency. |
-| **Electricity and water rates, billing cycle** | App: **Settings › Rates & billing** | Owner | The panel shows them, read-only. |
+| **Electrical and water rates, billing cycle** | App: **Settings › Rates & billing** | Owner | The panel shows them, read-only. |
 | **Monthly budget** | App: **Settings › Monthly budget** | Owner | Everyone in the home sees the progress. |
 
 ## 10.1 Choose °C or °F on the wall panel
@@ -663,7 +761,7 @@ Your home has its own temperature unit, place, time zone, currency and rates. So
 2. **Tap the Temperature row.** Each tap switches the unit between **°C** and **°F**.
 3. **Stop on the unit you want.** The panel changes at once.
 
-The unit changes the temperature on the **Weather** tile and page, the forecast and the standby weather. Water and energy always show in litres and kilowatt-hours. The app's **Settings › Units** row shows **L · kWh · °C** and is only a label: you cannot change it, so the app always shows degrees Celsius.
+The unit changes the temperature on the **Weather** tile and page, the forecast and the standby weather. Water always shows in litres or kilolitres, electricity in kWh or MWh. The app follows the panel: its **Settings › Units** page shows the units and cannot change them.
 
 ![Settings, with Rates and Display.](img/fig/panel-settings-display.png)
 
@@ -777,7 +875,7 @@ Your home has one currency. It starts as the Australian dollar (**AUD**). Only t
 1. **In the app, open Settings › Rates & billing.** The **Home currency** group shows the **Currency** row, for example *Australian dollar (AUD)*.
 2. **Tap Currency.** **Suggested for your home** lists the current currency and AUD; **All currencies** lists the eight the app offers: **AUD**, **VND**, **USD**, **EUR**, **GBP**, **NZD**, **SGD** and **JPY**. The **Search currency or code** box finds one by name, code or symbol.
 3. **Tap your currency.** The app asks **Change currency to …?**
-4. **Tap Change to ….** A message says *Currency changed to …. Enter your electricity and water rates in ….*
+4. **Tap Change to ….** A message says *Currency changed to …. Enter your electrical and water rates in ….*
 5. **Enter your rates again** (section 10.5).
 
 <img src={require("./img/fig/app-currency-sheet.png").default} width="240" alt="Home currency." />
@@ -790,7 +888,7 @@ Your home has one currency. It starts as the Australian dollar (**AUD**). Only t
 
 <div class="callout-warning">
 
-**Important:** A change does **not** convert anything. Your rates are not converted: you enter your electricity and water rates again in the new currency. Your money budgets are cleared. Budgets in kWh or litres stay.
+**Important:** A change does **not** convert anything. Your rates are not converted: you enter your electrical and water rates again in the new currency. Your fixed charges are cleared too. Your money budgets are cleared. Budgets in kWh or litres stay.
 
 </div>
 
@@ -801,31 +899,34 @@ Your home has one currency. It starts as the Australian dollar (**AUD**). Only t
 | *Only the home owner can change rates.* | Ask the owner to change the currency. |
 | *No currency found* | Search by code (for example **AUD**) or pick from the list. |
 
-## 10.5 Enter your electricity and water rates
+## 10.5 Enter your electrical and water rates
 
 The app uses your rates to estimate costs. Estimates only: your retailer's bill is the final amount.
 
 1. **In the app, open Settings › Rates & billing.** *Default estimate · tap to set your own rate* means no rate is set yet.
-2. **Electricity:** tap **Usage rate** and enter the price **per kWh**; tap **Supply charge** and enter the charge **per day**; tap **Tariff** to choose **Flat rate** or **Time of use** (bands that must cover all 24 hours).
+2. **Electrical:** tap **Usage rate** and enter the price **per kWh**; tap **Tariff** to choose **Flat rate** or **Time of use** (bands that must cover all 24 hours).
 3. **Water:** tap **Usage rate** and enter the price **per kilolitre** (kL).
-4. **Billing:** tap **Billing cycle** (**Monthly**, **Quarterly**, **Half-yearly** or **Yearly**) and **Cycle starts**.
-5. **Tap Save** in each box. A rate of 0 makes costs show as zero.
+4. **Fixed charges** (from your bills, if you want them counted): tap **Electrical supply** and enter the charge **per day**; tap **Water services** and **Sewer services** and enter each charge **per quarter**.
+5. **Billing:** tap **Billing cycle** (**Monthly**, **Quarterly**, **Half-yearly** or **Yearly**) and **Cycle starts**.
+6. **Tap Save** in each box. A rate of 0 makes costs show as zero.
 
-The wall panel shows the same rates under **Settings › Rates** (**Electricity**, **Water**, **Billing cycle**), in your currency. On a linked panel they are read-only: tapping one says *Rates come from your home. Change them in the Floconnex app.* A rate the home has not set shows **--**. A panel that is not linked offers a short list of its own rates instead.
+**How fixed charges count.** All three are empty until you type them; a grey amount such as *Usually …* is only a hint. Each charge is spread over every day, with or without use (a quarterly charge is 4 / 365 of it a day), from the day your first meter of that kind starts. Without a water meter there is no water charge, and the same for electricity. Money budgets count the charges too.
+
+The wall panel shows the same rates under **Settings › Rates** (**Electrical**, **Water**, **Billing cycle**), in your currency. On a linked panel they are read-only: tapping one says *Rates come from your home. Change them in the Floconnex app.* A rate the home has not set shows **--**. A panel that is not linked offers a short list of its own rates instead.
 
 <img src={require("./img/fig/app-rates.png").default} width="240" alt="Rates and billing." />
 
-*Figure @rates: Rates & billing.* 1 = **Currency**. 2 = the electricity **Usage rate** (with **Tariff**, **Supply charge** and **Solar feed-in**). 3 = the water **Usage rate**. 4 = **Billing cycle**.
+*Figure @rates: Rates & billing.* 1 = **Currency**. 2 = the electrical **Usage rate** (with **Tariff** and **Solar feed-in**). 3 = the water **Usage rate**. 4 = **Fixed charges**. **Billing cycle** is below them.
 
 Members see the rates but cannot change them (*Only the home owner can change rates.*).
 
 ## 10.6 Set a monthly budget
 
 1. **In the app, open Settings › Monthly budget.**
-2. **Tap Set a water budget** or **Set an electricity budget.**
+2. **Tap Set a water budget** or **Set an electrical budget.**
 3. **Choose Money, or Units (L / kWh)**, enter the **Monthly amount** and tap **Save**.
 
-Everyone in the home sees the progress and gets an alert at 80 and 100 percent. A money budget needs a rate (section 10.5). Only the owner can **Change** or **Remove** a budget. Your budget counts all the water or electricity used this month, including meters you removed later. **At this pace** is your use so far this month divided by the days gone by, times the days in the month.
+Everyone in the home sees the progress and gets an alert at 80 and 100 percent. A money budget needs a rate (section 10.5) and includes your fixed charges. Only the owner can **Change** or **Remove** a budget. Your budget counts all the water or electricity used this month, including meters you removed later. **At this pace** is your use so far this month divided by the days gone by, times the days in the month.
 
 ## 10.7 Language
 
@@ -853,7 +954,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 *Figure @false-alarm: Is this a false alarm?* 1 = **Yes, false alarm**. 2 = **Keep alert**.
 
-5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.** In the app, a popup says **LEAK STOPPED** with the time and *Laundry is dry again*, and whether the valve is open or closed. Check the area, then tap **Acknowledge** (or **View water**). Until you do, Home shows *Laundry is dry again · tap to acknowledge* in green.
+5. **When the sensor is dry**, the panel says the room *is dry again* and how long the leak lasted. **Check the area, then tap OK.** In the app, a popup says **LEAK STOPPED** with the time and *Laundry is dry again*, and whether the valve is open or closed. Check the area, then tap **Acknowledge** (or **View water**). Until you do, Home shows *Laundry is dry again · tap to acknowledge*.
 
 ![The leak stopped.](img/fig/panel-leak-stopped.png)
 
@@ -882,7 +983,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 
 *Figure @valve-confirm: Confirm.* 1 = **Main water valve**. 2 = **Close valve**. 3 = **Cancel**.
 
-3. **Tap Close valve.** The card shows **Closing…** until the valve answers. This can take up to 15 minutes (see the note in section 12.2). You can leave the page meanwhile.
+3. **Tap Close valve.** The card shows **Closing…** until the valve answers. See *While you wait* in section 12.2. You can leave the page meanwhile.
 
 ![The valve is closing.](img/fig/panel-valve-closing.png)
 
@@ -898,11 +999,7 @@ To open it again, tap **Open valve** and confirm.
 
 ## 12.2 In the app
 
-1. **On Home, tap Close on the main water valve card.**
-
-<img src={require("./img/fig/app-home.png").default} width="240" alt="The app's Home tab." />
-
-*Figure @app-home: Home in the app.* 1 = your home's status. 2 = **Close** / **Open** for the main water valve. 3 = the tiles: water, energy, weather, health.
+1. **On Home, tap Close on the main water valve card** (Figure @app-home, 2).
 
 2. **Tap Close valve** to confirm. To open it again, tap **Open**. (During a leak the close is a one-second hold, chapter 11.)
 
@@ -916,9 +1013,19 @@ To open it again, tap **Open valve** and confirm.
 | Home owner, in the app | Yes | Yes |
 | Members, in the app | Yes | No |
 
-<div class="callout-info">
+**While you wait** (the same on the panel and in the app):
 
-**Note:** The valve saves its battery and checks in about every 15 minutes, so closing can take that long. After 20 minutes without an answer you see **Valve not changed**: check the valve has power and try again.
+| Time after you tap | You see | What happens |
+|---|---|---|
+| At once | **Closing…** or **Opening…** | The panel is sending your command to the valve. |
+| After 2 minutes | **Still closing…** or **Still opening…** | No answer yet. For a close, the panel tries the valve once more by itself. |
+| After 5 minutes | **Not confirmed**, with **Try again** | The valve did not answer. It may or may not have moved. |
+
+When the valve reports, you see its real position at once. A close that was not confirmed can still reach the valve later. An open is never sent again by itself: tap **Try again**.
+
+<div class="callout-warning">
+
+**Important:** **Not confirmed** does not mean closed. During a leak, check the water has stopped. If it has not, turn it off at the stopcock (the main water tap).
 
 </div>
 
@@ -939,11 +1046,11 @@ Up to 10 people can share a home. Owners can open and close the valve; Members c
 
 About 10 minutes. Keep the panel plugged in. The panel can also update itself at night (**Automatic updates**).
 
-**In the app:** when a new version is ready, **Settings › Devices** shows **Update available**. The owner taps **Install now** (or **Later**). The app then shows the progress, **The panel is restarting. This takes about a minute.**, and **Updated to** the new version.
+**In the app:** when a new version is ready, **Settings** shows a badge on **Device updates**. The owner opens it and taps **Update**. The app then shows the progress until the panel is updated.
 
-<img src={require("./img/fig/app-update.png").default} width="240" alt="Update available in the app." />
+<img src={require("./img/fig/app-update.png").default} width="240" alt="Device updates in the app." />
 
-*Figure @app-update: Devices.* 1 = **Update available**, with the new version. 2 = **Install now**. 3 = **Later**.
+*Figure @app-update: Device updates.* 1 = how many updates are waiting. 2 = your panel, with the version it has and the new one, and **Update**.
 
 **On the panel:**
 
@@ -1020,7 +1127,7 @@ A factory reset is a hard reset, as before selling the panel or starting over. I
 
 ![What a factory reset erases and what stays.](img/fig/reset-erased-kept.png)
 
-*Figure @reset-erased-kept: Erased and stays.* **The home is removed by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: everyone in the home gets a push, *Panel reset: home removed*, and the home leaves their list with *<home> was removed: its wall panel was factory reset*. The app then opens your other home, or the Welcome screen with **Set up a new home**. If the panel is offline, the home is removed when the panel is back on Wi-Fi after the reset. A panel that never comes online again cannot tell the app; then delete the home yourself (section 16.3). The app reminds you: after 7 days offline, the owner gets *Wall panel offline for 7 days*, and Home shows **Reset or replaced it? Delete this home** (section 15). The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* The **Erased** card lists the home for everyone, its devices and history, rates, schedules, rooms and members' access; **Stays** lists your account and any other homes.
+*Figure @reset-erased-kept: Erased and stays.* **The home is removed by itself.** When the panel is online, a reset on the panel first shows *Telling your home…*, and the app is told at once: everyone in the home gets a push, *Panel reset: home removed*, and the home leaves their list with a message that its wall panel was factory reset and the home was removed. The app then opens your other home, or the Welcome screen with **Set up a new home**. If the panel is offline, the home is removed when the panel is back on Wi-Fi after the reset. A panel that never comes online again cannot tell the app; then delete the home yourself (section 16.3). The app reminds you: after 7 days offline, the owner gets *Wall panel offline for 7 days*, and Home shows **Reset or replaced it? Delete this home** (section 15). The panel's reset page says the same: *This panel leaves your home. The Floconnex app is told.* The **Erased** card lists the home for everyone, its devices and history, rates, schedules, rooms and members' access; **Stays** lists your account and any other homes.
 
 **A. In the app.** Only the home owner can do this, and the panel must be online. Open **Settings › Devices**, tap the wall panel, then tap **Factory reset panel**. The app lists, like **Delete home**, what is erased for everyone (the panel's settings, and the home with its sensors, valves and meters and all their history, alerts and activity, rates, rooms and everyone's access) and what stays (your account and your other homes), then says *This cannot be undone.* To keep a copy of your usage, tap **Export data first**. Tap **Continue**. To confirm, press and hold **Hold to reset** for 3 seconds; a ring fills, and letting go early cancels. The panel shows *Telling your home…*, restarts, and opens the Welcome screen. The home leaves the app for everyone in it. Members see the **Factory reset panel** row greyed out, with the reason: only the owner can reset the panel. If the panel is offline, the row says *The panel is offline. Reset needs it online.*
 
@@ -1073,7 +1180,7 @@ The message goes away when the battery reports more than 20 % again. Every batte
 
 ## 17.1 Devices in the app
 
-**Settings › Devices** in the app is your panel's page (Figure @devices-hub): *1 panel · N devices*, the panel and, under **Devices on this panel**, each sensor and the valve as **Online** or **Offline**, the same as the panel. Each device also shows its battery and its radio signal, **Good**, **Fair** or **Weak**, as the panel does. A device the panel has not heard yet says *Waiting for the panel to hear it*. Just added a device? It shows **Online** as soon as the panel hears it. If it stays **Offline**, wait for its next report (a sensor: about 2 minutes; the valve: about 15 minutes) and check the panel: **Settings › System configuration › Water › All water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
+**Settings › Devices** in the app is your panel's page (Figure @devices-hub): *1 panel · N devices*, the panel and, under **Devices on this panel**, each device as **Online** or **Offline**, the same as the panel. Each device also shows its battery and its radio signal, **Good**, **Fair** or **Weak**, as the panel does. A device the panel has not heard yet says *Waiting for the panel to hear it*. Just added a device? It shows **Online** as soon as the panel hears it. If it stays **Offline**, wait for its next report (a sensor: about 2 minutes; the valve: about 15 minutes) and check the panel: **Settings › System configuration › Water › All water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
 
 # 18. Look after your kit
 
@@ -1122,25 +1229,26 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 
 | Setting | Panel | App |
 |---|---|---|
-| Temperature unit | **Settings › Display › Temperature** | Fixed: **Settings › Units** reads **L · kWh · °C** |
+| Temperature unit | **Settings › Display › Temperature** | Follows the panel: **Settings › Units** (read-only) |
 | Time zone | **Settings › Time & location › Time zone** (search a suburb or pick a city), **Date & time** | Not set in the app |
 | Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *Set on your wall panel*) |
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
-| Electricity and water rates, billing cycle | **Settings › Rates** (read-only when linked) | **Settings › Rates & billing** (owner) |
+| Electrical and water rates, fixed charges, billing cycle | **Settings › Rates** (rates and billing cycle, read-only when linked) | **Settings › Rates & billing** (owner) |
 | Monthly budget | none | **Settings › Monthly budget** (owner) |
 | Radio channel | none | Offered right after you link the panel; later **Settings › Panels** (owner) |
-| Add, change or remove a device | none | **Settings › Devices**: **Add a device** or **+**; on Home, **+** (owner) |
+| Add, change or remove a device | none | **Settings › Devices**: **Add a device** or **+** (owner) |
 | Installer contact, service visit | none | **Settings › Devices › Help & service** |
 | Rooms | none | **Settings › Rooms** (owner) |
 | Close valve on leak | **Settings › System configuration › Water › Leak protection** | none |
+| Screen off at night | **Settings › Display › Screen off at night** | none |
 | Theme, text size | **Settings › Display** | **Settings › Appearance** |
 | Notifications | **Settings › Notifications** | **Settings › Notifications** (each person) |
 | Wi-Fi | **Settings › Wi-Fi** | none |
-| Software update | **Settings › About this panel** | **Settings › Devices** (owner) |
+| Software update | **Settings › About this panel** | **Settings › Device updates** (owner) |
 | Remote support | **Settings › Remote support** | none |
 | Unlink, rename, factory reset | **Settings › Factory reset** | **Settings › Devices › the panel card** (owner) |
 
-*Last reviewed 2026-12-17.*
+*Last reviewed 2026-12-24.*
 
 # Appendix C: Terms
 
