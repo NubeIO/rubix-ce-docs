@@ -41,9 +41,9 @@ out = "app-link-panel.png"
 marks = [[40, 421, 1], [90, 670, 2], [90, 2138, 3], [350, 2282, 4]]
 
 [[figure]]
-src = "app/V20-home-plus.png"
+src = "app/V23-home.png"
 out = "app-home.png"
-marks = [[1030, 600, 1], [990, 1061, 2], [1036, 1292, 3], [852, 159, 4]]
+marks = [[745, 283, 1], [765, 1066, 2], [745, 470, 3]]
 
 [[figure]]
 src = "app/V20-leak-alert.png"
@@ -85,9 +85,9 @@ out = "app-invite.png"
 marks = [[95, 1271, 1], [1010, 1271, 2], [380, 1447, 3]]
 
 [[figure]]
-src = "app/V20-update-install.png"
+src = "app/V23-device-updates.png"
 out = "app-update.png"
-marks = [[1010, 727, 1], [990, 1212, 2], [62, 1212, 3]]
+marks = [[520, 236, 1], [745, 330, 2]]
 
 [[figure]]
 src = "lcd/P04-link-cannot-reach-cloud.png"
@@ -438,9 +438,9 @@ out = "app-home-location.png"
 marks = [[1037, 526, 1], [800, 664, 2], [1045, 780, 3]]
 
 [[figure]]
-src = "app/L-rates.png"
+src = "app/V23-rates.png"
 out = "app-rates.png"
-marks = [[30, 640, 1], [30, 1115, 2], [30, 1700, 3], [30, 1995, 4]]
+marks = [[30, 388, 1], [30, 723, 2], [30, 1016, 3], [30, 1205, 4]]
 
 [[figure]]
 src = "app/L-currency-sheet.png"
@@ -480,9 +480,9 @@ marks = [["One step left", 1, "~above"], ["Show what you need to do", 2], ["Cont
 # ---------- Add a device: the app's light screenshot goldens (app 4fca40ea, ST-APP-LORA-002/003/005/011/012; 786 -> 1080 wide) ----------
 # Each carries ONE disc: its step number in the strip (mockups.py step_strips).
 [[figure]]
-src = "app/L-lora-002-choose.png"
+src = "app/V23-add-choose.png"
 out = "app-step-choose.png"
-marks = [[1022, 824, 1]]
+marks = [[740, 1619, 1]]
 
 [[figure]]
 src = "app/V20-add-id.png"
@@ -490,9 +490,9 @@ out = "app-step-id.png"
 marks = [[1011, 1759, 2]]
 
 [[figure]]
-src = "app/V20-add-meter.png"
+src = "app/V23-electrical-meter.png"
 out = "app-step-meter.png"
-marks = [[1003, 868, 3]]
+marks = [[745, 480, 1], [745, 800, 2], [745, 1242, 3]]
 
 # Panel: water meter's Meter pulses row and sheet (row 431), sim frames of dev/0.10.20.
 [[figure]]
@@ -517,30 +517,30 @@ marks = [[1037, 605, 1], [1037, 1044, 2], [1037, 1206, 3], [1037, 1371, 4], [103
 
 # Water meter setup (Litres per pulse, Reading now m3): ST-APP-LORA-070 golden of dev/0.10.20.
 [[figure]]
-src = "app/V20-add-water-meter.png"
+src = "app/V23-water-meter.png"
 out = "app-step-water-meter.png"
-marks = [[1003, 868, 3]]
+marks = [[745, 480, 1], [745, 800, 2], [745, 1619, 3]]
 
 [[figure]]
 src = "app/V20-join-leak.png"
 out = "app-step-join.png"
-marks = [[1003, 1924, 4]]
+marks = [[1003, 1924, 2]]
 
 # ST-APP-LORA-047: the panel heard it.
 [[figure]]
 src = "app/V20-heard.png"
 out = "app-step-heard.png"
-marks = [[1003, 1940, 5]]
+marks = [[1003, 1940, 3]]
 
 [[figure]]
-src = "app/L-lora-011-name-room.png"
+src = "app/V23-name-room.png"
 out = "app-step-name.png"
-marks = [[1003, 824, 6]]
+marks = [[740, 1619, 4]]
 
 [[figure]]
-src = "app/L-lora-012-done.png"
+src = "app/V23-meter-done.png"
 out = "app-step-done.png"
-marks = [[1003, 2047, 7]]
+marks = [[740, 1514, 7]]
 
 # No label: the panel listens and lists what it heard (ST-APP-LORA-004).
 [[figure]]
@@ -619,9 +619,10 @@ marks = [["Telling your home", 4, "above~"]]
 # ---------- v0.10.20 app (dev/0.10.20 = 9fa5b5a2): Roborazzi goldens of the app, light theme, demo data, 786 -> 1080 wide ----------
 # Raws: img/orig/app/V20-*.png (ST-APP-PROF-105 / -025, HOME-837 / -118, LORA-048 / -049 / -002 / -003 / -005 / -006 / -047 / -012, LEAK-101, WATER-109)
 [[figure]]
-src = "app/V20-devices-hub.png"
+src = "app/V23-devices-hub.png"
 out = "app-devices-hub.png"
-marks = [[1000, 626, 1], [992, 1429, 2], [992, 58, 3]]
+marks = [[735, 440, 1], [735, 1038, 2], [650, 136, 3]]
+blurs = [[206, 706, 340, 736], [206, 896, 340, 928]]
 
 [[figure]]
 src = "app/V20-onboard-channel.png"
@@ -638,3 +639,33 @@ crop = [0, 0, 1080, 1150]
 src = "app/V20-dry-popup.png"
 out = "app-dry-popup.png"
 marks = [[735, 1135, 1], [960, 1531, 2], [760, 1706, 3]]
+
+# 0.10.23: app goldens of dev/0.10.22.
+[[figure]]
+src = "app/V23-water.png"
+out = "app-water.png"
+marks = [[745, 220, 1], [745, 917, 2], [745, 1158, 3], [745, 1430, 4]]
+
+# 0.10.23: app goldens of dev/0.10.22.
+[[figure]]
+src = "app/V23-electrical.png"
+out = "app-electrical.png"
+marks = [[745, 218, 1], [745, 891, 2], [745, 1180, 3], [745, 1560, 4]]
+
+# 0.10.23: app goldens of dev/0.10.22.
+[[figure]]
+src = "app/V23-water-meter.png"
+out = "app-strip-meter.png"
+marks = [[740, 1619, 5]]
+
+# 0.10.23: app goldens of dev/0.10.22.
+[[figure]]
+src = "app/V23-meter-summary.png"
+out = "app-strip-summary.png"
+marks = [[740, 1619, 6]]
+
+# 0.10.23: app goldens of dev/0.10.22.
+[[figure]]
+src = "app/V23-meter-summary.png"
+out = "app-meter-summary.png"
+marks = [[745, 330, 1], [745, 1619, 2]]

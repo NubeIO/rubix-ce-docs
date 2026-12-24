@@ -127,11 +127,11 @@ def shot_list():
     shots = [("Kit contents", "All items on a white table, top view, labels readable", "TBC-01"),
              ("Leak sensor: cover open, USR", "45° view, USR button circled, address label readable", "TBC-29"),
              ("Water meter sensor: label + USR", "Same framing as the leak sensor", "TBC-29"),
-             ("Energy meter sensor: label + USR", "Same framing; the LED window visible", "TBC-29"),
+             ("Electrical meter sensor: label + USR", "Same framing; the LED window visible", "TBC-29"),
              ("Main water valve: OFF button", "Front view, the OFF button circled", "TBC-29"),
              ("Leak sensor in place", "On the floor under a sink, wide enough to see where", "TBC-08"),
              ("Water meter sensor fitted", "On a typical meter, lid open, sensor seated", "TBC-06"),
-             ("Energy meter sensor fitted", "Over the meter's LED, the imp/kWh print visible", "TBC-07")]
+             ("Electrical meter sensor fitted", "Over the meter's LED, the imp/kWh print visible", "TBC-07")]
     cols, cw, ch, gap = 4, 420, 420, 30
     w = cols * cw + (cols + 1) * gap
     h = 2 * (ch + 150) + 3 * gap + 80
@@ -161,7 +161,7 @@ def shot_list():
 def device_lineup(img_dir):
     devs = [("leak-sensor", "Leak sensor", "SET", "About every 2 minutes"),
             ("water-meter", "Water meter sensor", "USR", "About every 2 minutes"),
-            ("energy-meter", "Energy meter sensor", "USR", "About every 2 minutes"),
+            ("energy-meter", "Electrical meter sensor", "USR", "About every 2 minutes"),
             ("main-water-valve", "Main water valve", None, "About every 15 minutes")]
     cw, gap = 400, 30
     w, h = 4 * cw + 5 * gap, 560
@@ -334,9 +334,9 @@ def main():
     shot_list().save(out / "photo-shot-list.png", optimize=True)
     device_lineup(Path(sys.argv[1])).save(out / "device-lineup.png", optimize=True)
     img = Path(sys.argv[1])
-    step_grid(img, [("app-step-choose.png", "Tap the device type"), ("app-step-id.png", "Type the ID"),
-                    ("app-step-meter.png", "Meters: type two numbers"), ("app-step-join.png", "Hold its button 3 s"),
+    step_grid(img, [("app-step-choose.png", "Pick the type, give its ID"), ("app-step-join.png", "Hold its button 3 s"),
                     ("app-step-heard.png", "Wait: your panel heard it"), ("app-step-name.png", "Name it, pick a room"),
+                    ("app-strip-meter.png", "Meters: reading and rate"), ("app-strip-summary.png", "Meters: check, Submit"),
                     ("app-step-done.png", "Tap Done")]).save(out / "add-steps.png", optimize=True)
     step_grid(img, [("app-reset-1.png", "Tap Factory reset panel"), ("app-reset-2.png", "Read it, tap Continue"),
                     ("app-reset-3.png", "Type the panel name"), ("app-reset-4.png", "Panel is resetting")]).save(out / "reset-app-steps.png", optimize=True)
@@ -353,12 +353,12 @@ def main():
         "water": ("Water meter sensor", "water-meter-art.png", "art-meter-usr.png",
                   [(1, "Open the cover (4 screws). Hold USR for 3 s."), (None, "Close the cover once the app shows it added.")],
                   [("App says", "Listening on CH2, then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
-        "energy": ("Energy meter sensor", "energy-meter-art.png", "art-meter-usr.png",
+        "energy": ("Electrical meter sensor", "energy-meter-art.png", "art-meter-usr.png",
                    [(1, "Open the cover (4 screws). Hold USR for 3 s."), (None, "Close the cover once the app shows it added.")],
                    [("App says", "Listening on CH2, then Your panel heard it."), ("Reports", "About every 2 minutes.")]),
         "valve": ("Main water valve", "valve-art.png", "art-valve-off.png",
                   [(None, "New valve: just wait. It wakes about every minute."), (1, "Used before: set it to OFF (0 %), then hold OFF for 1 s, twice.")],
-                  [("App says", "Listening on CH2, then Your panel heard it."), ("Reports", "About every 15 minutes. A command waits for its next report.")]),
+                  [("App says", "Listening on CH2, then Your panel heard it."), ("Reports", "About every 15 minutes. A command usually takes a few minutes.")]),
     }
     for key, (title, art, photo, rows, rep) in cards.items():
         device_card(img, title, art, photo, rows, rep).save(out / ("device-card-%s.png" % key), optimize=True)
