@@ -77,10 +77,10 @@ def app(screen, state="", **env):
 
 
 def about(store, *args, **env):
-    """Settings > About this panel in a software-update state (SDK SimUpdateOps). Running v0.10.23, earlier v0.10.22;
+    """Settings > About this panel in a software-update state (SDK SimUpdateOps). Running v0.10.24, earlier v0.10.23;
     the simulator always offers v0.11.0. The simulator draws the generic About page (its side menu is not the
     Floconnex one): figures.toml crops the update card only."""
-    e = {"LCD_SIM_OTA_STORE": store, "LCD_SIM_OTA_VERSION": "0.10.23", "LCD_SIM_OTA_OTHER": "0.10.22"}
+    e = {"LCD_SIM_OTA_STORE": store, "LCD_SIM_OTA_VERSION": "0.10.24", "LCD_SIM_OTA_OTHER": "0.10.23"}
     e.update(env)
     return (["--open", "settings", "/about", "--settle", "2500"] + list(args), e)
 
