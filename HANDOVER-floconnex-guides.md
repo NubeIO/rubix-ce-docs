@@ -53,6 +53,8 @@ while the files are `.PNG` (commit 44fc750). Fix the case or the build stops on 
      `<img src={require("./img/fig/x.png").default} width="320" />`, and the PDF shows it with its legend beside it, like a
      phone screenshot.
    - Phone pictures: Installer app on the AVD `installer-e2e`, household app from the app team (see earlier notes).
+   - **Phone app pictures** come from `annotate/app_shots.py <app repo> <commit>` (the app's light reference screenshots to
+     `img/orig/app/G-*.png`, last run on b33ae19b). After a run, look at the changed raws for real IDs, then check the callouts.
 3. Run `make-guides.sh`, look at the PDF pages, then `yarn build`.
 
 ## Open items

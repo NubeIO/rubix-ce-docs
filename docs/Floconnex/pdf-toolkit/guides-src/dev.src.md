@@ -127,7 +127,7 @@ Type them in the LCD Remote **Console** view or in `miniterm`.
 | `os lock` / `os unlock` | Lock or unlock the screen. |
 | `os restart` | Restart the panel. |
 
-LoRa addresses are 8 hex characters with `C0` as the 3rd and 4th characters, like `05C06DD6`.
+LoRa addresses are 8 hex characters with `C0` as the 3rd and 4th characters, like `A1C0B2D3`.
 
 <div class="callout-info">
 
