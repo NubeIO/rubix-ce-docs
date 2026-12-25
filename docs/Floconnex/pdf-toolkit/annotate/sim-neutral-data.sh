@@ -15,6 +15,10 @@ sed -i -E 's/"Sim water meter"/"Water meter"/g; s/"MainValve"/"Main water valve"
 # the listed sample devices: A1C0B2D3 (+ row); the device the add flow adds: B4C0D5E6 (a new address)
 sed -i -E 's/setAddress\("[0-9A-F]{8}"\)/setAddress("B4C0D5E6")/; s/(kFirst = )0x[0-9A-F]{8}u/\10xA1C0B2D3u/; s/(d\.id = )0x[0-9A-F]{8}u;/\10xA1C0B2D3u;/' "$S/ActiveProductSim.cpp"
 sed -i -E 's/(kSampleAddress = )0x[0-9A-F]{8}u/\10xA1C0B2D3u/' "$S/SimDeviceService.cpp"
+# the water meter of the "Meter pulses" row (named constant since panel 0.10.25): the address its device sheet shows
+sed -i -E 's/(kWaterMeterAddress = )0x[0-9A-F]{8}u/\10xA1C0B2D5u/' "$S/SimDeviceService.cpp"
+# ... with the value a new meter is stored with since panel 0.10.25 (0.5 L/pulse), as the figure's caption says, not "not set"
+sed -i -E '/struct SimWaterPulses/,/bool read/s/std::int32_t value = 0;/std::int32_t value = u::meter_pulse::specOf(u::PulseKind::Water).start;/' "$S/ActiveProductSim.cpp"
 sed -i -E 's/\{"Main", "Kitchen", "Garden"/{"Main water valve", "Kitchen", "Garden"/; s/\{"Main valve", "Water valve"/{"Main water valve", "Water valve"/' "$S/SimDeviceService.cpp"
 # the name the add flow types: ALZ_SIM_ADD_NAME (the meter and valve shots), else the sample "Laundry leak"
 grep -q ALZ_SIM_ADD_NAME "$S/ActiveProductSim.cpp" || sed -i 's/f\.setName("Laundry leak"); f\.setRoom(3);/f.setName(std::getenv("ALZ_SIM_ADD_NAME") != nullptr ? std::getenv("ALZ_SIM_ADD_NAME") : "Laundry leak"); f.setRoom(3);/' "$S/ActiveProductSim.cpp"

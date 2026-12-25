@@ -35,11 +35,11 @@
 203	172	64	40	0	186
 200	218	70	17	0	litres today
 156	307	160	17	0	62% of 300 L daily target
-125	338	106	19	0	Main water valve
-125	359	138	26	0	Main valve
-275	338	72	28	1	
-287	348	8	8	1	
-301	343	34	18	0	Open
+125	338	222	19	0	Main water valve
+125	357	138	26	0	Main water valve
+275	357	72	28	1	
+287	367	8	8	1	
+301	362	34	18	0	Open
 170	467	132	10	0	
 176	458	41	13	0	
 176	459	41	8	0	
@@ -173,10 +173,10 @@
 735	99	20	20	0	
 257	143	510	36	0	Closing it shuts off the water until it is opene...
 276	205	29	37	0	
-335	208	76	20	0	Main valve
-419	204	67	27	1	
-431	214	8	8	1	
-445	209	29	17	0	Main
+335	208	120	20	0	Main water valve
+463	204	67	27	1	
+475	214	8	8	1	
+489	209	29	17	0	Main
 335	233	292	17	0	Kitchen \u00B7 Open \u00B7 Online
 639	203	128	48	1	
 681	216	44	21	0	Close

@@ -186,7 +186,7 @@ marks = [["litres today", 1], ["Main water valve", 2], ["Close valve", 3], ["Lea
 src = "lcd/sim-valve-confirm.png"
 out = "panel-valve-confirm.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [["Main water valve", 1, "text#2"], ["Close valve", 2, "#2"], ["Cancel", 3]]
+marks = [["Main water valve", 1, "text#3"], ["Close valve", 2, "#2"], ["Cancel", 3]]
 
 [[figure]]
 src = "lcd/sim-valve-closing.png"
@@ -213,7 +213,7 @@ marks = [["All water devices", 1, "right"], ["Leak protection", 2, "right"], ["C
 src = "lcd/sim-water-devices-pills.png"   # 0.10.18: sensor art; line 2 = a status pill with a coloured dot, then when it last reported (ALZ_SIM_DEVICE_MIX)
 out = "panel-water-devices.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [[308, 130, 1], [540, 302, 2], [598, 96, 3], ["Add device", 4, "right"]]
+marks = [[308, 130, 1], [552, 302, 2], [598, 96, 3], ["Add device", 4, "right"]]
 
 [[figure]]
 src = "lcd/sim-add-frequency.png"
@@ -303,7 +303,7 @@ marks = [["Close valve on leak", 1], ["Main water valve", 2, "above"], ["Any new
 src = "lcd/sim-about-uptodate.png"
 out = "panel-about-uptodate.png"
 blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
-marks = [[304, 108, 1], ["Check for updates", 2], ["Running", 3, "right"], ["Automatic updates", 4, "right"]]
+marks = [[304, 108, 1], ["Check for updates", 2], ["Running", 3, "right"], [903, 503, 4]]
 crop = [284, 86, 992, 545]
 frame = "card"
 
@@ -482,7 +482,7 @@ blurs = [[600, 404, 702, 426]]
 src = "lcd/sim-water-pulses-sheet.png"
 out = "panel-water-pulses.png"
 crop = [302, 38, 722, 562]
-marks = [[672, 277, 1], [331, 497, 2], [692, 497, 3]]
+marks = [[672, 277, 1], [331, 497, 2], [700, 540, 3]]
 
 # A device's page, cropped under Open Water.
 [[figure]]
