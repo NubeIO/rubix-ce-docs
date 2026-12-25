@@ -219,7 +219,7 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 **Later, or to change it:**
 
-1. **Open Settings › Panels** and tap your panel. The page shows **LoRa channel** and *Pick this panel's channel.*
+1. **Open Settings › Panels** and tap your panel. The top of the page shows the panel's channel, for example *Channel CH1 · 919.0 MHz*, or *Channel not set*.
 2. **Pick a channel marked Free.** Five channels (CH1 to CH5) exist. The app marks one **Recommended**, picked for you. A channel used by another panel of your building says *Used by* and that panel's name.
 3. **Tap Set CH…** (for example **Set CH3**). A message confirms *Panel on CH3*, with its frequency in MHz.
 
@@ -310,7 +310,7 @@ These problems can happen with any device. Each walkthrough adds the ones for it
 | What you see | What to do |
 |---|---|
 | **Your panel has not heard it yet** | Do the device's join step again (see its walkthrough), close to the panel, then **Keep waiting**. Check the battery. |
-| *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
+| *Check the ID: it looks like …, with C0 in the middle.* | Read the ID on the label again. |
 | **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.7). |
 | *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.7), then add it again. |
 | *This panel already has 12 devices.* | Choose another panel, or remove a device first. |
@@ -423,18 +423,18 @@ The sensor only counts pulses. The panel needs to know how much water one pulse 
 **On the wall panel:**
 
 1. **Open Settings › System configuration › Water** and tap the water meter.
-2. **Read the Meter pulses row.** It says *5 L/pulse · default*, or for example *0.5 L/pulse · set by you* once you have set it. Tap it.
-3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Pick **0.5**, **1**, **5** or **10** L/pulse from the **Preset** list, or choose **Custom** and type your own number in **Litres per pulse (L/pulse)**.
+2. **Read the Meter pulses row.** It says how much water one pulse means, for example *0.5 L/pulse*. *5 L/pulse · not set* means nobody has set it yet, and the panel counts 5 litres for each pulse. Tap the row.
+3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Pick **0.5**, **1**, **5**, **10** or **100** L/pulse from the **Preset** list, or choose **Custom** and type your own number in **Litres per pulse (L/pulse)**.
 4. **Tap Save.** The panel shows *Meter pulses saved*. The sheet says *Applies to new readings from now on. Past readings keep their value.*
-5. **To go back,** tap **Reset to default (5 L)**. The panel shows *Meter pulses back to default*. **Cancel** closes the sheet and changes nothing.
+5. **To go back,** tap **Reset to default (0.5 L)**. The panel shows *Meter pulses back to default*. **Cancel** closes the sheet and changes nothing.
 
 <img src={require("./img/fig/panel-water-pulses-row.png").default} width="320" alt="Meter pulses on the water meter's sheet." />
 
-*Figure 30: The water meter's sheet.* 1 = **Meter pulses**: *5 L/pulse · default*.
+*Figure 30: The water meter's sheet.* 1 = **Meter pulses**: *0.5 L/pulse*.
 
 <img src={require("./img/fig/panel-water-pulses.png").default} width="320" alt="The Meter pulses sheet." />
 
-*Figure 31: Meter pulses.* 1 = **Litres per pulse (L/pulse)**. 2 = **Reset to default (5 L)**. 3 = **Save**.
+*Figure 31: Meter pulses.* 1 = **Litres per pulse (L/pulse)**. 2 = **Reset to default (0.5 L)**. 3 = **Save**.
 
 #### Check it works
 
@@ -578,7 +578,7 @@ The **Status** card has one row for each of these:
 | **Signal to panel** | How well the panel hears the device: **Good**, **Fair** or **Weak**. The app adds the exact level when it knows it, for example *Good · −62 dBm*. | **Weak:** move the device or the wall panel closer to each other, away from metal and thick walls. |
 | **Last heard** | When the panel last got a report: *just now*, *7 min ago*, *3 h ago* or *2 d ago*. | A device reports about every 2 minutes (a valve, about every 15 minutes). A much older time goes with **Offline**. |
 | **LoRa ID** | The 8-character ID printed on the device label, when the app knows it. The copy button next to it copies the ID. | Use it to find the device, or give it to support if they ask. |
-| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *5 L/pulse · default*), or the imp/kWh of an electrical meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
+| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *0.5 L/pulse*), or the imp/kWh of an electrical meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
 
 Under **Actions**, the row opens the part of the app that uses the device. Below it, **Device settings** opens the settings of the device itself (name, room, remove: section 8.7).
 
@@ -657,7 +657,7 @@ A meter sensor that reports but cannot count shows an amber word instead of **On
 
 | The row says | What it means | What to do |
 |---|---|---|
-| **Wrong sensor type** | The sensor was added as the wrong kind of meter: a water sensor as an electrical meter, or the other way round. | In the app, remove it (section 8.7) and add it again as the right kind. |
+| **Check sensor type** | A water sensor is on a device that was added as an electrical meter, or the other way round. Tap the row: *Should be Water (current: Electrical)* or *Should be Electrical (current: Water)* says which type it should be and which type the sensor is. The app says the same on the device's page. | Check that the right sensor is on this meter. If it is, ask your installer. |
 | **No reading** | The sensor is connected but sends no count. | Check the sensor head is fitted firmly on the meter. |
 
 ## 9.3 Settings
@@ -749,13 +749,13 @@ Under the chart are the **overnight check** (*No hidden leaks*), this month's co
 
 Further down are your budget, **Alert me when power is high** (only the home owner can change it) and, with two or more meters, **Where it goes**.
 
-**How the numbers read.** Water under 1,000 litres shows in whole litres (*30 L*), from 1,000 litres in kilolitres (*2.74 kL*). Electricity shows in kWh (*0.09 kWh*, *109.8 kWh*) and from 1,000 kWh in MWh (*1.25 MWh*). When a cost includes a fixed charge (section 10.5), it says **incl. supply** or **incl. service charges**.
+**How the numbers read.** Water under 1,000 litres shows in whole litres (*30 L*), from 1,000 litres in kilolitres (*2.74 kL*). Electrical use shows in kWh (*0.09 kWh*, *109.8 kWh*) and from 1,000 kWh in MWh (*1.25 MWh*). When a cost includes a fixed charge (section 10.5), it says **incl. supply** or **incl. service charges**.
 
 ## 9.8 Home health score
 
 The score says how your home is doing, out of 100. **Good** is 90 to 100, **Fair** 70 to 89, and **Needs attention** below 70. Tap the **Health** tile to see it.
 
-- **Why** lists up to three things that took points off, the largest first: for example a wet leak sensor, a leak this week, a day with much more water or electricity than usual, or an offline device or low battery.
+- **Why** lists up to three things that took points off, the largest first: for example *Leak sensor wet now*, *Leak event this week*, *A day of high water use this week* or *A device is offline*.
 - **Water**, **Electrical** and **Weather exposure** show the parts. Weather is for your information and takes no points off.
 - While any device is offline, the best your home can show is **Fair**.
 
@@ -766,8 +766,8 @@ Your home has its own temperature unit, place, time zone, currency and rates. So
 | Setting | Where you set it | Who | The other device |
 |---|---|---|---|
 | **Temperature unit** (°C or °F) | Panel: **Settings › Display › Temperature** | Anyone at the panel | The app follows the panel: **Settings › Units** shows the unit, read-only. |
-| **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. |
-| **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and state, read-only: **Set on your wall panel**. |
+| **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. **Settings › Home location** shows it, read-only. |
+| **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and time zone, read-only: **From your wall panel**. |
 | **Currency** | App: **Settings › Rates & billing › Home currency** | Owner | The panel shows rates in that currency. |
 | **Electrical and water rates, billing cycle** | App: **Settings › Rates & billing** | Owner | The panel shows them, read-only. |
 | **Monthly budget** | App: **Settings › Monthly budget** | Owner | Everyone in the home sees the progress. |
@@ -868,11 +868,11 @@ Without internet the list shows the main cities only; pick one and set your subu
 
 *Figure 59: No internet.* 1 = the message. 2 = the main cities.
 
-**In the app**, **Settings › Home location** shows the same place and state, for example *Manly, NSW*, with the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
+**In the app**, **Settings › Home location** shows the same place, for example *Manly, NSW*, and the time zone, marked **From your wall panel**. You cannot change them there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
 
 <img src={require("./img/fig/app-home-location.png").default} width="240" alt="Home location." />
 
-*Figure 60: Home location.* 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
+*Figure 60: Home location.* 1 = your place: suburb and state. 2 = **From your wall panel**, under the time zone. 3 = how to change it: on the wall panel, **Settings › Time & location**.
 
 <div class="callout-info">
 
@@ -1266,8 +1266,8 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Setting | Panel | App |
 |---|---|---|
 | Temperature unit | **Settings › Display › Temperature** | Follows the panel: **Settings › Units** (read-only) |
-| Time zone | **Settings › Time & location › Time zone** › **Change suburb** (search a suburb or pick a city), **Date & time** | Not set in the app |
-| Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *Set on your wall panel*) |
+| Time zone | **Settings › Time & location › Time zone** › **Change suburb** (search a suburb or pick a city), **Date & time** | Not set in the app; shown in **Settings › Home location** |
+| Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *From your wall panel*) |
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
 | Electrical and water rates, fixed charges, billing cycle | **Settings › Rates** (rates and billing cycle, read-only when linked) | **Settings › Rates & billing** (owner) |
 | Monthly budget | none | **Settings › Monthly budget** (owner) |

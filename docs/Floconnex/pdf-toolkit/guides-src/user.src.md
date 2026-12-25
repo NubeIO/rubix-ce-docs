@@ -219,7 +219,7 @@ About 2 minutes. Your sensors and valve talk to the panel by radio (LoRa). Each 
 
 **Later, or to change it:**
 
-1. **Open Settings › Panels** and tap your panel. The page shows **LoRa channel** and *Pick this panel's channel.*
+1. **Open Settings › Panels** and tap your panel. The top of the page shows the panel's channel, for example *Channel CH1 · 919.0 MHz*, or *Channel not set*.
 2. **Pick a channel marked Free.** Five channels (CH1 to CH5) exist. The app marks one **Recommended**, picked for you. A channel used by another panel of your building says *Used by* and that panel's name.
 3. **Tap Set CH…** (for example **Set CH3**). A message confirms *Panel on CH3*, with its frequency in MHz.
 
@@ -310,7 +310,7 @@ These problems can happen with any device. Each walkthrough adds the ones for it
 | What you see | What to do |
 |---|---|
 | **Your panel has not heard it yet** | Do the device's join step again (see its walkthrough), close to the panel, then **Keep waiting**. Check the battery. |
-| *Check the ID: it looks like 05C06DD6, with C0 in the middle.* | Read the ID on the label again. |
+| *Check the ID: it looks like …, with C0 in the middle.* | Read the ID on the label again. |
 | **Already in your home** (a scanned or typed ID, or a device found by its button) | Tap **Open device**, or **OK**. To add it again, remove it first (section 8.7). |
 | *This device is already on a panel. Remove it there first.* | Remove it from the other panel (section 8.7), then add it again. |
 | *This panel already has 12 devices.* | Choose another panel, or remove a device first. |
@@ -755,7 +755,7 @@ Further down are your budget, **Alert me when power is high** (only the home own
 
 The score says how your home is doing, out of 100. **Good** is 90 to 100, **Fair** 70 to 89, and **Needs attention** below 70. Tap the **Health** tile to see it.
 
-- **Why** lists up to three things that took points off, the largest first: for example a wet leak sensor, a leak this week, a day with much more water or electricity than usual, or an offline device or low battery.
+- **Why** lists up to three things that took points off, the largest first: for example *Leak sensor wet now*, *Leak event this week*, *A day of high water use this week* or *A device is offline*.
 - **Water**, **Electrical** and **Weather exposure** show the parts. Weather is for your information and takes no points off.
 - While any device is offline, the best your home can show is **Fair**.
 
@@ -766,8 +766,8 @@ Your home has its own temperature unit, place, time zone, currency and rates. So
 | Setting | Where you set it | Who | The other device |
 |---|---|---|---|
 | **Temperature unit** (°C or °F) | Panel: **Settings › Display › Temperature** | Anyone at the panel | The app follows the panel: **Settings › Units** shows the unit, read-only. |
-| **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. |
-| **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and state, read-only: **Set on your wall panel**. |
+| **Time zone** | Panel: **Settings › Time & location › Time zone** (also the first-run **Time zone** step) | Anyone at the panel | Not set in the app. **Settings › Home location** shows it, read-only. |
+| **Home location** | Panel: **Settings › Home › Address** (or **Time & location › Location**): search your suburb | Anyone at the panel | The app shows the place and time zone, read-only: **From your wall panel**. |
 | **Currency** | App: **Settings › Rates & billing › Home currency** | Owner | The panel shows rates in that currency. |
 | **Electrical and water rates, billing cycle** | App: **Settings › Rates & billing** | Owner | The panel shows them, read-only. |
 | **Monthly budget** | App: **Settings › Monthly budget** | Owner | Everyone in the home sees the progress. |
@@ -868,11 +868,11 @@ Without internet the list shows the main cities only; pick one and set your subu
 
 *Figure @place-offline: No internet.* 1 = the message. 2 = the main cities.
 
-**In the app**, **Settings › Home location** shows the same place and state, for example *Manly, NSW*, with the line *Set on your wall panel*. You cannot change it there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
+**In the app**, **Settings › Home location** shows the same place, for example *Manly, NSW*, and the time zone, marked **From your wall panel**. You cannot change them there. Before the panel is linked it says *Not set yet*, then *Link your panel to set the home location*. When you link, the app says *Home location set to … from your panel*.
 
 <img src={require("./img/fig/app-home-location.png").default} width="240" alt="Home location." />
 
-*Figure @home-location: Home location.* 1 = **Place**. 2 = *Set on your wall panel*. 3 = the privacy line.
+*Figure @home-location: Home location.* 1 = your place: suburb and state. 2 = **From your wall panel**, under the time zone. 3 = how to change it: on the wall panel, **Settings › Time & location**.
 
 <div class="callout-info">
 
@@ -1266,8 +1266,8 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Setting | Panel | App |
 |---|---|---|
 | Temperature unit | **Settings › Display › Temperature** | Follows the panel: **Settings › Units** (read-only) |
-| Time zone | **Settings › Time & location › Time zone** › **Change suburb** (search a suburb or pick a city), **Date & time** | Not set in the app |
-| Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *Set on your wall panel*) |
+| Time zone | **Settings › Time & location › Time zone** › **Change suburb** (search a suburb or pick a city), **Date & time** | Not set in the app; shown in **Settings › Home location** |
+| Home location | **Settings › Time & location › Location**, **Home › Address** (search your suburb) | **Settings › Home location** (read-only, *From your wall panel*) |
 | Currency | Follows the app | **Settings › Rates & billing › Home currency** (owner) |
 | Electrical and water rates, fixed charges, billing cycle | **Settings › Rates** (rates and billing cycle, read-only when linked) | **Settings › Rates & billing** (owner) |
 | Monthly budget | none | **Settings › Monthly budget** (owner) |

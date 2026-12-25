@@ -339,7 +339,7 @@ def main():
                     ("app-strip-meter.png", "Meters: reading and rate"), ("app-strip-summary.png", "Meters: check, Submit"),
                     ("app-step-done.png", "Tap Done")]).save(out / "add-steps.png", optimize=True)
     step_grid(img, [("app-reset-1.png", "Tap Factory reset panel"), ("app-reset-2.png", "Read it, tap Continue"),
-                    ("app-reset-3.png", "Type the panel name"), ("app-reset-4.png", "Panel is resetting")]).save(out / "reset-app-steps.png", optimize=True)
+                    ("app-reset-3.png", "Hold the button 3 s")]).save(out / "reset-app-steps.png", optimize=True)
     step_grid(img, [("panel-reset-1.png", "Settings: Factory reset"), ("panel-reset-2.png", "Read what is erased"),
                     ("panel-reset-3.png", "Hold the button 3 s"), ("panel-reset-4.png", "Telling your home, then it restarts")],
               per_row=2, cw=1100).save(out / "reset-panel-steps.png", optimize=True)
