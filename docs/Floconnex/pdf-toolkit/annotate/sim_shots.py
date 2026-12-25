@@ -68,7 +68,7 @@ def leaks(texts):
 
 # ALZ_SIM_MOTION=0 is the panel's Motion off: rings and ripples stand still, so no picture catches an animation half way.
 BASE_ENV = {"ALZ_SIM_SSID": "Home-WiFi", "SIM_FIXED_EPOCH": "1796778000", "SDL_VIDEODRIVER": "offscreen",
-            "SDL_RENDER_DRIVER": "software", "ALZ_SIM_MOTION": "0"}
+            "SDL_RENDER_DRIVER": "software", "ALZ_SIM_MOTION": "0", "ALZ_SIM_OWNER": "Sample User"}
 
 
 def app(screen, state="", **env):
@@ -77,10 +77,10 @@ def app(screen, state="", **env):
 
 
 def about(store, *args, **env):
-    """Settings > About this panel in a software-update state (SDK SimUpdateOps). Running v0.10.14, earlier v0.10.13;
+    """Settings > About this panel in a software-update state (SDK SimUpdateOps). Running v0.10.26, earlier v0.10.25;
     the simulator always offers v0.11.0. The simulator draws the generic About page (its side menu is not the
     Floconnex one): figures.toml crops the update card only."""
-    e = {"LCD_SIM_OTA_STORE": store, "LCD_SIM_OTA_VERSION": "0.10.14", "LCD_SIM_OTA_OTHER": "0.10.13"}
+    e = {"LCD_SIM_OTA_STORE": store, "LCD_SIM_OTA_VERSION": "0.10.26", "LCD_SIM_OTA_OTHER": "0.10.25"}
     e.update(env)
     return (["--open", "settings", "/about", "--settle", "2500"] + list(args), e)
 
@@ -90,15 +90,17 @@ SHOTS = {
     # Location sheet with the suburb search (0.10.18): the Home Address row, "Richmond" typed
     "sim-place-address":      app("settings", "place-search", ALZ_SIM_PICK_FOR="place", ALZ_SIM_SEARCH_TYPE="Richmond"),
     # Time zone sheet with the suburb search (0.10.18): the main cities, then "Ric" typed (Richmond, VIC among the results)
-    "sim-place-quick-picks":  app("settings", "place-search", ALZ_SIM_PICK_FOR="zone"),
+    "sim-place-current":      app("settings", "place-search", ALZ_SIM_PICK_FOR="zone"),
+    "sim-place-quick-picks":  app("settings", "place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_PLACE_CHANGE="1"),
     "sim-place-results":      app("settings", "place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_SEARCH_TYPE="Ric"),
+    "sim-place-after-pick":   (["--hold", "5000", "--open", "alz_settings_gen", "/"], dict(ALZ_SIM_STATE="place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_SEARCH_TYPE="Ric", ALZ_SIM_SEARCH_PICK="5")),
+    "sim-place-weather":      (["--hold", "5000", "--open", "alz_settings_gen", "/"], dict(ALZ_SIM_STATE="place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_SEARCH_TYPE="Ric", ALZ_SIM_SEARCH_PICK="5", ALZ_SIM_AFTER_PICK="weather")),
+    "sim-place-no-hits":      app("settings", "place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_SEARCH_TYPE="Zzzq"),
+    "sim-place-offline":      app("settings", "place-search", ALZ_SIM_PICK_FOR="zone", ALZ_SIM_SEARCH_TYPE="Richmond", ALZ_SIM_SEARCH_NET="offline"),
     # first run
     "sim-setup-welcome":      app("setup_welcome"),
     "sim-setup-wifi-list":    app("setup_wifi", "wifi-list"),
     "sim-setup-wifi-chosen":  app("setup_wifi", "wifi-chosen"),
-    "sim-setup-wifi-keys":    app("setup_wifi", "wifi-bench-keys"),
-    # the password field tapped: the on-screen keyboard opens (a scripted LVGL finger, as test_setup_wifi_page.py)
-    "sim-setup-wifi-typing":  (["--settle", "3000", "--hold", "8000", "--open", "alz_setup_wifi_gen", "/", "--lv-tap", "700", "290"], dict(ALZ_SIM_STATE="wifi-bench-keys")),
     "sim-setup-wifi-joined":  app("setup_wifi", "wifi-joined"),
     "sim-setup-zone":         app("setup_zone"),
     "sim-setup-zone-picker":  app("setup_zone", "zone-picker"),
@@ -112,13 +114,18 @@ SHOTS = {
     "sim-home":               app("home", "", ALZ_SIM_HEADER="linked"),
     "sim-home-battery-low":   app("home", "banner-battery-low", ALZ_SIM_HEADER="linked"),
     "sim-home-battery-crit":  app("home", "banner-battery-critical", ALZ_SIM_HEADER="linked"),
-    "sim-water":              app("water", "valves-1", ALZ_SIM_HEADER="linked"),
-    "sim-valve-confirm":      app("water", "valves-1", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_SHEET="confirm", ALZ_SIM_SHEET_ON_PAGE="1"),
-    "sim-valve-closing":      app("water", "valves-1-busy", ALZ_SIM_HEADER="linked"),
-    "sim-valve-closed":       app("water", "valves-1-closed", ALZ_SIM_HEADER="linked", ALZ_SIM_VALVE_MAIN="closed"),
+    "sim-electrical":         app("electrical", "", ALZ_SIM_HEADER="linked", ALZ_SIM_COST_METERS="2"),
+    "sim-health":             app("analysis", "analysis-month-water", ALZ_SIM_HEADER="linked", ALZ_SIM_CLOUD_FIGURES="0,7",
+                                  ALZ_SIM_CLOUD_HEALTH="84,fair,82,90,100|Water use much higher than usual (-6)|Leak sensor battery low (-4)"),
+    "sim-water":              app("water", "valves-1", ALZ_SIM_HEADER="linked", ALZ_SIM_WATER_METERS="1"),
+    "sim-valve-confirm":      app("water", "valves-1", ALZ_SIM_HEADER="linked", ALZ_SIM_WATER_METERS="1", ALZ_SIM_VALVE_SHEET="confirm", ALZ_SIM_SHEET_ON_PAGE="1"),
+    "sim-valve-closing":      app("water", "valves-1-busy", ALZ_SIM_HEADER="linked", ALZ_SIM_WATER_METERS="1"),
+    "sim-valve-closed":       app("water", "valves-1-closed", ALZ_SIM_HEADER="linked", ALZ_SIM_WATER_METERS="1", ALZ_SIM_VALVE_MAIN="closed"),
     # settings
+    "sim-settings-display":   app("settings", "linked-named", ALZ_SIM_HEADER="linked"),
+    "sim-settings-more-row":  app("settings", "linked-named", ALZ_SIM_HEADER="linked", ALZ_SIM_SCROLL_TO="card_display"),
+    "sim-display-more":       (["--open", "settings", "/display", "--settle", "2500"], dict(ALZ_SIM_SYSTEM_SLOTS="1")),
     "sim-settings-top":       app("settings", "linked-named"),
-    "sim-settings-installer": app("settings", "linked-named", ALZ_SIM_SCROLL_TO="row_installer_qr"),
     "sim-settings-unlinked":  app("settings", "unlinked-panel"),
     "sim-installer-qr-set":   app("installer_qr", "iqr-stored"),
     "sim-installer-qr-setup": app("installer_qr", "iqr-setup-default"),
@@ -133,6 +140,8 @@ SHOTS = {
     # 0.10.18 (#565): every look of the list: sensor art, Online / Offline / Late / Waiting pills (ALZ_SIM_DEVICE_MIX)
     "sim-water-devices-pills": app("systemconfig", "device-devices", ALZ_SIM_DEVICES="6", ALZ_SIM_DEVICE_MIX="1"),
     "sim-device-edit":        app("systemconfig", "device-edit", **ADD),
+    "sim-water-pulses-row":   app("systemconfig", "device-edit-water-meter", ALZ_SIM_WATER_METER="1"),
+    "sim-water-pulses-sheet": app("systemconfig", "device-pulses-water", ALZ_SIM_WATER_METER="1"),
     "sim-device-remove":      app("systemconfig", "device-remove", **ADD),
     "sim-leak-protection":    app("systemconfig", "device-leak", ALZ_SIM_VALVES="1", ALZ_SIM_LEAK_PROT="on", **ADD),
     # add a LoRa device on the panel
@@ -192,12 +201,16 @@ def scrub(name, png):
     img.save(png)
 
 
-# Leak alert pictures: the panel's own leak alert (AllianzLeakAlert, the v4 dialog) run through the simulator console with
+# Console pictures. Leak alerts: the panel's own leak alert (AllianzLeakAlert, the v4 dialog) run through the simulator console with
 # ALZ_SIM_LEAK_FLOW (store steps written to a file), then `os shot`. name: (steps, extra env)
 CONSOLE_SHOTS = {
     "sim-leak-dialog":  (["wet0", "wet"], {"ALZ_SIM_LEAK_VALVE": "open", "ALZ_SIM_HEADER": "linked"}),
     "sim-leak-stopped": (["wet0", "wet", "dry"], {"ALZ_SIM_LEAK_VALVE": "open", "ALZ_SIM_HEADER": "linked",
                          "ALZ_SIM_LEAK_RAISED_AGO_MIN": "25"}),
+    # The password field tapped: the on-screen keyboard opens. State wifi-chosen has sample network names; do not use
+    # wifi-bench-keys for a picture, it lists the real networks around the bench PC.
+    "sim-setup-wifi-typing": (["open alz_setup_wifi_gen /", "wait 2000", "os tap 750 250", "wait 1500"],
+                              {"ALZ_SIM_STATE": "wifi-chosen"}),
 }
 
 
@@ -235,13 +248,17 @@ def console_shot(sim, out, name):
     try:
         wait_for(lambda ln: ln.startswith("SIM|console ready"))
         cmd("wait 3000")
-        cmd("open alz_home_gen /")
-        cmd("wait 1500")
-        for i, s in enumerate(steps, 1):
-            open(flow, "w").write("%d-%s\n" % (i, s))
-            wait_for(lambda ln: "leak_flow step=" + s + " " in ln)
+        if steps[0].startswith("open "):      # plain console commands
+            for c in steps:
+                cmd(c)
+        else:                                  # leak flow steps
+            cmd("open alz_home_gen /")
             cmd("wait 1500")
-        cmd("wait 1500")
+            for i, st in enumerate(steps, 1):
+                open(flow, "w").write("%d-%s\n" % (i, st))
+                wait_for(lambda ln: "leak_flow step=" + st + " " in ln)
+                cmd("wait 1500")
+            cmd("wait 1500")
         cmd("os shot save " + raw)
         cmd("quit")
     except RuntimeError as e:

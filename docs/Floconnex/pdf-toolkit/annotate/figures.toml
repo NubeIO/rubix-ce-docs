@@ -21,19 +21,19 @@ out = "panel-leak.png"
 marks = [[345, 354, 1], [262, 458, 2], [522, 458, 3]]
 
 [[figure]]
-src = "app/U01-welcome.png"
+src = "app/G-welcome.png"
 out = "app-welcome.png"
-marks = [[90, 2138, 1], [180, 2282, 2]]
+marks = [[70, 1516, 1], [140, 1620, 2]]
 
 [[figure]]
-src = "app/U02-create-account.png"
+src = "app/G-create-account.png"
 out = "app-create-account.png"
-marks = [[1000, 536, 1], [1000, 731, 2], [1010, 1458, 3], [1000, 1944, 4]]
+marks = [[725, 393, 1], [725, 617, 2], [735, 1064, 3], [725, 1416, 4]]
 
 [[figure]]
-src = "app/U03-allow-alerts.png"
+src = "app/G-allow-alerts.png"
 out = "app-allow-alerts.png"
-marks = [[50, 943, 1], [90, 2138, 2], [370, 2282, 3]]
+marks = [[36, 784, 1], [70, 1516, 2], [280, 1620, 3]]
 
 [[figure]]
 src = "app/U06-link-panel.png"
@@ -41,33 +41,32 @@ out = "app-link-panel.png"
 marks = [[40, 421, 1], [90, 670, 2], [90, 2138, 3], [350, 2282, 4]]
 
 [[figure]]
-src = "app/V20-home-plus.png"
+src = "app/G-home.png"
 out = "app-home.png"
-marks = [[1030, 600, 1], [990, 1061, 2], [1036, 1292, 3], [852, 159, 4]]
+marks = [[745, 283, 1], [765, 1066, 2], [745, 470, 3]]
 
 [[figure]]
-src = "app/V20-leak-alert.png"
+src = "app/G-leak.png"
 out = "app-leak.png"
-marks = [[989, 1819, 1], [989, 2072, 2], [300, 2231, 3]]
+marks = [[720, 1324, 1], [720, 1508, 2], [218, 1624, 3]]
 
 [[figure]]
-src = "app/V20-close-sheet.png"
+src = "app/G-close-valve.png"
 out = "app-close-valve.png"
-marks = [[1000, 2001, 1], [380, 2160, 2]]
-
+marks = [[728, 1456, 1], [277, 1572, 2]]
 
 # ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
 [[figure]]
-src = "lcd/fx-settings-unlinked.png"
+src = "lcd/sim-settings-unlinked.png"
 out = "panel-settings-unlinked.png"
-marks = [[30, 161, 1], [110, 287, 2]]
+marks = [["No account linked", 1], ["Link this panel", 2]]
 
 # ---------- Floconnex Installer app 07b13f9, emulator (debug build, Demo data), 1080 x 2400 ----------
 # a clean demo status bar (9:41); the app header ends near y 240. Blurs: Panel IDs, addresses, IPs (demo values)
 [[figure]]
-src = "app/U04-no-home.png"
+src = "app/G-no-home.png"
 out = "app-no-home.png"
-marks = [[1025, 1346, 1], [1025, 1526, 2]]
+marks = [[735, 1319, 1]]
 
 [[figure]]
 src = "app/U05-your-home.png"
@@ -85,9 +84,9 @@ out = "app-invite.png"
 marks = [[95, 1271, 1], [1010, 1271, 2], [380, 1447, 3]]
 
 [[figure]]
-src = "app/V20-update-install.png"
+src = "app/G-update.png"
 out = "app-update.png"
-marks = [[1010, 727, 1], [990, 1212, 2], [62, 1212, 3]]
+marks = [[520, 240, 1], [745, 334, 2]]
 
 [[figure]]
 src = "lcd/P04-link-cannot-reach-cloud.png"
@@ -96,9 +95,11 @@ marks = [[370, 264, 1], [490, 396, 2], [800, 396, 3]]
 blurs = [[425, 340, 600, 364]]
 
 [[figure]]
-src = "lcd/P05-offline-notice.png"
+src = "lcd/P05-offline-notice.png"   # the notice only: the words are unchanged, the page behind it is not
 out = "panel-offline.png"
 marks = [[520, 96, 1]]
+crop = [130, 36, 900, 172]
+frame = "card"
 
 [[figure]]
 src = "lcd/P02-updating-notice.png"
@@ -122,7 +123,7 @@ marks = [["Home-WiFi", 1, "text#2"], ["Set up later", 2]]
 [[figure]]
 src = "lcd/sim-setup-wifi-typing.png"   # the password field tapped: the on-screen keyboard is open
 out = "panel-wifi-password.png"
-marks = [["Password", 1], ["Join", 2]]
+marks = [[540, 262, 1], [870, 455, 2]]
 
 [[figure]]
 src = "lcd/sim-setup-wifi-joined.png"
@@ -162,10 +163,9 @@ blanks = [[42, 543, 300, 562]]
 marks = [["Account", 1], ["System configuration", 2], ["About this panel", 3], [985, 470, 4]]
 
 [[figure]]
-src = "lcd/sim-settings-installer.png"
+src = "lcd/sim-settings-factory-row.png"
 out = "panel-settings-bottom.png"
-blanks = [[42, 543, 346, 562]]
-marks = [["Time & location", 1], ["Wi-Fi", 2], ["Installer access", 3]]
+marks = [["Set time automatically", 1], ["Wi-Fi", 2], ["Factory reset", 3, "~"]]
 
 [[figure]]
 src = "lcd/sim-home-battery-low.png"
@@ -180,7 +180,7 @@ marks = [["Sensor 1 battery", 1, "~right"]]
 [[figure]]
 src = "lcd/sim-water.png"
 out = "panel-water.png"
-marks = [[96, 150, 1], [100, 348, 2], [105, 536, 3], ["Leak sensors", 4]]
+marks = [["litres today", 1], ["Main water valve", 2], ["Close valve", 3], ["Leak sensors", 4]]
 
 [[figure]]
 src = "lcd/sim-valve-confirm.png"
@@ -213,7 +213,7 @@ marks = [["All water devices", 1, "right"], ["Leak protection", 2, "right"], ["C
 src = "lcd/sim-water-devices-pills.png"   # 0.10.18: sensor art; line 2 = a status pill with a coloured dot, then when it last reported (ALZ_SIM_DEVICE_MIX)
 out = "panel-water-devices.png"
 crop = "dialog"   # the step's dialog only: legible in print, shown beside its legend
-marks = [[308, 130, 1], [540, 302, 2], [598, 96, 3], ["Add device", 4, "right"]]
+marks = [[308, 130, 1], [552, 302, 2], [598, 96, 3], ["Add device", 4, "right"]]
 
 [[figure]]
 src = "lcd/sim-add-frequency.png"
@@ -303,7 +303,7 @@ marks = [["Close valve on leak", 1], ["Main water valve", 2, "above"], ["Any new
 src = "lcd/sim-about-uptodate.png"
 out = "panel-about-uptodate.png"
 blanks = [[286, 86, 992, 104]]   # the page subtitle above the card
-marks = [[304, 108, 1], ["Check for updates", 2], ["Running", 3, "right"], ["Automatic updates", 4, "right"]]
+marks = [[304, 108, 1], ["Check for updates", 2], ["Running", 3, "right"], [903, 503, 4]]
 crop = [284, 86, 992, 545]
 frame = "card"
 
@@ -359,24 +359,19 @@ out = "panel-place-quick-picks.png"
 marks = [[848, 80, 1], [790, 150, 2], [520, 118, 3]]
 
 [[figure]]
-src = "lcd/sim-place-results.png"
-out = "panel-place-results.png"
-marks = [[848, 80, 1], [848, 160, 2], [520, 118, 3]]
-
-[[figure]]
 src = "lcd/sim-place-address.png"
 out = "panel-place-address.png"
-marks = [[275, 38, 1], [848, 80, 2], [848, 160, 3]]
+marks = [[400, 38, 1], [848, 80, 2], [848, 160, 3]]
 
 [[figure]]
 src = "lcd/sim-place-after-pick.png"
 out = "panel-place-after-pick.png"
-marks = [[978, 246, 1]]
+marks = [["Location set to Richmond, VIC", 1], ["Change suburb", 2]]
 
 [[figure]]
 src = "lcd/sim-place-weather.png"
 out = "panel-place-weather.png"
-marks = [[480, 60, 1]]
+marks = [[400, 56, 1]]
 
 [[figure]]
 src = "lcd/sim-place-no-hits.png"
@@ -388,81 +383,67 @@ src = "lcd/sim-place-offline.png"
 out = "panel-place-offline.png"
 marks = [[385, 118, 1], [790, 150, 2]]
 
-# ---------- v10.18 shots, LIGHT theme (Pixel 6a, app main 0d53d150, demo home; panel 0.10.18) ----------
-# Light mode throughout (operator 2026-12-17). Raws: img/orig/app/L-*.png. Nothing private shows in them (no email,
-# Panel ID or IP; panel "Hallway panel", suburb "Manly, NSW", demo device names). L-join-* are the app's light
-# goldens (ST-APP-LORA-006 / 008), upscaled 786 -> 1080 wide.
+# ---------- Phone app: raws app/G-*.png are the app's light reference screenshots (786 wide), written by app_shots.py ----------
+# The other app/U*.png entries are phone screenshots of screens the app has no reference screenshot for.
 [[figure]]
-src = "app/L-lora-channel.png"
+src = "app/G-lora-channel.png"
 out = "app-lora-channel.png"
-marks = [[1010, 432, 1], [650, 1024, 2], [1015, 1135, 3]]
+marks = [[740, 230, 1], [450, 754, 2], [470, 896, 3]]
 
 [[figure]]
-src = "app/L-add-choose.png"
-out = "app-add-choose.png"
-marks = [[45, 568, 1], [1037, 899, 2], [250, 1808, 3]]
-
-[[figure]]
-src = "app/L-already-in-home.png"
+src = "app/G-already-in-home.png"
 out = "app-already-in-home.png"
-marks = [[950, 1180, 1], [900, 1392, 2], [640, 1612, 3]]
+marks = [[640, 711, 1], [655, 1013, 2], [466, 1173, 3]]
 
 [[figure]]
-src = "app/L-join-leak.png"
-out = "app-join-leak.png"
-marks = [[1030, 460, 1], [830, 1436, 2], [1030, 1893, 3]]
-
-[[figure]]
-src = "app/L-join-valve-used.png"
+src = "app/G-join-valve.png"
 out = "app-join-valve.png"
-marks = [[1030, 368, 1], [960, 1392, 2], [1030, 1893, 3]]
+marks = [[750, 268, 1], [699, 1013, 2], [750, 1378, 3]]
 
 [[figure]]
-src = "app/L-device-settings.png"
+src = "app/G-device-settings.png"
 out = "app-device-settings.png"
-marks = [[1037, 1056, 1], [1037, 1614, 2], [1037, 2158, 3]]
+marks = [[755, 773, 1], [755, 1179, 2], [755, 1571, 3]]
 
 [[figure]]
-src = "app/L-room-sheet.png"
+src = "app/G-room-sheet.png"
 out = "app-room-sheet.png"
-marks = [[1037, 1234, 1], [1037, 1926, 2], [1037, 2102, 3]]
+marks = [[755, 898, 1], [755, 1402, 2], [755, 1530, 3]]
 
 [[figure]]
-src = "app/L-panel-sheet.png"
+src = "app/G-panel-sheet.png"
 out = "app-panel-sheet.png"
-marks = [[900, 1036, 1], [900, 1372, 2], [900, 1596, 3]]
+marks = [[690, 769, 1], [690, 1057, 2], [690, 1204, 3]]
 
 [[figure]]
-src = "app/L-home-location.png"
+src = "app/G-home-location.png"
 out = "app-home-location.png"
-marks = [[1037, 526, 1], [800, 664, 2], [1045, 780, 3]]
+marks = [[715, 345, 1], [430, 575, 2], [715, 697, 3]]
 
 [[figure]]
-src = "app/L-rates.png"
+src = "app/G-rates.png"
 out = "app-rates.png"
-marks = [[30, 640, 1], [30, 1115, 2], [30, 1700, 3], [30, 1995, 4]]
+marks = [[30, 392, 1], [30, 727, 2], [30, 1020, 3], [30, 1209, 4]]
 
 [[figure]]
-src = "app/L-currency-sheet.png"
+src = "app/G-currency-sheet.png"
 out = "app-currency-sheet.png"
-marks = [[1037, 586, 1], [700, 930, 2], [700, 1850, 3]]
+marks = [[740, 348, 1], [500, 619, 2], [500, 1319, 3]]
 
 [[figure]]
-src = "app/L-currency-confirm.png"
+src = "app/G-currency-confirm.png"
 out = "app-currency-confirm.png"
-marks = [[940, 1040, 1], [900, 1500, 2], [700, 1720, 3]]
+marks = [[712, 730, 1], [690, 1075, 2], [500, 1219, 3]]
 
 [[figure]]
-src = "app/L-rooms.png"
+src = "app/G-rooms.png"
 out = "app-rooms.png"
-marks = [[1037, 402, 1], [808, 556, 2], [932, 556, 3], [541, 1172, 4]]
+marks = [[753, 215, 1], [579, 328, 2], [673, 328, 3], [335, 846, 4]]
 
 [[figure]]
-src = "lcd/V18-settings-display.png"
+src = "lcd/sim-settings-display.png"
 out = "panel-settings-display.png"
-marks = [[983, 540, 1], [983, 492, 2], [665, 448, 3]]
-blurs = [[296, 234, 352, 264], [90, 146, 200, 176], [222, 200, 350, 224]]
-
+marks = [["Temperature", 1], ["Theme", 2], ["Rates", 3], ["More display settings", 4]]
 
 # ---------- first-run setup of the panel (firmware simulator, light) ----------
 # The setup's Time zone step opens the city LIST (no suburb search there: that is Settings > Time & location, section 9.2).
@@ -477,22 +458,17 @@ src = "lcd/sim-setup-ready.png"
 out = "panel-setup-later.png"
 marks = [["One step left", 1, "~above"], ["Show what you need to do", 2], ["Continue to Home", 3], ["Radio frequency", 4, "~"]]
 
-# ---------- Add a device: the app's light screenshot goldens (app 4fca40ea, ST-APP-LORA-002/003/005/011/012; 786 -> 1080 wide) ----------
+# ---------- Add a device ----------
 # Each carries ONE disc: its step number in the strip (mockups.py step_strips).
 [[figure]]
-src = "app/L-lora-002-choose.png"
+src = "app/G-step-choose.png"
 out = "app-step-choose.png"
-marks = [[1022, 824, 1]]
+marks = [[740, 1619, 1]]
 
 [[figure]]
-src = "app/V20-add-id.png"
-out = "app-step-id.png"
-marks = [[1011, 1759, 2]]
-
-[[figure]]
-src = "app/V20-add-meter.png"
+src = "app/G-step-meter.png"
 out = "app-step-meter.png"
-marks = [[1003, 868, 3]]
+marks = [[745, 480, 1], [745, 800, 2], [745, 1242, 3]]
 
 # Panel: water meter's Meter pulses row and sheet (row 431), sim frames of dev/0.10.20.
 [[figure]]
@@ -506,47 +482,47 @@ blurs = [[600, 404, 702, 426]]
 src = "lcd/sim-water-pulses-sheet.png"
 out = "panel-water-pulses.png"
 crop = [302, 38, 722, 562]
-marks = [[672, 277, 1], [331, 497, 2], [692, 497, 3]]
+marks = [[672, 277, 1], [331, 497, 2], [700, 540, 3]]
 
-# A device's page (row 446): ST-APP-PROF-070 golden of dev/0.10.21 (5e59f209, with row 443's header picture), 786 -> 1080 wide, cropped under Open Water.
+# A device's page, cropped under Open Water.
 [[figure]]
-src = "app/V20-device-detail-water-meter.png"
+src = "app/G-device-page.png"
 out = "app-device-page.png"
-crop = [0, 0, 1080, 1900]
-marks = [[1037, 605, 1], [1037, 1044, 2], [1037, 1206, 3], [1037, 1371, 4], [1037, 1521, 5], [1037, 1768, 6]]
+crop = [0, 0, 786, 1383]
+marks = [[755, 440, 1], [755, 760, 2], [755, 878, 3], [755, 998, 4], [755, 1107, 5], [755, 1287, 6]]
 
-# Water meter setup (Litres per pulse, Reading now m3): ST-APP-LORA-070 golden of dev/0.10.20.
+# Water meter setup.
 [[figure]]
-src = "app/V20-add-water-meter.png"
+src = "app/G-step-water-meter.png"
 out = "app-step-water-meter.png"
-marks = [[1003, 868, 3]]
+marks = [[745, 480, 1], [745, 800, 2], [745, 1619, 3]]
 
 [[figure]]
-src = "app/V20-join-leak.png"
+src = "app/G-step-join.png"
 out = "app-step-join.png"
-marks = [[1003, 1924, 4]]
+marks = [[730, 1400, 2]]
 
-# ST-APP-LORA-047: the panel heard it.
+# The panel heard it.
 [[figure]]
-src = "app/V20-heard.png"
+src = "app/G-step-heard.png"
 out = "app-step-heard.png"
-marks = [[1003, 1940, 5]]
+marks = [[730, 1412, 3]]
 
 [[figure]]
-src = "app/L-lora-011-name-room.png"
+src = "app/G-step-name.png"
 out = "app-step-name.png"
-marks = [[1003, 824, 6]]
+marks = [[740, 1619, 4]]
 
 [[figure]]
-src = "app/L-lora-012-done.png"
+src = "app/G-step-done.png"
 out = "app-step-done.png"
-marks = [[1003, 2047, 7]]
+marks = [[500, 1620, 7]]
 
-# No label: the panel listens and lists what it heard (ST-APP-LORA-004).
+# No label: the panel listens and lists what it heard.
 [[figure]]
-src = "app/L-lora-004-find-button.png"
+src = "app/G-find-button.png"
 out = "app-find-button.png"
-marks = [[88, 934, 1], [110, 1401, 2]]
+marks = [[64, 680, 1], [80, 1020, 2]]
 
 # ---------- device cards: the button photos (app art, 600 x 600), one disc on the button ----------
 [[figure]]
@@ -571,27 +547,21 @@ disc = 44
 frame = "none"
 
 # ---------- Factory reset (16.2): the app dialogs (light) and the panel's own page (firmware simulator, light) ----------
-# App: the sheet (the app's golden), the two dialogs (FactoryResetWarningBody / FactoryResetConfirmBody on a scrim), the
-# "Panel is resetting" notice (its real string, drawn over the sheet: the app has no golden for the toast).
+# App: the panel sheet, the warning dialog and the Hold to reset dialog.
 [[figure]]
-src = "app/L-panel-sheet.png"
+src = "app/G-panel-sheet.png"
 out = "app-reset-1.png"
-marks = [[900, 1372, 1]]
+marks = [[690, 1057, 1]]
 
 [[figure]]
-src = "app/L-reset-warning.png"
+src = "app/G-reset-warning.png"
 out = "app-reset-2.png"
-marks = [[690, 1084, 2]]
+marks = [[690, 1382, 2]]
 
 [[figure]]
-src = "app/L-reset-confirm.png"
+src = "app/G-reset-hold.png"
 out = "app-reset-3.png"
-marks = [[690, 1040, 3]]
-
-[[figure]]
-src = "app/L-reset-toast.png"
-out = "app-reset-4.png"
-marks = [[900, 2200, 4]]
+marks = [[690, 981, 3]]
 
 # Panel: Settings row, the page as it opens, the button held, the restart.
 [[figure]]
@@ -615,26 +585,73 @@ src = "lcd/sim-factory-reset-resetting.png"
 out = "panel-reset-4.png"
 marks = [["Telling your home", 4, "above~"]]
 
-
-# ---------- v0.10.20 app (dev/0.10.20 = 9fa5b5a2): Roborazzi goldens of the app, light theme, demo data, 786 -> 1080 wide ----------
-# Raws: img/orig/app/V20-*.png (ST-APP-PROF-105 / -025, HOME-837 / -118, LORA-048 / -049 / -002 / -003 / -005 / -006 / -047 / -012, LEAK-101, WATER-109)
+# ---------- Devices, radio channel, leak, water and electricity ----------
 [[figure]]
-src = "app/V20-devices-hub.png"
+src = "app/G-devices-hub.png"
 out = "app-devices-hub.png"
-marks = [[1000, 626, 1], [992, 1429, 2], [992, 58, 3]]
+marks = [[715, 462, 1], [722, 1047, 2], [640, 140, 3]]
 
 [[figure]]
-src = "app/V20-onboard-channel.png"
+src = "app/G-onboard-channel.png"
 out = "app-onboard-channel.png"
-marks = [[1040, 1179, 1], [1028, 1762, 2], [760, 1937, 3]]
+marks = [[750, 975, 1], [720, 1451, 2], [520, 1580, 3]]
 
 [[figure]]
-src = "app/V20-onboard-channel-set.png"
+src = "app/G-onboard-channel-set.png"
 out = "app-onboard-channel-set.png"
-marks = [[1010, 588, 1], [990, 723, 2], [990, 899, 3]]
-crop = [0, 0, 1080, 1150]
+marks = [[520, 550, 1], [720, 649, 2], [520, 778, 3]]
+crop = [0, 0, 786, 841]
 
 [[figure]]
-src = "app/V20-dry-popup.png"
+src = "app/G-dry-popup.png"
 out = "app-dry-popup.png"
-marks = [[735, 1135, 1], [960, 1531, 2], [760, 1706, 3]]
+marks = [[535, 826, 1], [699, 1114, 2], [553, 1242, 3]]
+
+[[figure]]
+src = "app/G-water.png"
+out = "app-water.png"
+marks = [[745, 241, 1], [745, 938, 2], [745, 1179, 3], [745, 1451, 4]]
+
+[[figure]]
+src = "app/G-electrical.png"
+out = "app-electrical.png"
+marks = [[745, 239, 1], [745, 912, 2], [745, 1201, 3], [745, 1581, 4]]
+
+[[figure]]
+src = "app/G-step-water-meter.png"
+out = "app-strip-meter.png"
+marks = [[740, 1619, 5]]
+
+[[figure]]
+src = "app/G-meter-summary.png"
+out = "app-strip-summary.png"
+marks = [[740, 1619, 6]]
+
+[[figure]]
+src = "app/G-meter-summary.png"
+out = "app-meter-summary.png"
+marks = [[745, 330, 1], [745, 1619, 2]]
+
+# 0.10.23 (simulator, sample data)
+[[figure]]
+src = "lcd/sim-electrical.png"
+out = "panel-electrical.png"
+marks = [["kWh today", 1], ["Now", 2, "~text"], ["Top meters", 3], ["Home consumption", 4]]
+
+[[figure]]
+src = "lcd/sim-health.png"
+out = "panel-health.png"
+marks = [["Home health score", 1], ["Weather exposure", 2], ["Water use much higher", 3, "~text"]]
+
+[[figure]]
+src = "lcd/sim-place-current.png"
+out = "panel-place-current.png"
+crop = "dialog"
+marks = [["CURRENT LOCATION", 1], ["Set your suburb", 2, "#2"]]
+
+[[figure]]
+src = "lcd/sim-display-more.png"
+out = "panel-display-more.png"
+marks = [["Screen off at night", 1, "right"], ["Off from", 2, "right"], ["On again at", 3, "right"]]
+crop = [284, 106, 992, 520]
+frame = "card"

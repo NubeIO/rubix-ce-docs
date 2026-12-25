@@ -27,14 +27,16 @@
 648	168	352	56	1	
 778	184	23	24	0	
 809	185	60	21	0	Change
-648	240	352	74	1	
-668	258	312	38	0	Your home uses this zone once you link the app.
+648	240	352	115	1	
+664	256	24	24	0	
+700	256	280	22	0	Used by your home
+700	282	280	57	0	When you link the Floconnex app, your home uses ...
 429	548	66	18	0	Step 3 of 4
 505	552	10	10	1	
 525	552	10	10	1	
 545	552	30	10	1	
 585	552	10	10	1	
-867	26	133	36	0	
+865	26	133	36	0	
 0	0	1024	600	1	
 302	24	420	552	1	
 325	47	97	27	0	Time zone
