@@ -423,18 +423,18 @@ The sensor only counts pulses. The panel needs to know how much water one pulse 
 **On the wall panel:**
 
 1. **Open Settings › System configuration › Water** and tap the water meter.
-2. **Read the Meter pulses row.** It says *5 L/pulse · default*, or for example *0.5 L/pulse · set by you* once you have set it. Tap it.
-3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Pick **0.5**, **1**, **5** or **10** L/pulse from the **Preset** list, or choose **Custom** and type your own number in **Litres per pulse (L/pulse)**.
+2. **Read the Meter pulses row.** It says how much water one pulse means, for example *0.5 L/pulse*. *5 L/pulse · not set* means nobody has set it yet, and the panel counts 5 litres for each pulse. Tap the row.
+3. **Pick a preset or type a value.** The sheet **Meter pulses** says *The L/pulse value is on the meter's dial, e.g. 1 imp = 0.5 L.* Pick **0.5**, **1**, **5**, **10** or **100** L/pulse from the **Preset** list, or choose **Custom** and type your own number in **Litres per pulse (L/pulse)**.
 4. **Tap Save.** The panel shows *Meter pulses saved*. The sheet says *Applies to new readings from now on. Past readings keep their value.*
-5. **To go back,** tap **Reset to default (5 L)**. The panel shows *Meter pulses back to default*. **Cancel** closes the sheet and changes nothing.
+5. **To go back,** tap **Reset to default (0.5 L)**. The panel shows *Meter pulses back to default*. **Cancel** closes the sheet and changes nothing.
 
 <img src={require("./img/fig/panel-water-pulses-row.png").default} width="320" alt="Meter pulses on the water meter's sheet." />
 
-*Figure @water-pulses-row: The water meter's sheet.* 1 = **Meter pulses**: *5 L/pulse · default*.
+*Figure @water-pulses-row: The water meter's sheet.* 1 = **Meter pulses**: *0.5 L/pulse*.
 
 <img src={require("./img/fig/panel-water-pulses.png").default} width="320" alt="The Meter pulses sheet." />
 
-*Figure @water-pulses: Meter pulses.* 1 = **Litres per pulse (L/pulse)**. 2 = **Reset to default (5 L)**. 3 = **Save**.
+*Figure @water-pulses: Meter pulses.* 1 = **Litres per pulse (L/pulse)**. 2 = **Reset to default (0.5 L)**. 3 = **Save**.
 
 #### Check it works
 
@@ -578,7 +578,7 @@ The **Status** card has one row for each of these:
 | **Signal to panel** | How well the panel hears the device: **Good**, **Fair** or **Weak**. The app adds the exact level when it knows it, for example *Good · −62 dBm*. | **Weak:** move the device or the wall panel closer to each other, away from metal and thick walls. |
 | **Last heard** | When the panel last got a report: *just now*, *7 min ago*, *3 h ago* or *2 d ago*. | A device reports about every 2 minutes (a valve, about every 15 minutes). A much older time goes with **Offline**. |
 | **LoRa ID** | The 8-character ID printed on the device label, when the app knows it. The copy button next to it copies the ID. | Use it to find the device, or give it to support if they ask. |
-| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *5 L/pulse · default*), or the imp/kWh of an electrical meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
+| **Pulse constant** | Meters only: the litres per pulse of a water meter (for example *0.5 L/pulse*), or the imp/kWh of an electrical meter. Only the home owner can change it. | Tap it to open the sheet (see *Change the litres per pulse later* in 8.3, and 8.4). The new value applies to new readings from now on. |
 
 Under **Actions**, the row opens the part of the app that uses the device. Below it, **Device settings** opens the settings of the device itself (name, room, remove: section 8.7).
 
@@ -657,7 +657,7 @@ A meter sensor that reports but cannot count shows an amber word instead of **On
 
 | The row says | What it means | What to do |
 |---|---|---|
-| **Wrong sensor type** | The sensor was added as the wrong kind of meter: a water sensor as an electrical meter, or the other way round. | In the app, remove it (section 8.7) and add it again as the right kind. |
+| **Check sensor type** | A water sensor is on a device that was added as an electrical meter, or the other way round. Tap the row: *Should be Water (current: Electrical)* or *Should be Electrical (current: Water)* says which type it should be and which type the sensor is. The app says the same on the device's page. | Check that the right sensor is on this meter. If it is, ask your installer. |
 | **No reading** | The sensor is connected but sends no count. | Check the sensor head is fitted firmly on the meter. |
 
 ## 9.3 Settings
@@ -749,7 +749,7 @@ Under the chart are the **overnight check** (*No hidden leaks*), this month's co
 
 Further down are your budget, **Alert me when power is high** (only the home owner can change it) and, with two or more meters, **Where it goes**.
 
-**How the numbers read.** Water under 1,000 litres shows in whole litres (*30 L*), from 1,000 litres in kilolitres (*2.74 kL*). Electricity shows in kWh (*0.09 kWh*, *109.8 kWh*) and from 1,000 kWh in MWh (*1.25 MWh*). When a cost includes a fixed charge (section 10.5), it says **incl. supply** or **incl. service charges**.
+**How the numbers read.** Water under 1,000 litres shows in whole litres (*30 L*), from 1,000 litres in kilolitres (*2.74 kL*). Electrical use shows in kWh (*0.09 kWh*, *109.8 kWh*) and from 1,000 kWh in MWh (*1.25 MWh*). When a cost includes a fixed charge (section 10.5), it says **incl. supply** or **incl. service charges**.
 
 ## 9.8 Home health score
 
