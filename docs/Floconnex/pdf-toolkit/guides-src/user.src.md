@@ -550,7 +550,7 @@ Is the valve new, or was it used on a panel before? The app has two tabs: **New 
 #### Check it works
 
 - **In the app:** the valve shows as **Waiting to join** until the panel hears it, then **Online**. The valve checks in about every 15 minutes, so its state (open or closed) can take that long to show. Home then has a **Main water valve** card with **Close** or **Open**.
-- **On the wall panel:** open **Water**. The **Main water valve** card shows **Open** or **Closed**, with **Close valve** or **Open valve**. Before the valve's first report the valve window says **No position**.
+- **On the wall panel:** open **Water**. The **Main water valve** card shows **Open** or **Closed**, with **Close valve** or **Open valve**. Before the valve's first report the valve window says **No position**. In a home without a valve the card says **No valve**, and **Add valve** starts adding one on the panel.
 - **Quick test.** Close the valve from the app or the panel (chapter 12), wait for **Closed**, then open it again. It can take a few minutes; after 5 minutes without an answer you see **Not confirmed** (chapter 12). During a leak, closing in the app is a 1-second hold (chapter 11). Closing cuts your water, so tell the people at home first.
 
 #### If something goes wrong with the valve
@@ -644,6 +644,8 @@ Sections 9.1 to 9.5 are about the wall panel, 9.6 to 9.8 about the app.
 *Figure @water: Water.* 1 = water used today. 2 = the valve: **Open** or **Closed**. 3 = **Close valve** / **Open valve**. 4 = the leak sensors: **Dry** or **Leak**.
 
 The page also shows the flow now, **Cost today**, the leak check, what you paid **yesterday**, in the **last 7 days** and **this month**, and today's use hour by hour. A leak sensor shows its room.
+
+Tap the chip at the top of the page to see what each water meter counted today. To close the list, pull it down by the bar at its top, or tap **X**.
 
 To see every water device the panel knows, open **Settings › System configuration › Water › All water devices**.
 
@@ -1010,7 +1012,7 @@ Within about a minute of a sensor getting wet, the panel shows where the leak is
 ## 12.1 On the wall panel
 
 1. **On Home, tap the Water tile.** The **Main water valve** card shows **Open** or **Closed**.
-2. **Tap Close valve** (Figure @water, 3). The panel asks to confirm.
+2. **Tap Close valve** (Figure @water, 3). The panel asks to confirm. Its picture shows the valve on the pipe; the water in it moves while the valve is open.
 
 <img src={require("./img/fig/panel-valve-confirm.png").default} width="320" alt="Confirm closing the valve." />
 
