@@ -707,7 +707,7 @@ If the panel says *This panel has no support service.*, contact your Floconnex c
 - costs for yesterday, the last 7 days and this month;
 - **Home consumption** hour by hour. Tap a bar to read that hour.
 
-When your rates have a fixed daily charge, the **Costs** title says **including daily supply** (on the **Water** page, **including service charges**), and the **Cost today** tile shows the charge, for example *incl. A$1.12 supply* or *incl. A$1.71 service*.
+When your rates have a fixed daily charge, the **Costs** title says **Including daily supply** (on the **Water** page, **Including service charges**), and the **Cost today** tile shows the charge, for example *Incl. A$1.12 supply* or *Incl. A$1.71 service*.
 
 ![The panel's Electrical page.](img/fig/panel-electrical.png)
 
@@ -792,11 +792,11 @@ The unit changes the temperature on the **Weather** tile and page, the forecast 
 
 </div>
 
-**Screen off at night.** On the same **Display** card, tap **More display settings**. **Screen off at night** is **On** to begin with, with **Off from** 22:00 and **On again at** 06:00. Tap a row to change it. At night the first touch lights the clock screen and a second touch opens the panel; a wet leak sensor keeps the screen lit.
+**Screen off at night.** On the same **Display** card, tap **More display settings**. **Screen off at night** is **On** to begin with, from **22:00** to **06:00**. Tap a time to change it; the switch beside it turns this off. At night the first touch lights the clock screen and a second touch opens the panel; a wet leak sensor keeps the screen lit.
 
 ![More display settings.](img/fig/panel-display-more.png)
 
-*Figure @panel-display-more: More display settings.* 1 = **Screen off at night**. 2 = **Off from**. 3 = **On again at**.
+*Figure @panel-display-more: More display settings.* 1 = **Screen off at night**. 2 = when the screen goes off. 3 = when it may light again.
 
 ## 10.2 Set the time zone
 
@@ -1197,6 +1197,16 @@ A factory reset is a hard reset, as before selling the panel or starting over. I
 
 **Settings › Delete home** removes the home for everyone in it, with its devices and history, and unlinks its panel. Only the owner can do this, and you type the home name to confirm. **It cannot be undone.**
 
+## 16.4 Delete your account
+
+**Settings › Delete account**, the last row in the app, deletes your own account. Type your password to confirm.
+
+- You are signed out on every phone.
+- A home where only you live is deleted, with its devices and all its history. You lose it at once; our server erases the data 30 days later.
+- You leave the homes of other people. Their homes stay.
+
+If other people live in a home you own, the app asks you to make someone else the owner first, or to delete that home. **You cannot undo this in the app.** The wall panel keeps its Wi-Fi and is not factory reset.
+
 # 17. Batteries
 
 The sensors and the valve run on batteries. The panel tells you when one is low.
@@ -1285,8 +1295,9 @@ Each sensor and the valve reports its battery voltage. The panel shows it as a p
 | Software update | **Settings › About this panel** | **Settings › Device updates** (owner) |
 | Remote support | **Settings › Remote support** | none |
 | Unlink, rename, factory reset | **Settings › Factory reset** | **Settings › Devices › the panel card** (owner) |
+| Delete your account | none | **Settings › Delete account** (each person) |
 
-*Last reviewed 2026-12-24.*
+*Last reviewed 2026-12-29.*
 
 # Appendix C: Terms
 

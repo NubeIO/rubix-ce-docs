@@ -68,16 +68,16 @@
 929	128	38	18	0	4 new
 704	179	273	1	1	
 704	196	8	8	1	
-720	190	257	20	0	No leaks detected in the last 30 days.
-704	226	273	1	1	
-704	243	8	8	1	
-720	237	257	60	0	Thunderstorms forecast for Saturday. Check gutte...
-704	313	273	1	1	
-704	330	8	8	1	
-720	324	257	40	0	Air conditioning used 39% of today\u2019s electricity...
-704	380	273	1	1	
-704	397	8	8	1	
-720	391	257	40	0	Water use is down 8% on September.
+720	190	257	18	0	No leaks detected in the last 30 days.
+704	224	273	1	1	
+704	241	8	8	1	
+720	235	257	58	0	Thunderstorms forecast for Saturday. Check gutte...
+704	309	273	1	1	
+704	326	8	8	1	
+720	320	257	38	0	Air conditioning used 39% of today\u2019s electricity...
+704	374	273	1	1	
+704	391	8	8	1	
+720	385	257	18	0	Water use is down 8% on September.
 26	522	972	56	1	
 47	538	24	24	0	
 85	540	165	20	0	Your home is protected
@@ -93,7 +93,7 @@
 407	270	210	92	0	
 442	372	140	17	0	Your room, one touch.
 392	425	240	6	1	
-392	425	230	6	1	
+392	425	231	6	1	
 393	508	15	17	0	by
 420	471	210	92	0	
 420	471	210	92	0	
