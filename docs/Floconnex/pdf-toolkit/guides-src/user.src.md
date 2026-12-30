@@ -350,7 +350,7 @@ The leak sensor is a small disc. It sends a message at once when its probes touc
 #### Check it works
 
 - **In the app:** the sensor shows on **Settings › Devices** and on the Water page as **Dry**. Its card says **Waiting to join** until the panel hears its first report, then **Online**. The first report comes in about 2 minutes.
-- **On the wall panel:** open **Water**. The sensor shows under the leak sensors as **Dry**. In **Settings › System configuration › Water › All water devices** it shows **Online**.
+- **On the wall panel:** open **Water**. The sensor shows under the leak sensors as **Dry**. In **Settings › System configuration › Water › Water devices** it shows **Online**.
 - **Quick test.** Touch the probes with a wet cloth. Within about a minute the panel shows where the leak is and your phone gets the leak alert (chapter 11). Dry the probes. The panel says the room *is dry again*; tap **OK**, and in the app tap **Acknowledge**. The valve closes only if **Close valve on leak** is on.
 
 #### If something goes wrong with the leak sensor
@@ -439,7 +439,7 @@ The sensor only counts pulses. The panel needs to know how much water one pulse 
 #### Check it works
 
 - **In the app:** the sensor shows as **Waiting to join** until the panel hears it, then **Online**. Its first reading comes in about 2 minutes. Then the water figures on Home and the Water page rise as water passes the meter.
-- **On the wall panel:** **Water** shows the water used today. In **Settings › System configuration › Water › All water devices** the sensor shows **Online**.
+- **On the wall panel:** **Water** shows the water used today. In **Settings › System configuration › Water › Water devices** the sensor shows **Online**.
 - **Quick test.** Run a tap for a minute. Within a few minutes the litres used go up. If they do not, check the **pulse constant** against your meter.
 
 #### If something goes wrong with the water meter sensor
@@ -647,15 +647,15 @@ The page also shows the flow now, **Cost today**, the leak check, what you paid 
 
 Tap the chip at the top of the page to see what each water meter counted today. To close the list, pull it down by the bar at its top, or tap **X**.
 
-To see every water device the panel knows, open **Settings › System configuration › Water › All water devices**.
+To see every water device the panel knows, open **Settings › System configuration › Water › Water devices**.
 
-![The All water devices list.](img/fig/panel-water-devices.png)
+![The Water devices list.](img/fig/panel-water-devices.png)
 
-*Figure @water-devices: All water devices.* 1 = the device picture: a leak sensor, a water meter or a valve. 2 = the status pill (second line). 3 = the battery and signal. 4 = **Add device**.
+*Figure @water-devices: Water devices.* 1 = the device picture: a leak sensor, a water meter or a valve. 2 = the status pill (second line). 3 = the battery and signal. 4 = **Add device**. To close the list, tap **X**.
 
-Each row has two lines. Under each name, a coloured dot and word show **Online** (green), **Late** (amber), **Offline** (red) or **Waiting** (grey), then when it last reported. **Online** means it reported recently, **Late** means it has been quiet longer than usual, **Offline** means the panel has not heard it for a long time, and **Waiting** means a new device that has not sent its first message yet.
+Each row has two lines. Under each name, a coloured dot and word show **Online** (green), **Waiting** (grey) or **Offline** (red), then when it last reported. **Online** means it reported recently. **Waiting** means the panel waits for its next message, or for the first one of a new device. After 15 minutes without a message (a water valve: about 52 minutes) it says **Offline**. The battery shows its percentage only at 20 % or less.
 
-A meter sensor that reports but cannot count shows an amber word instead of **Online** or **Late**:
+A meter sensor that reports but cannot count shows an amber word instead of **Online**:
 
 | The row says | What it means | What to do |
 |---|---|---|
@@ -1224,11 +1224,11 @@ The sensors and the valve run on batteries. The panel tells you when one is low.
 | 20 % or less | The bar on Home names the device, for example *Water meter battery low (15 %)*. | Leak sensor: fit a new battery of the same type (printed inside the cover). Meter sensors and the valve: contact your Floconnex contact person. |
 | 10 % or less, leak sensor or valve | **Battery almost empty** · *Replace it now*. | Replace it now. |
 
-The message goes away when the battery reports more than 20 % again. Every battery is listed in **Settings › System configuration**, under **All water devices**. The full table is in *Appendix A*.
+The message goes away when the battery reports more than 20 % again. Every battery is listed in **Settings › System configuration**, under **Water devices** and **Electrical devices**. The full table is in *Appendix A*.
 
 ## 17.1 Devices in the app
 
-**Settings › Devices** in the app is your panel's page (Figure @devices-hub): *1 panel · N devices*, the panel and, under **Devices on this panel**, each device as **Online** or **Offline**, the same as the panel. Each device also shows its battery and its radio signal, **Good**, **Fair** or **Weak**, as the panel does. A device the panel has not heard yet says *Waiting for the panel to hear it*. Just added a device? It shows **Online** as soon as the panel hears it. If it stays **Offline**, wait for its next report (a sensor: about 2 minutes; the valve: about 15 minutes) and check the panel: **Settings › System configuration › Water › All water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
+**Settings › Devices** in the app is your panel's page (Figure @devices-hub): *1 panel · N devices*, the panel and, under **Devices on this panel**, each device as **Online** or **Offline**, the same as the panel. Each device also shows its battery and its radio signal, **Good**, **Fair** or **Weak**, as the panel does. A device the panel has not heard yet says *Waiting for the panel to hear it*. Just added a device? It shows **Online** as soon as the panel hears it. If it stays **Offline**, wait for its next report (a sensor: about 2 minutes; the valve: about 15 minutes) and check the panel: **Settings › System configuration › Water › Water devices**. A device the panel has not heard for a while needs a new battery or must move closer to the panel.
 
 # 18. Look after your kit
 
