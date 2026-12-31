@@ -50,8 +50,8 @@ LEAK_ID, METER_ID = "A1C0B2D3", "B4C0D5E6"
 # at = (x, baseline) of the new text, x is the centre when "mid" is set.
 RETOUCH = {
     "devices-hub": [
-        dict(box=(180, 708, 330, 737), print="a3c81d2e48a2", size=26, new=LEAK_ID, font="mono", at=(184, 731)),
-        dict(box=(180, 901, 330, 930), print="2b7404b20137", size=26, new=METER_ID, font="mono", at=(184, 924)),
+        dict(box=(180, 708, 330, 737), print="a95fce782a02", size=26, new=LEAK_ID, font="mono", at=(184, 731)),
+        dict(box=(180, 901, 330, 930), print="88031ce87b16", size=26, new=METER_ID, font="mono", at=(184, 924)),
     ],
     "device-page": [
         dict(box=(28, 108, 570, 182), print="f822022ef780", size=66, new="Water meter", font="Bold", at=(33, 164)),
@@ -60,23 +60,20 @@ RETOUCH = {
         dict(box=(56, 1196, 300, 1238), print="8435d64d4bd3", size=34, new=LEAK_ID, font="Regular", at=(64, 1228)),
     ],
     "find-button": [
-        dict(box=(232, 931, 640, 964), print="fea9798ca1c3", size=26,
-             new="Ends in %s. Check the label." % LEAK_ID[-4:], font="Regular", at=(237, 955)),
+        dict(box=(140, 545, 400, 590), print="cf27f9343f41", size=33, new="Ends in %s" % LEAK_ID[-4:], font="SemiBold", at=(144, 578)),
     ],
     "panel-sheet": [
-        dict(box=(200, 315, 590, 368), print="14e1f7636116", size=39, new="Hallway panel", font="Bold",
-             at=(393, 355), mid=True),
-        dict(box=(120, 535, 500, 585), print="d72ea4645b2f", size=33, new="Hallway panel", font="Regular",
-             at=(129, 571)),
+        dict(box=(185, 112, 560, 172), print="8cb1b3b15ef4", size=39, new="Hallway panel", font="SemiBold", at=(190, 154)),
+        dict(box=(104, 572, 680, 625), print="1f86e8186293", size=33, new="Hallway panel", font="Regular", at=(112, 611)),
     ],
 }
 
 # The panel-sheet golden was taken with a panel too old for a reset, so that row is greyed out. The guide
 # shows the usual state: undo the fade over the row and write the normal line (app string
 # devices_panel_factory_reset_subtitle) under the title.
-RESET_ROW = (100, 772, 686, 920)
-RESET_SUB = dict(box=(222, 836, 610, 908), print="5258aaf8665d", size=25,
-                 new="Erase the panel and start over", font="Regular", at=(224, 861))
+RESET_ROW = (100, 806, 700, 962)
+RESET_SUB = dict(box=(205, 874, 620, 948), print="f6543cbd7db3", size=25,
+                 new="Erase the panel and start over", font="Regular", at=(208, 899))
 FADE = 0.45
 
 
@@ -120,7 +117,7 @@ def retouch(img, name):
         check(img, name, s)
     if name == "panel-sheet":
         # the line under "Unlink this panel": the model for the new line's colour
-        sub_colour = ink(img, (222, 1000, 610, 1032))
+        sub_colour = ink(img, (205, 1042, 620, 1076))
         check(img, name, RESET_SUB)
         row = img.crop(RESET_ROW)
         bg = row.getpixel((0, 0))

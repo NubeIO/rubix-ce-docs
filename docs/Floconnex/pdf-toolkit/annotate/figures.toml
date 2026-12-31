@@ -53,7 +53,7 @@ marks = [[720, 1324, 1], [720, 1508, 2], [218, 1624, 3]]
 [[figure]]
 src = "app/G-close-valve.png"
 out = "app-close-valve.png"
-marks = [[728, 1456, 1], [277, 1572, 2]]
+marks = [[701, 985, 1], [138, 1021, 2]]
 
 # ---------- wall panel, from the firmware simulator (sim_shots.py) ----------
 [[figure]]
@@ -393,7 +393,7 @@ marks = [[740, 230, 1], [450, 754, 2], [470, 896, 3]]
 [[figure]]
 src = "app/G-already-in-home.png"
 out = "app-already-in-home.png"
-marks = [[640, 711, 1], [655, 1013, 2], [466, 1173, 3]]
+marks = [[640, 711, 1], [708, 940, 2], [167, 987, 3]]
 
 [[figure]]
 src = "app/G-join-valve.png"
@@ -408,12 +408,12 @@ marks = [[755, 773, 1], [755, 1179, 2], [755, 1571, 3]]
 [[figure]]
 src = "app/G-room-sheet.png"
 out = "app-room-sheet.png"
-marks = [[755, 898, 1], [755, 1402, 2], [755, 1530, 3]]
+marks = [[755, 940, 1], [755, 1208, 2], [755, 1605, 3]]
 
 [[figure]]
 src = "app/G-panel-sheet.png"
 out = "app-panel-sheet.png"
-marks = [[690, 769, 1], [690, 1057, 2], [690, 1204, 3]]
+marks = [[690, 859, 1], [690, 1131, 2], [690, 1296, 3]]
 
 [[figure]]
 src = "app/G-home-location.png"
@@ -428,12 +428,12 @@ marks = [[30, 392, 1], [30, 727, 2], [30, 1020, 3], [30, 1209, 4]]
 [[figure]]
 src = "app/G-currency-sheet.png"
 out = "app-currency-sheet.png"
-marks = [[740, 348, 1], [500, 619, 2], [500, 1319, 3]]
+marks = [[740, 462, 1], [500, 650, 2], [500, 1319, 3]]
 
 [[figure]]
 src = "app/G-currency-confirm.png"
 out = "app-currency-confirm.png"
-marks = [[712, 730, 1], [690, 1075, 2], [500, 1219, 3]]
+marks = [[712, 730, 1], [690, 1032, 2], [281, 1153, 3]]
 
 [[figure]]
 src = "app/G-rooms.png"
@@ -487,8 +487,8 @@ marks = [[672, 277, 1], [331, 497, 2], [700, 540, 3]]
 [[figure]]
 src = "app/G-device-page.png"
 out = "app-device-page.png"
-crop = [0, 0, 786, 1383]
-marks = [[755, 440, 1], [755, 760, 2], [755, 878, 3], [755, 998, 4], [755, 1107, 5], [755, 1287, 6]]
+crop = [0, 0, 786, 1460]
+marks = [[755, 440, 1], [755, 840, 2], [755, 958, 3], [755, 1079, 4], [755, 1190, 5], [755, 1366, 6]]
 
 # Water meter setup.
 [[figure]]
@@ -521,7 +521,7 @@ marks = [[500, 1620, 7]]
 [[figure]]
 src = "app/G-find-button.png"
 out = "app-find-button.png"
-marks = [[64, 680, 1], [80, 1020, 2]]
+marks = [[730, 388, 1], [730, 616, 2], [61, 1517, 3]]
 
 # ---------- device cards: the button photos (app art, 600 x 600), one disc on the button ----------
 [[figure]]
@@ -550,17 +550,17 @@ frame = "none"
 [[figure]]
 src = "app/G-panel-sheet.png"
 out = "app-reset-1.png"
-marks = [[690, 1057, 1]]
+marks = [[690, 1131, 1]]
 
 [[figure]]
 src = "app/G-reset-warning.png"
 out = "app-reset-2.png"
-marks = [[690, 1382, 2]]
+marks = [[690, 1311, 2]]
 
 [[figure]]
 src = "app/G-reset-hold.png"
 out = "app-reset-3.png"
-marks = [[690, 981, 3]]
+marks = [[690, 921, 3]]
 
 # Panel: Settings row, the page as it opens, the button held, the restart.
 [[figure]]
