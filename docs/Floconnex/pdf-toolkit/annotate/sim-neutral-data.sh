@@ -15,11 +15,15 @@ sed -i -E 's/"Sim water meter"/"Water meter"/g; s/"MainValve"/"Main water valve"
 # the listed sample devices: A1C0B2D3 (+ row); the device the add flow adds: B4C0D5E6 (a new address)
 sed -i -E 's/setAddress\("[0-9A-F]{8}"\)/setAddress("B4C0D5E6")/; s/(kFirst = )0x[0-9A-F]{8}u/\10xA1C0B2D3u/; s/(d\.id = )0x[0-9A-F]{8}u;/\10xA1C0B2D3u;/' "$S/ActiveProductSim.cpp"
 sed -i -E 's/(kSampleAddress = )0x[0-9A-F]{8}u/\10xA1C0B2D3u/' "$S/SimDeviceService.cpp"
+# the water meter of the "Meter pulses" row (named constant since panel 0.10.25): the address its device sheet shows
+sed -i -E 's/(kWaterMeterAddress = )0x[0-9A-F]{8}u/\10xA1C0B2D5u/' "$S/SimDeviceService.cpp"
+# ... with the value a new meter is stored with since panel 0.10.25 (0.5 L/pulse), as the figure's caption says, not "not set"
+sed -i -E '/struct SimWaterPulses/,/bool read/s/std::int32_t value = 0;/std::int32_t value = u::meter_pulse::specOf(u::PulseKind::Water).start;/' "$S/ActiveProductSim.cpp"
 sed -i -E 's/\{"Main", "Kitchen", "Garden"/{"Main water valve", "Kitchen", "Garden"/; s/\{"Main valve", "Water valve"/{"Main water valve", "Water valve"/' "$S/SimDeviceService.cpp"
 # the name the add flow types: ALZ_SIM_ADD_NAME (the meter and valve shots), else the sample "Laundry leak"
 grep -q ALZ_SIM_ADD_NAME "$S/ActiveProductSim.cpp" || sed -i 's/f\.setName("Laundry leak"); f\.setRoom(3);/f.setName(std::getenv("ALZ_SIM_ADD_NAME") != nullptr ? std::getenv("ALZ_SIM_ADD_NAME") : "Laundry leak"); f.setRoom(3);/' "$S/ActiveProductSim.cpp"
-# sample valves: the first one is the "Main water valve"
-sed -i 's/std::snprintf(d\.name, sizeof d\.name, "Valve %d", i + 1);/std::snprintf(d.name, sizeof d.name, i == n - valveCount() ? "Main water valve" : "Valve %d", i + 1);/' "$S/SimDeviceService.cpp"
+# sample valves: the first one is the "Main water valve" (not in simBadges, panel 0.10.33: it does not know the number of devices)
+sed -i '/static void simBadges/,/^}/!s/std::snprintf(d\.name, sizeof d\.name, "Valve %d", i + 1);/std::snprintf(d.name, sizeof d.name, i == n - valveCount() ? "Main water valve" : "Valve %d", i + 1);/' "$S/SimDeviceService.cpp"
 # sim bug: snprintf(d.name, ..., nameOr(d.name)) copies a buffer onto itself and empties the first sample's name
 # ("Remove ?", a blank row in Leak protection): copy only when ALZ_SIM_DEVICE_NAME is set
 sed -i 's/if (i == 0) std::snprintf(d\.name, sizeof d\.name, "%s", nameOr(d\.name));/if (i == 0 \&\& std::getenv("ALZ_SIM_DEVICE_NAME") != nullptr) std::snprintf(d.name, sizeof d.name, "%s", nameOr(d.name));/' "$S/SimDeviceService.cpp"
